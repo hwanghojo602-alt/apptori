@@ -1,0 +1,3184 @@
+{
+ "regions": [
+  {
+   "id": "neck",
+   "ko": "머리·목"
+  },
+  {
+   "id": "shoulder",
+   "ko": "어깨·견갑"
+  },
+  {
+   "id": "chest",
+   "ko": "가슴"
+  },
+  {
+   "id": "back",
+   "ko": "등·허리"
+  },
+  {
+   "id": "arm",
+   "ko": "위팔"
+  },
+  {
+   "id": "forearm",
+   "ko": "아래팔"
+  },
+  {
+   "id": "core",
+   "ko": "복부·코어"
+  },
+  {
+   "id": "hip",
+   "ko": "엉덩이·고관절"
+  },
+  {
+   "id": "thigh",
+   "ko": "허벅지"
+  },
+  {
+   "id": "leg",
+   "ko": "종아리·정강이"
+  }
+ ],
+ "muscles": [
+  {
+   "id": "scm",
+   "ko": "흉쇄유돌근",
+   "en": "Sternocleidomastoid",
+   "abbr": "SCM",
+   "la": "M. sternocleidomastoideus",
+   "region": "neck",
+   "layer": 1,
+   "meshes": [
+    "Sternocleidomastoid_muscle"
+   ],
+   "origin": "흉골두: 흉골 병 앞면 / 쇄골두: 쇄골 내측 1/3",
+   "insertion": "측두골 유양돌기, 후두골 상항선 외측",
+   "action": "양측: 목 굴곡, 머리 전방 돌출 / 일측: 같은 쪽 측굴, 반대쪽 회전 / 흡기 보조",
+   "nerve": "부신경(CN XI), C2–C3",
+   "moves": [
+    "neck.flex",
+    "neck.latflex",
+    "neck.rot",
+    "breath.insp"
+   ],
+   "exercises": [
+    "넥 컬(목 굴곡)",
+    "친 턱 유지 상태의 헤드 리프트"
+   ],
+   "stretch": "어깨를 내린 채 머리를 반대쪽으로 기울이고 살짝 위를 보며 같은 쪽으로 회전",
+   "syn": [
+    "scalene_ant"
+   ],
+   "ant": [
+    "splenius_capitis",
+    "trap_upper"
+   ],
+   "tip": "거북목(전방두부자세)에서 단축·과활성되기 쉬움. 심부 굴곡근(경장근) 약화와 짝지어 평가.",
+   "etym": "흉(흉골)·쇄(쇄골)·유돌(유양돌기) — 붙는 뼈 3개 이름",
+   "why": "흉골·쇄골에서 귀 뒤로 비스듬히 올라간다 → 한쪽이 수축하면 귀는 같은 쪽 어깨로, 얼굴은 반대쪽을 본다."
+  },
+  {
+   "id": "scalene_ant",
+   "ko": "전사각근",
+   "en": "Anterior scalene",
+   "la": "M. scalenus anterior",
+   "region": "neck",
+   "layer": 2,
+   "meshes": [
+    "Scalenus_anterior_muscle"
+   ],
+   "origin": "C3–C6 횡돌기 전결절",
+   "insertion": "제1늑골 사각근 결절",
+   "action": "제1늑골 거상(흡기 보조), 목 굴곡·같은 쪽 측굴, 반대쪽 회전 보조",
+   "nerve": "경신경 전지 (C4–C6)",
+   "moves": [
+    "neck.flex",
+    "neck.latflex",
+    "breath.insp"
+   ],
+   "exercises": [
+    "횡격막 호흡 훈련 시 과활성 억제 대상"
+   ],
+   "stretch": "반대쪽으로 측굴 + 같은 쪽으로 회전하며 살짝 신전, 쇄골을 손으로 눌러 고정",
+   "syn": [
+    "scalene_mid",
+    "scm"
+   ],
+   "ant": [
+    "splenius_capitis"
+   ],
+   "tip": "전사각근과 중사각근 사이로 상완신경총·쇄골하동맥이 지나감(흉곽출구증후군). 흉식 호흡 패턴에서 과사용.",
+   "etym": "사각(斜角, 비스듬한) + 전(앞)",
+   "why": "경추 옆에서 1번 늑골로 → 늑골을 들어올린다."
+  },
+  {
+   "id": "scalene_mid",
+   "ko": "중사각근",
+   "en": "Middle scalene",
+   "la": "M. scalenus medius",
+   "region": "neck",
+   "layer": 2,
+   "meshes": [
+    "Scalenus_medius_muscle"
+   ],
+   "origin": "C2–C7 횡돌기 후결절",
+   "insertion": "제1늑골 상면(쇄골하동맥구 뒤)",
+   "action": "제1늑골 거상, 목 같은 쪽 측굴",
+   "nerve": "경신경 전지 (C3–C8)",
+   "moves": [
+    "neck.latflex",
+    "breath.insp"
+   ],
+   "exercises": [
+    "호흡 패턴 교정 시 이완 대상"
+   ],
+   "stretch": "어깨를 내리고 머리를 반대쪽으로 순수 측굴",
+   "syn": [
+    "scalene_ant",
+    "scalene_post"
+   ],
+   "ant": [],
+   "tip": "사각근 중 가장 큼. 상완신경총 압박 증상(팔 저림) 평가 시 함께 확인.",
+   "etym": "사각 + 중(가운데) — 가장 크다",
+   "why": "경추 옆에서 1번 늑골로 → 늑골 거상·목 측굴."
+  },
+  {
+   "id": "scalene_post",
+   "ko": "후사각근",
+   "en": "Posterior scalene",
+   "la": "M. scalenus posterior",
+   "region": "neck",
+   "layer": 2,
+   "meshes": [
+    "Scalenus_posterior_muscle"
+   ],
+   "origin": "C4–C6 횡돌기 후결절",
+   "insertion": "제2늑골 외측면",
+   "action": "제2늑골 거상, 목 같은 쪽 측굴",
+   "nerve": "경신경 전지 (C6–C8)",
+   "moves": [
+    "neck.latflex",
+    "breath.insp"
+   ],
+   "exercises": [
+    "호흡 패턴 교정 시 이완 대상"
+   ],
+   "stretch": "반대쪽 측굴 + 약간 굴곡(턱을 반대쪽 가슴 방향)",
+   "syn": [
+    "scalene_mid",
+    "levator_scap"
+   ],
+   "ant": [],
+   "tip": "견갑거근 앞쪽에 위치. 목 옆 깊은 통증의 원인이 되기도 함.",
+   "etym": "사각 + 후(뒤)",
+   "why": "유일하게 2번 늑골로 간다."
+  },
+  {
+   "id": "splenius_capitis",
+   "ko": "두판상근",
+   "en": "Splenius capitis",
+   "la": "M. splenius capitis",
+   "region": "neck",
+   "layer": 2,
+   "meshes": [
+    "Splenius_capitis_muscle"
+   ],
+   "origin": "항인대 하부, C7–T3 극돌기",
+   "insertion": "유양돌기, 후두골 상항선 외측 1/3",
+   "action": "양측: 머리·목 신전 / 일측: 같은 쪽 측굴·회전",
+   "nerve": "중경신경 후지 (C2–C4)",
+   "moves": [
+    "neck.ext",
+    "neck.latflex",
+    "neck.rot"
+   ],
+   "exercises": [
+    "넥 익스텐션",
+    "프론 코브라에서 머리 유지"
+   ],
+   "stretch": "턱을 당겨 고개를 숙이고 반대쪽 아래(겨드랑이 방향)를 봄",
+   "syn": [
+    "trap_upper",
+    "levator_scap"
+   ],
+   "ant": [
+    "scm",
+    "longus_colli"
+   ],
+   "tip": "같은 쪽 회전근이라 SCM(반대쪽 회전)과 짝으로 회전을 만든다. 장시간 모니터 작업 시 긴장.",
+   "etym": "판상(붕대처럼 감싼) + 두(머리에 붙음)",
+   "why": "목 뒤에서 머리 뒤쪽으로 → 머리를 뒤로 젖히고 같은 쪽으로 돌린다."
+  },
+  {
+   "id": "longus_colli",
+   "ko": "경장근",
+   "en": "Longus colli",
+   "la": "M. longus colli",
+   "region": "neck",
+   "layer": 3,
+   "meshes": [
+    "Longus_colli_muscle"
+   ],
+   "origin": "T1–T3 추체, C3–C6 횡돌기 전결절",
+   "insertion": "환추 전결절, C2–C6 추체, C5–C6 횡돌기",
+   "action": "경추 굴곡(전만 감소), 경추 안정화",
+   "nerve": "경신경 전지 (C2–C6)",
+   "moves": [
+    "neck.flex"
+   ],
+   "exercises": [
+    "친 턱(Chin tuck)",
+    "누워서 고개 살짝 드는 크래니오서비컬 굴곡"
+   ],
+   "stretch": "일반적으로 스트레칭보다 강화 대상",
+   "syn": [
+    "scm"
+   ],
+   "ant": [
+    "splenius_capitis"
+   ],
+   "tip": "심부 경부 굴곡근. 거북목·편타손상 후 약화. 압력 바이오피드백(20→30mmHg) 테스트로 평가.",
+   "etym": "경(목)+장(긴) = 목의 긴 근육",
+   "why": "경추 앞면에 붙어 목의 C커브를 펴며 앞으로 굽힌다."
+  },
+  {
+   "id": "trap_upper",
+   "ko": "승모근 상부",
+   "en": "Upper trapezius",
+   "la": "Pars descendens m. trapezii",
+   "region": "shoulder",
+   "layer": 1,
+   "meshes": [
+    "Descending_part_of_trapezius_muscle"
+   ],
+   "origin": "후두골 상항선 내측 1/3, 외후두융기, 항인대",
+   "insertion": "쇄골 외측 1/3 후면",
+   "action": "견갑골 거상·상방회전, 목 같은 쪽 측굴·반대쪽 회전",
+   "nerve": "부신경(CN XI), C3–C4",
+   "moves": [
+    "scap.elev",
+    "scap.uprot",
+    "neck.ext",
+    "neck.latflex"
+   ],
+   "exercises": [
+    "슈러그",
+    "오버헤드 프레스(상방회전)",
+    "파머스 워크"
+   ],
+   "stretch": "반대손으로 머리를 반대쪽 아래로 당기고, 같은 쪽 어깨는 아래로 누름",
+   "syn": [
+    "levator_scap",
+    "serratus_ant"
+   ],
+   "ant": [
+    "trap_lower",
+    "pec_minor"
+   ],
+   "tip": "상부 승모근 과활성 + 하부 승모근·전거근 약화 = 상부교차증후군의 핵심 패턴.",
+   "etym": "승모(수도승 두건) — 양쪽을 합치면 두건 모양",
+   "why": "위에서 내려오는 섬유 → 견갑골을 위로 당긴다(으쓱)."
+  },
+  {
+   "id": "trap_mid",
+   "ko": "승모근 중부",
+   "en": "Middle trapezius",
+   "la": "Pars transversa m. trapezii",
+   "region": "shoulder",
+   "layer": 1,
+   "meshes": [
+    "Transverse_part_of_trapezius_muscle"
+   ],
+   "origin": "C7–T3 극돌기 및 극상인대",
+   "insertion": "견봉 내측연, 견갑극 상연",
+   "action": "견갑골 후인(내전)",
+   "nerve": "부신경(CN XI), C3–C4",
+   "moves": [
+    "scap.retr"
+   ],
+   "exercises": [
+    "시티드 로우",
+    "프론 T 레이즈",
+    "페이스 풀"
+   ],
+   "stretch": "양팔을 앞으로 뻗어 깍지 끼고 등을 둥글게 말기",
+   "syn": [
+    "rhomboid_major",
+    "rhomboid_minor"
+   ],
+   "ant": [
+    "serratus_ant",
+    "pec_minor"
+   ],
+   "tip": "라운드숄더에서 늘어나 약화되기 쉬움. 로우 시 어깨가 올라가지 않게 후인만 강조.",
+   "etym": "승모근의 가운데 가로 섬유",
+   "why": "가로 섬유 → 견갑골을 척추 쪽으로 모은다."
+  },
+  {
+   "id": "trap_lower",
+   "ko": "승모근 하부",
+   "en": "Lower trapezius",
+   "la": "Pars ascendens m. trapezii",
+   "region": "shoulder",
+   "layer": 1,
+   "meshes": [
+    "Ascending_part_of_trapezius_muscle"
+   ],
+   "origin": "T4–T12 극돌기",
+   "insertion": "견갑극 내측 끝(견갑극 기저부)",
+   "action": "견갑골 하강·상방회전·후인",
+   "nerve": "부신경(CN XI), C3–C4",
+   "moves": [
+    "scap.dep",
+    "scap.uprot",
+    "scap.retr"
+   ],
+   "exercises": [
+    "프론 Y 레이즈",
+    "월 슬라이드",
+    "풀업 시작 시 견갑 하강"
+   ],
+   "stretch": "고양이 자세에서 등 둥글게 말기",
+   "syn": [
+    "serratus_ant",
+    "trap_upper"
+   ],
+   "ant": [
+    "trap_upper",
+    "levator_scap"
+   ],
+   "tip": "팔을 머리 위로 올릴 때 상부 승모근·전거근과 함께 상방회전 짝힘(force couple)을 형성.",
+   "etym": "승모근의 아래 섬유",
+   "why": "아래에서 위로 오는 섬유 → 견갑골을 아래로 당기고 상방회전."
+  },
+  {
+   "id": "levator_scap",
+   "ko": "견갑거근",
+   "en": "Levator scapulae",
+   "la": "M. levator scapulae",
+   "region": "shoulder",
+   "layer": 2,
+   "meshes": [
+    "Levator_scapulae"
+   ],
+   "origin": "C1–C4 횡돌기 후결절",
+   "insertion": "견갑골 상각 ~ 견갑극 사이 내측연",
+   "action": "견갑골 거상·하방회전, 목 같은 쪽 측굴·회전",
+   "nerve": "견갑배신경(C5), 경신경(C3–C4)",
+   "moves": [
+    "scap.elev",
+    "scap.downrot",
+    "neck.latflex",
+    "neck.rot"
+   ],
+   "exercises": [
+    "슈러그(보조)"
+   ],
+   "stretch": "고개를 반대쪽으로 45° 돌려 겨드랑이를 보듯 숙이고, 같은 쪽 팔꿈치를 머리 위로",
+   "syn": [
+    "trap_upper",
+    "rhomboid_major"
+   ],
+   "ant": [
+    "trap_lower",
+    "serratus_ant"
+   ],
+   "tip": "'어깨 뭉침' 호소 시 상각 부위 압통 흔함. 하방회전근이라 팔을 들 때 과활성되면 충돌 위험.",
+   "etym": "견갑(어깨뼈) + 거(들어올림) = 어깨뼈 올림근",
+   "why": "목에서 견갑골 상각으로 → 견갑골을 들어올린다."
+  },
+  {
+   "id": "rhomboid_major",
+   "ko": "대능형근",
+   "en": "Rhomboid major",
+   "la": "M. rhomboideus major",
+   "region": "shoulder",
+   "layer": 2,
+   "meshes": [
+    "Rhomboid_major_muscle"
+   ],
+   "origin": "T2–T5 극돌기",
+   "insertion": "견갑극 아래 견갑골 내측연 ~ 하각",
+   "action": "견갑골 후인·거상·하방회전",
+   "nerve": "견갑배신경 (C4–C5)",
+   "moves": [
+    "scap.retr",
+    "scap.elev",
+    "scap.downrot"
+   ],
+   "exercises": [
+    "시티드 로우",
+    "벤트오버 로우",
+    "리버스 플라이"
+   ],
+   "stretch": "반대쪽 어깨를 감싸 안듯 팔을 가로질러 당기며 등을 둥글게",
+   "syn": [
+    "rhomboid_minor",
+    "trap_mid"
+   ],
+   "ant": [
+    "serratus_ant"
+   ],
+   "tip": "전거근과 길항 관계로 견갑골 내측연을 흉곽에 붙여준다. 약화 시 날개견갑 양상.",
+   "etym": "능형(마름모) + 대(큰)",
+   "why": "흉추에서 견갑골 내측연으로 비스듬히 → 견갑골을 척추 쪽 위로 당긴다."
+  },
+  {
+   "id": "rhomboid_minor",
+   "ko": "소능형근",
+   "en": "Rhomboid minor",
+   "la": "M. rhomboideus minor",
+   "region": "shoulder",
+   "layer": 2,
+   "meshes": [
+    "Rhomboid_minor_muscle"
+   ],
+   "origin": "항인대 하부, C7–T1 극돌기",
+   "insertion": "견갑극 기저부 높이의 견갑골 내측연",
+   "action": "견갑골 후인·거상·하방회전",
+   "nerve": "견갑배신경 (C4–C5)",
+   "moves": [
+    "scap.retr",
+    "scap.elev",
+    "scap.downrot"
+   ],
+   "exercises": [
+    "시티드 로우",
+    "페이스 풀"
+   ],
+   "stretch": "대능형근과 동일",
+   "syn": [
+    "rhomboid_major",
+    "levator_scap"
+   ],
+   "ant": [
+    "serratus_ant"
+   ],
+   "tip": "대능형근 위쪽의 가는 띠. 기능적으로 대능형근과 함께 본다.",
+   "etym": "능형(마름모) + 소(작은) — 대능형근 바로 위",
+   "why": "대능형근과 같은 방향, 같은 작용."
+  },
+  {
+   "id": "serratus_ant",
+   "ko": "전거근",
+   "en": "Serratus anterior",
+   "la": "M. serratus anterior",
+   "region": "shoulder",
+   "layer": 2,
+   "meshes": [
+    "Serratus_anterior_muscle"
+   ],
+   "origin": "제1–8(9)늑골 외측면",
+   "insertion": "견갑골 내측연 전면(늑골면), 특히 하각",
+   "action": "견갑골 전인(외전)·상방회전, 견갑골을 흉곽에 고정",
+   "nerve": "장흉신경 (C5–C7)",
+   "moves": [
+    "scap.prot",
+    "scap.uprot"
+   ],
+   "exercises": [
+    "푸시업 플러스",
+    "월 슬라이드",
+    "펀치(밴드)",
+    "베어 크롤"
+   ],
+   "stretch": "문틀에 팔을 걸고 몸통을 반대쪽으로 회전",
+   "syn": [
+    "trap_upper",
+    "trap_lower",
+    "pec_minor"
+   ],
+   "ant": [
+    "rhomboid_major",
+    "trap_mid"
+   ],
+   "tip": "약화·마비 시 익상견갑(winging). 팔을 머리 위로 올리는 모든 동작의 핵심 안정근.",
+   "etym": "전(앞) + 거(톱니) — 늑골에 톱니처럼 붙음",
+   "why": "늑골 앞에서 견갑골 안쪽 면으로 → 견갑골을 앞으로 감싸 당긴다(펀치)."
+  },
+  {
+   "id": "deltoid_ant",
+   "ko": "삼각근 전면",
+   "en": "Anterior deltoid",
+   "la": "Pars clavicularis m. deltoidei",
+   "region": "shoulder",
+   "layer": 1,
+   "meshes": [
+    "Clavicular_part_of_deltoid_muscle"
+   ],
+   "origin": "쇄골 외측 1/3 앞면",
+   "insertion": "상완골 삼각근 조면",
+   "action": "어깨 굴곡·수평내전·내회전",
+   "nerve": "액와신경 (C5–C6)",
+   "moves": [
+    "shoulder.flex",
+    "shoulder.hadd",
+    "shoulder.ir"
+   ],
+   "exercises": [
+    "오버헤드 프레스",
+    "프론트 레이즈",
+    "인클라인 벤치프레스"
+   ],
+   "stretch": "양손을 등 뒤로 깍지 끼고 팔을 뒤로 들어올리기",
+   "syn": [
+    "pec_major_clav",
+    "biceps"
+   ],
+   "ant": [
+    "deltoid_post",
+    "lat"
+   ],
+   "tip": "프레스 계열 운동에서 대부분 충분히 자극됨. 전면만 과발달 시 어깨가 앞으로 말리는 자세에 영향.",
+   "etym": "삼각(Δ 모양) 근육의 앞쪽",
+   "why": "어깨 앞을 지나니 팔을 앞으로 든다(굴곡)."
+  },
+  {
+   "id": "deltoid_mid",
+   "ko": "삼각근 측면",
+   "en": "Lateral deltoid",
+   "la": "Pars acromialis m. deltoidei",
+   "region": "shoulder",
+   "layer": 1,
+   "meshes": [
+    "Acromial_part_of_deltoid_muscle"
+   ],
+   "origin": "견봉 외측연",
+   "insertion": "상완골 삼각근 조면",
+   "action": "어깨 외전(약 15° 이후 주동)",
+   "nerve": "액와신경 (C5–C6)",
+   "moves": [
+    "shoulder.abd"
+   ],
+   "exercises": [
+    "사이드 레터럴 레이즈",
+    "오버헤드 프레스",
+    "업라이트 로우"
+   ],
+   "stretch": "팔을 몸 앞에서 반대쪽으로 가로질러 당기기",
+   "syn": [
+    "supraspinatus",
+    "trap_upper"
+   ],
+   "ant": [
+    "lat",
+    "pec_major_sternal"
+   ],
+   "tip": "외전 초기는 극상근이 개시, 이후 삼각근이 주도. 레이즈 시 엄지를 약간 위로 하면 충돌 위험 감소.",
+   "etym": "삼각근의 옆쪽",
+   "why": "어깨 바로 위를 지나니 팔을 옆으로 든다(외전)."
+  },
+  {
+   "id": "deltoid_post",
+   "ko": "삼각근 후면",
+   "en": "Posterior deltoid",
+   "la": "Pars spinalis m. deltoidei",
+   "region": "shoulder",
+   "layer": 1,
+   "meshes": [
+    "Scapular_spinal_part_of_deltoid_muscle"
+   ],
+   "origin": "견갑극 하연",
+   "insertion": "상완골 삼각근 조면",
+   "action": "어깨 신전·수평외전·외회전",
+   "nerve": "액와신경 (C5–C6)",
+   "moves": [
+    "shoulder.ext",
+    "shoulder.habd",
+    "shoulder.er"
+   ],
+   "exercises": [
+    "리버스 플라이",
+    "페이스 풀",
+    "벤트오버 레터럴 레이즈"
+   ],
+   "stretch": "팔을 몸 앞으로 가로질러 반대손으로 당기기(크로스바디)",
+   "syn": [
+    "infraspinatus",
+    "teres_minor",
+    "trap_mid"
+   ],
+   "ant": [
+    "deltoid_ant",
+    "pec_major_clav"
+   ],
+   "tip": "라운드숄더 교정 프로그램의 핵심 강화 부위. 로우 동작에서 팔꿈치를 옆으로 벌리면 더 많이 쓰임.",
+   "etym": "삼각근의 뒤쪽",
+   "why": "어깨 뒤를 지나니 팔을 뒤로 보낸다(신전·외회전)."
+  },
+  {
+   "id": "supraspinatus",
+   "ko": "극상근",
+   "en": "Supraspinatus",
+   "la": "M. supraspinatus",
+   "region": "shoulder",
+   "layer": 2,
+   "meshes": [
+    "Supraspinatus_muscle"
+   ],
+   "origin": "견갑골 극상와",
+   "insertion": "상완골 대결절 상면",
+   "action": "어깨 외전 개시, 상완골두를 관절와에 안정화",
+   "nerve": "견갑상신경 (C5–C6)",
+   "moves": [
+    "shoulder.abd"
+   ],
+   "exercises": [
+    "풀 캔(Full can) 레이즈",
+    "스캡션",
+    "밴드 외전"
+   ],
+   "stretch": "팔을 등 뒤로 돌려 반대손으로 손목을 잡아 당기기",
+   "syn": [
+    "deltoid_mid"
+   ],
+   "ant": [
+    "lat"
+   ],
+   "tip": "회전근개(SITS) 중 가장 많이 손상(충돌증후군·파열). 엠프티 캔 테스트로 평가.",
+   "etym": "극(견갑극) + 상(위) = 견갑극 위 근육",
+   "why": "관절 위를 지나 대결절 위에 붙는다 → 팔을 옆으로 들기 시작."
+  },
+  {
+   "id": "infraspinatus",
+   "ko": "극하근",
+   "en": "Infraspinatus",
+   "la": "M. infraspinatus",
+   "region": "shoulder",
+   "layer": 2,
+   "meshes": [
+    "Infraspinatus_muscle"
+   ],
+   "origin": "견갑골 극하와",
+   "insertion": "상완골 대결절 중간면",
+   "action": "어깨 외회전, 상완골두 안정화(후방)",
+   "nerve": "견갑상신경 (C5–C6)",
+   "moves": [
+    "shoulder.er",
+    "shoulder.habd"
+   ],
+   "exercises": [
+    "사이드라잉 외회전",
+    "밴드 외회전",
+    "페이스 풀"
+   ],
+   "stretch": "슬리퍼 스트레치: 옆으로 누워 팔꿈치 90°에서 손을 바닥 쪽으로 내리기",
+   "syn": [
+    "teres_minor",
+    "deltoid_post"
+   ],
+   "ant": [
+    "subscapularis",
+    "lat",
+    "pec_major_sternal"
+   ],
+   "tip": "투구·오버헤드 운동 선수에서 피로·단축 흔함(후방 관절낭 긴장과 함께 내회전 제한).",
+   "etym": "극(견갑극) + 하(아래) = 견갑극 아래 근육",
+   "why": "관절 뒤를 지나 대결절에 붙는다 → 팔을 바깥으로 돌린다."
+  },
+  {
+   "id": "teres_minor",
+   "ko": "소원근",
+   "en": "Teres minor",
+   "la": "M. teres minor",
+   "region": "shoulder",
+   "layer": 2,
+   "meshes": [
+    "Teres_minor_muscle"
+   ],
+   "origin": "견갑골 외측연 상부 2/3",
+   "insertion": "상완골 대결절 하면",
+   "action": "어깨 외회전, 상완골두 안정화",
+   "nerve": "액와신경 (C5–C6)",
+   "moves": [
+    "shoulder.er"
+   ],
+   "exercises": [
+    "사이드라잉 외회전",
+    "밴드 외회전"
+   ],
+   "stretch": "극하근과 동일(슬리퍼 스트레치)",
+   "syn": [
+    "infraspinatus",
+    "deltoid_post"
+   ],
+   "ant": [
+    "subscapularis",
+    "teres_major"
+   ],
+   "tip": "극하근과 함께 외회전. 이름은 비슷해도 대원근과 작용이 반대(대원근은 내회전).",
+   "etym": "원(둥근) + 소(작은)",
+   "why": "극하근 바로 아래, 같이 뒤를 지난다 → 외회전."
+  },
+  {
+   "id": "subscapularis",
+   "ko": "견갑하근",
+   "en": "Subscapularis",
+   "la": "M. subscapularis",
+   "region": "shoulder",
+   "layer": 3,
+   "meshes": [
+    "Subscapularis_muscle"
+   ],
+   "origin": "견갑골 견갑하와(앞면)",
+   "insertion": "상완골 소결절",
+   "action": "어깨 내회전, 상완골두 전방 안정화",
+   "nerve": "상·하 견갑하신경 (C5–C6)",
+   "moves": [
+    "shoulder.ir"
+   ],
+   "exercises": [
+    "밴드 내회전",
+    "벨리 프레스"
+   ],
+   "stretch": "문틀에 팔꿈치 90°로 손바닥을 대고 몸을 앞으로 돌리기(외회전 방향)",
+   "syn": [
+    "pec_major_sternal",
+    "lat",
+    "teres_major"
+   ],
+   "ant": [
+    "infraspinatus",
+    "teres_minor"
+   ],
+   "tip": "회전근개 중 가장 크고 강함. 리프트오프·벨리 프레스 테스트로 평가.",
+   "etym": "견갑 + 하(아래 = 갈비뼈 쪽 면)",
+   "why": "견갑골 앞면에서 소결절(앞쪽)로 → 팔을 안으로 돌린다."
+  },
+  {
+   "id": "teres_major",
+   "ko": "대원근",
+   "en": "Teres major",
+   "la": "M. teres major",
+   "region": "shoulder",
+   "layer": 2,
+   "meshes": [
+    "Teres_major_muscle"
+   ],
+   "origin": "견갑골 하각 후면",
+   "insertion": "상완골 소결절릉(결절간구 내측순)",
+   "action": "어깨 신전·내전·내회전",
+   "nerve": "하견갑하신경 (C5–C7)",
+   "moves": [
+    "shoulder.ext",
+    "shoulder.add",
+    "shoulder.ir"
+   ],
+   "exercises": [
+    "랫 풀다운",
+    "풀업",
+    "스트레이트 암 풀다운"
+   ],
+   "stretch": "팔을 머리 위로 올려 기둥을 잡고 엉덩이를 뒤로 빼며 옆구리 늘리기",
+   "syn": [
+    "lat",
+    "subscapularis"
+   ],
+   "ant": [
+    "deltoid_mid",
+    "supraspinatus"
+   ],
+   "tip": "'광배근의 작은 도우미'. 광배근과 거의 같은 작용.",
+   "etym": "원(둥근) + 대(큰)",
+   "why": "견갑 하각에서 팔 앞쪽 안으로 → 광배근처럼 당긴다."
+  },
+  {
+   "id": "pec_major_clav",
+   "ko": "대흉근 쇄골부(상부)",
+   "en": "Pectoralis major – clavicular head",
+   "la": "Pars clavicularis m. pectoralis majoris",
+   "region": "chest",
+   "layer": 1,
+   "meshes": [
+    "Clavicular_head_of_pectoralis_major_muscle"
+   ],
+   "origin": "쇄골 내측 1/2 앞면",
+   "insertion": "상완골 대결절릉(결절간구 외측순)",
+   "action": "어깨 굴곡·수평내전·내회전",
+   "nerve": "외측 흉근신경 (C5–C7)",
+   "moves": [
+    "shoulder.flex",
+    "shoulder.hadd",
+    "shoulder.ir"
+   ],
+   "exercises": [
+    "인클라인 벤치프레스",
+    "로우→하이 케이블 플라이",
+    "인클라인 덤벨 프레스"
+   ],
+   "stretch": "문틀에 팔을 어깨보다 낮게(약 60°) 대고 몸을 앞으로",
+   "syn": [
+    "deltoid_ant",
+    "pec_major_sternal"
+   ],
+   "ant": [
+    "deltoid_post",
+    "lat"
+   ],
+   "tip": "벤치 각도를 올릴수록(약 30–45°) 상대적 사용량 증가.",
+   "etym": "대흉근(큰 가슴근)의 쇄골 쪽 부분",
+   "why": "쇄골에서 출발한 위쪽 섬유 → 팔을 앞·위로 든다 → 인클라인 프레스."
+  },
+  {
+   "id": "pec_major_sternal",
+   "ko": "대흉근 흉늑부(중·하부)",
+   "en": "Pectoralis major – sternocostal head",
+   "la": "Pars sternocostalis et abdominalis m. pectoralis majoris",
+   "region": "chest",
+   "layer": 1,
+   "meshes": [
+    "Sternocostal_head_of_pectoralis_major_muscle",
+    "(Abdominal_part_of_pectoralis_major_muscle)"
+   ],
+   "origin": "흉골 앞면, 제1–6 늑연골, 외복사근 건막",
+   "insertion": "상완골 대결절릉(결절간구 외측순)",
+   "action": "어깨 수평내전·내전·내회전, 굴곡 상태에서 신전",
+   "nerve": "내·외측 흉근신경 (C7–T1)",
+   "moves": [
+    "shoulder.hadd",
+    "shoulder.add",
+    "shoulder.ir",
+    "shoulder.ext"
+   ],
+   "exercises": [
+    "벤치프레스",
+    "푸시업",
+    "딥스",
+    "디클라인 프레스",
+    "케이블 크로스오버"
+   ],
+   "stretch": "문틀에 팔을 어깨보다 높게(약 120°) 대고 몸을 앞으로",
+   "syn": [
+    "pec_major_clav",
+    "deltoid_ant",
+    "triceps"
+   ],
+   "ant": [
+    "deltoid_post",
+    "trap_mid",
+    "rhomboid_major"
+   ],
+   "tip": "섬유가 꼬여 부착되어 팔을 올릴수록 하부 섬유가 늘어남. 단축 시 라운드숄더에 기여.",
+   "etym": "대흉근의 흉골·늑골 쪽 부분",
+   "why": "아래쪽 섬유 → 팔을 아래·안으로 모은다 → 디클라인·딥스."
+  },
+  {
+   "id": "pec_minor",
+   "ko": "소흉근",
+   "en": "Pectoralis minor",
+   "la": "M. pectoralis minor",
+   "region": "chest",
+   "layer": 2,
+   "meshes": [
+    "Pectoralis_minor_muscle"
+   ],
+   "origin": "제3–5늑골 앞면",
+   "insertion": "견갑골 오훼돌기",
+   "action": "견갑골 전방경사·하강·하방회전·전인, 흡기 보조",
+   "nerve": "내측 흉근신경 (C8–T1)",
+   "moves": [
+    "scap.dep",
+    "scap.prot",
+    "scap.downrot",
+    "breath.insp"
+   ],
+   "exercises": [
+    "딥스(보조)",
+    "하부 흉근 프레스(보조)"
+   ],
+   "stretch": "누워서 어깨 뒤쪽을 바닥으로 눌러주거나, 팔을 130° 들어 문틀에 대고 앞으로 기대기",
+   "syn": [
+    "serratus_ant"
+   ],
+   "ant": [
+    "trap_lower",
+    "trap_mid"
+   ],
+   "tip": "단축 시 견갑골이 앞으로 기울어 라운드숄더·충돌증후군에 기여. 아래로 상완신경총이 지나감.",
+   "etym": "소흉근(작은 가슴근)",
+   "why": "늑골에서 오훼돌기로 → 견갑골 앞쪽을 아래로 끌어내린다."
+  },
+  {
+   "id": "subclavius",
+   "ko": "쇄골하근",
+   "en": "Subclavius",
+   "la": "M. subclavius",
+   "region": "chest",
+   "layer": 3,
+   "meshes": [
+    "Subclavius_muscle"
+   ],
+   "origin": "제1늑골과 늑연골 접합부",
+   "insertion": "쇄골 중간 1/3 하면",
+   "action": "쇄골 하강·안정화(흉쇄관절 보호)",
+   "nerve": "쇄골하근신경 (C5–C6)",
+   "moves": [
+    "scap.dep"
+   ],
+   "exercises": [
+    "별도 강화보다 견갑 안정화 운동에 포함"
+   ],
+   "stretch": "어깨를 위로 올리고 뒤로 젖히기",
+   "syn": [
+    "pec_minor"
+   ],
+   "ant": [
+    "trap_upper"
+   ],
+   "tip": "작지만 흉곽출구 공간에 영향을 주는 근육.",
+   "etym": "쇄골 + 하(아래)",
+   "why": "1번 늑골에서 쇄골 아래로 → 쇄골을 눌러 고정."
+  },
+  {
+   "id": "lat",
+   "ko": "광배근",
+   "en": "Latissimus dorsi",
+   "abbr": "Lats",
+   "la": "M. latissimus dorsi",
+   "region": "back",
+   "layer": 1,
+   "meshes": [
+    "Latissimus_dorsi_muscle"
+   ],
+   "origin": "T7–L5 극돌기, 흉요근막, 장골능 후방, 하부 3–4늑골, (견갑골 하각)",
+   "insertion": "상완골 결절간구 바닥",
+   "action": "어깨 신전·내전·내회전, 골반 거상(팔 고정 시)",
+   "nerve": "흉배신경 (C6–C8)",
+   "moves": [
+    "shoulder.ext",
+    "shoulder.add",
+    "shoulder.ir",
+    "trunk.latflex"
+   ],
+   "exercises": [
+    "풀업",
+    "랫 풀다운",
+    "바벨·덤벨 로우",
+    "스트레이트 암 풀다운",
+    "데드리프트(안정근)"
+   ],
+   "stretch": "무릎 꿇고 양손을 앞으로 멀리 뻗어 엉덩이를 뒤로(차일드 포즈), 한쪽으로 기울이면 더 강하게",
+   "syn": [
+    "teres_major",
+    "deltoid_post"
+   ],
+   "ant": [
+    "deltoid_ant",
+    "deltoid_mid",
+    "supraspinatus"
+   ],
+   "tip": "흉요근막으로 골반·허리와 연결. 단축 시 팔 올릴 때 허리가 과신전되는 보상 발생.",
+   "etym": "광(넓은) + 배(등) = 등에서 가장 넓은 근육",
+   "why": "허리·골반에서 팔로 모여든다 → 팔을 아래·뒤·안으로 당긴다."
+  },
+  {
+   "id": "iliocostalis",
+   "ko": "장늑근",
+   "en": "Iliocostalis",
+   "la": "M. iliocostalis",
+   "region": "back",
+   "layer": 2,
+   "meshes": [
+    "Iliocostalis_lumborum_muscle",
+    "Iliocostalis_thoracis_muscle",
+    "Iliocostalis_colli_muscle"
+   ],
+   "origin": "천골, 장골능, 늑골각(상위 부분의 기시)",
+   "insertion": "늑골각, C4–C6 횡돌기",
+   "action": "척추 신전, 같은 쪽 측굴",
+   "nerve": "척수신경 후지",
+   "moves": [
+    "trunk.ext",
+    "trunk.latflex"
+   ],
+   "exercises": [
+    "백 익스텐션",
+    "데드리프트",
+    "버드독",
+    "굿모닝"
+   ],
+   "stretch": "무릎을 가슴으로 당겨 안기, 고양이 자세",
+   "syn": [
+    "longissimus",
+    "spinalis",
+    "multifidus"
+   ],
+   "ant": [
+    "rectus_abd"
+   ],
+   "tip": "척추기립근 3개 기둥 중 가장 바깥쪽. 요추부(요장늑근) 과긴장 시 허리 옆 통증.",
+   "etym": "장(장골) + 늑(늑골) — 기시·정지 이름",
+   "why": "척추기립근 중 가장 바깥 → 측굴 지렛대가 크다."
+  },
+  {
+   "id": "longissimus",
+   "ko": "최장근",
+   "en": "Longissimus",
+   "la": "M. longissimus",
+   "region": "back",
+   "layer": 2,
+   "meshes": [
+    "Longissimus_thoracis_muscle",
+    "Longissimus_colli_muscle",
+    "Longissimus_capitis_muscle"
+   ],
+   "origin": "천골, 장골능, 요추·흉추 횡돌기, 하위 경추 횡돌기",
+   "insertion": "흉추·경추 횡돌기, 하위 늑골, 유양돌기",
+   "action": "척추·머리 신전, 같은 쪽 측굴",
+   "nerve": "척수신경 후지",
+   "moves": [
+    "trunk.ext",
+    "trunk.latflex",
+    "neck.ext"
+   ],
+   "exercises": [
+    "백 익스텐션",
+    "데드리프트",
+    "루마니안 데드리프트",
+    "슈퍼맨"
+   ],
+   "stretch": "앉아서 몸을 앞으로 숙이며 등 둥글게",
+   "syn": [
+    "iliocostalis",
+    "spinalis"
+   ],
+   "ant": [
+    "rectus_abd",
+    "ext_oblique"
+   ],
+   "tip": "척추기립근 중 가장 길고 큼(중간 기둥). 데드리프트 시 중립 척추 유지의 주역.",
+   "etym": "최장(가장 긴)",
+   "why": "천골에서 머리(유양돌기)까지 이어지는 가장 긴 기둥."
+  },
+  {
+   "id": "spinalis",
+   "ko": "극근",
+   "en": "Spinalis",
+   "la": "M. spinalis",
+   "region": "back",
+   "layer": 2,
+   "meshes": [
+    "Spinalis_thoracis_muscle",
+    "Spinalis_colli_muscle",
+    "Spinalis_capitis_muscle"
+   ],
+   "origin": "T11–L2 극돌기, C7 극돌기·항인대",
+   "insertion": "T1–T8 극돌기, C2 극돌기",
+   "action": "척추 신전",
+   "nerve": "척수신경 후지",
+   "moves": [
+    "trunk.ext"
+   ],
+   "exercises": [
+    "백 익스텐션",
+    "슈퍼맨"
+   ],
+   "stretch": "고양이 자세",
+   "syn": [
+    "longissimus",
+    "multifidus"
+   ],
+   "ant": [
+    "rectus_abd"
+   ],
+   "tip": "척추기립근 중 가장 안쪽·가장 작은 기둥.",
+   "etym": "극(극돌기)에 붙는 근육",
+   "why": "가장 안쪽, 극돌기끼리 이어 척추를 편다."
+  },
+  {
+   "id": "multifidus",
+   "ko": "다열근",
+   "en": "Multifidus",
+   "la": "Mm. multifidi",
+   "region": "back",
+   "layer": 3,
+   "meshes": [
+    "Multifidus_lumborum_muscle",
+    "Multifidus_thoracis_muscle",
+    "Multifidus_colli_muscle"
+   ],
+   "origin": "천골 후면, 요추 유두돌기, 흉추 횡돌기, C4–C7 관절돌기",
+   "insertion": "2–4분절 위 극돌기",
+   "action": "분절 안정화, 척추 신전·반대쪽 회전",
+   "nerve": "척수신경 후지",
+   "moves": [
+    "trunk.ext",
+    "trunk.rot",
+    "trunk.stab"
+   ],
+   "exercises": [
+    "버드독",
+    "프론 레그 리프트",
+    "데드버그(간접)",
+    "드로인 + 다열근 수축"
+   ],
+   "stretch": "주로 강화·재활성화 대상",
+   "syn": [
+    "transversus",
+    "pelvic_floor"
+   ],
+   "ant": [],
+   "tip": "요통 환자에서 위축·지방 침윤이 흔함. 복횡근·골반저근·횡격막과 함께 '코어 실린더'.",
+   "etym": "다열(여러 갈래로 갈라진)",
+   "why": "2–4마디씩 짧게 건너뛰며 붙어 척추 마디를 하나씩 잡아준다."
+  },
+  {
+   "id": "rectus_abd",
+   "ko": "복직근",
+   "en": "Rectus abdominis",
+   "abbr": "Abs",
+   "la": "M. rectus abdominis",
+   "region": "core",
+   "layer": 1,
+   "meshes": [
+    "Rectus_abdominis_muscle"
+   ],
+   "origin": "치골능, 치골결합",
+   "insertion": "제5–7 늑연골, 검상돌기",
+   "action": "몸통 굴곡, 골반 후방경사, 복압 상승",
+   "nerve": "하위 늑간신경 (T7–T12)",
+   "moves": [
+    "trunk.flex",
+    "trunk.stab"
+   ],
+   "exercises": [
+    "크런치",
+    "행잉 레그 레이즈",
+    "롤아웃",
+    "데드버그",
+    "플랭크"
+   ],
+   "stretch": "엎드려 팔로 상체 들기(코브라)",
+   "syn": [
+    "ext_oblique",
+    "int_oblique"
+   ],
+   "ant": [
+    "longissimus",
+    "iliocostalis"
+   ],
+   "tip": "건획(tendinous intersection)으로 '식스팩' 구분. 출산 후 복직근 이개(diastasis) 확인 필요.",
+   "etym": "복(배) + 직(곧은) = 식스팩",
+   "why": "치골에서 갈비뼈로 세로로 → 갈비와 골반을 가깝게(크런치)."
+  },
+  {
+   "id": "ext_oblique",
+   "ko": "외복사근",
+   "en": "External oblique",
+   "la": "M. obliquus externus abdominis",
+   "region": "core",
+   "layer": 1,
+   "meshes": [
+    "External_abdominal_oblique_muscle"
+   ],
+   "origin": "제5–12늑골 외측면",
+   "insertion": "장골능 앞쪽 1/2, 백선, 서혜인대",
+   "action": "몸통 굴곡, 같은 쪽 측굴, 반대쪽 회전, 복압 상승",
+   "nerve": "늑간신경 (T7–T12)",
+   "moves": [
+    "trunk.flex",
+    "trunk.latflex",
+    "trunk.rot",
+    "trunk.stab"
+   ],
+   "exercises": [
+    "바이시클 크런치",
+    "팔로프 프레스",
+    "사이드 플랭크",
+    "우드찹"
+   ],
+   "stretch": "서서 팔을 머리 위로 들고 반대쪽으로 기울이며 회전",
+   "syn": [
+    "int_oblique",
+    "rectus_abd"
+   ],
+   "ant": [
+    "iliocostalis"
+   ],
+   "tip": "섬유 방향은 '주머니에 손 넣는 방향'. 반대쪽 내복사근과 짝으로 회전을 만든다.",
+   "etym": "외(바깥) + 복사(배의 비스듬한) — 주머니에 손 넣는 방향",
+   "why": "오른쪽 외복사근 수축 → 몸통이 왼쪽으로 돈다(반대쪽 회전)."
+  },
+  {
+   "id": "int_oblique",
+   "ko": "내복사근",
+   "en": "Internal oblique",
+   "la": "M. obliquus internus abdominis",
+   "region": "core",
+   "layer": 2,
+   "meshes": [
+    "Internal_abdominal_oblique_muscle"
+   ],
+   "origin": "흉요근막, 장골능, 서혜인대 외측 2/3",
+   "insertion": "제10–12늑골 하연, 백선, 치골",
+   "action": "몸통 굴곡, 같은 쪽 측굴·같은 쪽 회전, 복압 상승",
+   "nerve": "늑간신경(T7–T12), 장골하복신경·장골서혜신경(L1)",
+   "moves": [
+    "trunk.flex",
+    "trunk.latflex",
+    "trunk.rot",
+    "trunk.stab"
+   ],
+   "exercises": [
+    "러시안 트위스트",
+    "팔로프 프레스",
+    "사이드 플랭크"
+   ],
+   "stretch": "외복사근과 동일하게 측굴+회전",
+   "syn": [
+    "ext_oblique",
+    "transversus"
+   ],
+   "ant": [
+    "iliocostalis"
+   ],
+   "tip": "외복사근과 섬유 방향이 직각. 흉요근막에 붙어 요추 안정화에도 기여.",
+   "etym": "내(안쪽) + 복사 — 외복사근과 직각 방향",
+   "why": "같은 쪽 회전 → 오른쪽 외복사 + 왼쪽 내복사가 한 팀."
+  },
+  {
+   "id": "transversus",
+   "ko": "복횡근",
+   "en": "Transversus abdominis",
+   "abbr": "TrA",
+   "la": "M. transversus abdominis",
+   "region": "core",
+   "layer": 3,
+   "meshes": [
+    "Transversus_abdominis_muscle"
+   ],
+   "origin": "제7–12 늑연골 내면, 흉요근막, 장골능, 서혜인대 외측 1/3",
+   "insertion": "백선, 치골능",
+   "action": "복부 압박(복압 상승), 요추·골반 안정화",
+   "nerve": "늑간신경(T7–T12), L1",
+   "moves": [
+    "trunk.stab"
+   ],
+   "exercises": [
+    "드로인(Abdominal hollowing)",
+    "데드버그",
+    "버드독",
+    "플랭크"
+   ],
+   "stretch": "주로 강화 대상",
+   "syn": [
+    "multifidus",
+    "pelvic_floor",
+    "diaphragm",
+    "int_oblique"
+   ],
+   "ant": [],
+   "tip": "팔다리 움직임 직전에 먼저 수축하는 피드포워드 안정근. 요통 환자에서 수축 지연 보고.",
+   "etym": "복(배) + 횡(가로) — 가로 섬유",
+   "why": "섬유가 가로라서 수축하면 허리띠·코르셋처럼 조인다."
+  },
+  {
+   "id": "ql",
+   "ko": "요방형근",
+   "en": "Quadratus lumborum",
+   "abbr": "QL",
+   "la": "M. quadratus lumborum",
+   "region": "core",
+   "layer": 3,
+   "meshes": [
+    "Quadratus_lumborum_muscle"
+   ],
+   "origin": "장골능 후방, 장요인대",
+   "insertion": "제12늑골 하연, L1–L4 횡돌기",
+   "action": "같은 쪽 측굴, 골반 거상(힙 하이킹), 요추 신전, 제12늑골 고정(흡기)",
+   "nerve": "T12–L4 전지",
+   "moves": [
+    "trunk.latflex",
+    "trunk.ext",
+    "trunk.stab"
+   ],
+   "exercises": [
+    "사이드 플랭크",
+    "수트케이스 캐리",
+    "사이드 벤드"
+   ],
+   "stretch": "서서 다리를 반대쪽 뒤로 꼬고 팔을 머리 위로 들어 옆으로 기울이기",
+   "syn": [
+    "ext_oblique",
+    "int_oblique",
+    "iliocostalis"
+   ],
+   "ant": [],
+   "tip": "중둔근 약화 시 보상적으로 골반을 끌어올리며 과활성 → 한쪽 허리 통증의 흔한 원인.",
+   "etym": "요(허리) + 방형(네모)",
+   "why": "골반과 12번 늑골 사이 옆쪽 → 한쪽이 수축하면 골반을 들어올린다."
+  },
+  {
+   "id": "diaphragm",
+   "ko": "횡격막",
+   "en": "Diaphragm",
+   "la": "Diaphragma",
+   "region": "core",
+   "layer": 3,
+   "meshes": [
+    "Diaphragm"
+   ],
+   "origin": "검상돌기, 제7–12 늑연골 내면, L1–L3 추체(각, crura)",
+   "insertion": "중심건",
+   "action": "주 흡기근(수축 시 하강), 복압 상승",
+   "nerve": "횡격신경 (C3–C5)",
+   "moves": [
+    "breath.insp",
+    "trunk.stab"
+   ],
+   "exercises": [
+    "횡격막(복식) 호흡",
+    "90/90 호흡",
+    "브레이싱"
+   ],
+   "stretch": "호흡 훈련으로 가동성 확보",
+   "syn": [
+    "transversus",
+    "pelvic_floor",
+    "multifidus"
+   ],
+   "ant": [
+    "rectus_abd"
+   ],
+   "tip": "코어 실린더의 '뚜껑'. 흉식 호흡 패턴이면 사각근·상부 승모근이 과사용됨.",
+   "etym": "횡격(가로로 막는) 막 — 가슴과 배 사이",
+   "why": "돔 모양 → 수축하면 납작해지며 내려가 폐를 늘린다(들숨)."
+  },
+  {
+   "id": "pelvic_floor",
+   "ko": "골반저근(항문거근)",
+   "en": "Pelvic floor (Levator ani & coccygeus)",
+   "la": "M. levator ani, M. coccygeus",
+   "region": "core",
+   "layer": 3,
+   "meshes": [
+    "Pubococcygeus_muscle",
+    "Iliococcygeus_muscle",
+    "Pubo-analis_muscle",
+    "Coccygeus_muscle"
+   ],
+   "origin": "치골 후면, 폐쇄근막 건궁, 좌골극",
+   "insertion": "미골, 항문미골인대, 회음체",
+   "action": "골반 장기 지지, 복압에 대한 저항, 배뇨·배변 조절",
+   "nerve": "항문거근 신경(S3–S4), 음부신경",
+   "moves": [
+    "trunk.stab"
+   ],
+   "exercises": [
+    "케겔 운동",
+    "호흡과 연계한 골반저 수축·이완"
+   ],
+   "stretch": "해피 베이비 자세, 깊은 스쿼트에서 호흡",
+   "syn": [
+    "transversus",
+    "diaphragm",
+    "multifidus"
+   ],
+   "ant": [],
+   "tip": "코어 실린더의 '바닥'. 산후·고중량 훈련자에서 기능 평가 필요(과긴장인 경우도 있음).",
+   "etym": "골반 바닥 / 항문거근 = 항문을 들어올림",
+   "why": "해먹처럼 골반 아래를 받친다."
+  },
+  {
+   "id": "biceps",
+   "ko": "상완이두근",
+   "en": "Biceps brachii",
+   "la": "M. biceps brachii",
+   "region": "arm",
+   "layer": 1,
+   "meshes": [
+    "Long_head_of_biceps_brachii",
+    "Short_head_of_biceps_brachii"
+   ],
+   "origin": "장두: 견갑골 관절상결절 / 단두: 오훼돌기",
+   "insertion": "요골 조면, 이두건막",
+   "action": "팔꿈치 굴곡, 전완 회외(강력), 어깨 굴곡 보조",
+   "nerve": "근피신경 (C5–C6)",
+   "moves": [
+    "elbow.flex",
+    "forearm.sup",
+    "shoulder.flex"
+   ],
+   "exercises": [
+    "바벨·덤벨 컬",
+    "친업",
+    "인클라인 덤벨 컬",
+    "해머 컬(보조)"
+   ],
+   "stretch": "팔을 뒤로 뻗어 손바닥을 아래로(회내) 하고 벽을 짚은 채 몸을 돌리기",
+   "syn": [
+    "brachialis",
+    "brachioradialis"
+   ],
+   "ant": [
+    "triceps"
+   ],
+   "tip": "장두 건은 결절간구를 지나 어깨 앞 통증(이두건염)의 원인. 회외 상태에서 가장 강하게 굴곡.",
+   "etym": "상완(위팔) + 이두(머리 2개: 장두·단두)",
+   "why": "요골에 붙어 굽히면서 손바닥을 위로 돌린다(회외)."
+  },
+  {
+   "id": "brachialis",
+   "ko": "상완근",
+   "en": "Brachialis",
+   "la": "M. brachialis",
+   "region": "arm",
+   "layer": 2,
+   "meshes": [
+    "Brachialis_muscle"
+   ],
+   "origin": "상완골 앞면 하부 1/2",
+   "insertion": "척골 조면, 구상돌기",
+   "action": "팔꿈치 굴곡(전완 자세와 무관)",
+   "nerve": "근피신경 (C5–C6), 일부 요골신경",
+   "moves": [
+    "elbow.flex"
+   ],
+   "exercises": [
+    "해머 컬",
+    "리버스 컬",
+    "친업"
+   ],
+   "stretch": "팔꿈치를 완전히 펴고 손목을 뒤로 젖히기",
+   "syn": [
+    "biceps",
+    "brachioradialis"
+   ],
+   "ant": [
+    "triceps"
+   ],
+   "tip": "'팔꿈치 굴곡의 일꾼'. 이두근 아래에 있어 발달하면 팔 두께가 커 보임.",
+   "etym": "상완(위팔)의 근육",
+   "why": "회전하지 않는 척골에 붙어 손 방향과 상관없이 굽힌다 → 굴곡 일꾼."
+  },
+  {
+   "id": "coracobrachialis",
+   "ko": "오훼완근",
+   "en": "Coracobrachialis",
+   "la": "M. coracobrachialis",
+   "region": "arm",
+   "layer": 2,
+   "meshes": [
+    "Coracobrachialis_muscle"
+   ],
+   "origin": "견갑골 오훼돌기",
+   "insertion": "상완골 내측면 중간",
+   "action": "어깨 굴곡·내전 보조",
+   "nerve": "근피신경 (C5–C7)",
+   "moves": [
+    "shoulder.flex",
+    "shoulder.add"
+   ],
+   "exercises": [
+    "케이블 플라이(보조)",
+    "프론트 레이즈(보조)"
+   ],
+   "stretch": "팔을 옆으로 벌려 뒤로 보내기(흉근 스트레칭과 유사)",
+   "syn": [
+    "pec_major_clav",
+    "biceps"
+   ],
+   "ant": [
+    "deltoid_post"
+   ],
+   "tip": "근피신경이 이 근육을 관통함.",
+   "etym": "오훼(까마귀 부리 = 오훼돌기) + 완(팔)",
+   "why": "팔꿈치는 안 지나고 어깨 앞만 지난다 → 어깨 굴곡·내전."
+  },
+  {
+   "id": "triceps",
+   "ko": "상완삼두근",
+   "en": "Triceps brachii",
+   "la": "M. triceps brachii",
+   "region": "arm",
+   "layer": 1,
+   "meshes": [
+    "Long_head_of_triceps_brachii",
+    "Lateral_head_of_triceps_brachii",
+    "Medial_head_of_triceps_brachii"
+   ],
+   "origin": "장두: 견갑골 관절하결절 / 외측두: 상완골 후면(요골신경구 위) / 내측두: 상완골 후면(요골신경구 아래)",
+   "insertion": "척골 주두",
+   "action": "팔꿈치 신전, 장두는 어깨 신전·내전 보조",
+   "nerve": "요골신경 (C6–C8)",
+   "moves": [
+    "elbow.ext",
+    "shoulder.ext"
+   ],
+   "exercises": [
+    "클로즈그립 벤치프레스",
+    "딥스",
+    "오버헤드 익스텐션",
+    "푸시다운"
+   ],
+   "stretch": "팔을 머리 위로 올려 팔꿈치를 굽히고 반대손으로 팔꿈치를 뒤로 누르기",
+   "syn": [
+    "pec_major_sternal",
+    "deltoid_post"
+   ],
+   "ant": [
+    "biceps",
+    "brachialis"
+   ],
+   "tip": "장두는 어깨를 지나는 2관절근 → 오버헤드 익스텐션에서 더 늘어난 상태로 자극.",
+   "etym": "상완 + 삼두(머리 3개: 장·외측·내측두)",
+   "why": "팔꿈치 뒤(주두)에 붙어 편다. 장두만 견갑골 → 어깨 신전도."
+  },
+  {
+   "id": "brachioradialis",
+   "ko": "상완요골근",
+   "en": "Brachioradialis",
+   "la": "M. brachioradialis",
+   "region": "forearm",
+   "layer": 1,
+   "meshes": [
+    "Brachioradialis_muscle"
+   ],
+   "origin": "상완골 외측 과상릉 상부 2/3",
+   "insertion": "요골 경상돌기 기저부",
+   "action": "팔꿈치 굴곡(중립 자세에서 가장 강함), 전완을 중립 위치로",
+   "nerve": "요골신경 (C5–C6)",
+   "moves": [
+    "elbow.flex"
+   ],
+   "exercises": [
+    "해머 컬",
+    "리버스 컬"
+   ],
+   "stretch": "팔꿈치를 펴고 손등을 아래로 손목 굽히기",
+   "syn": [
+    "brachialis",
+    "biceps"
+   ],
+   "ant": [
+    "triceps"
+   ],
+   "tip": "요골신경 지배인데 굴곡근인 예외적인 근육.",
+   "etym": "상완(골) + 요골 — 기시·정지 이름",
+   "why": "팔꿈치 앞 바깥을 지나 팔꿈치를 굽힌다 → 해머컬."
+  },
+  {
+   "id": "pronator_teres",
+   "ko": "원회내근",
+   "en": "Pronator teres",
+   "la": "M. pronator teres",
+   "region": "forearm",
+   "layer": 1,
+   "meshes": [
+    "Superficial_head_of_pronator_teres",
+    "Deep_head_of_pronator_teres"
+   ],
+   "origin": "상완두: 내측상과 / 척골두: 구상돌기",
+   "insertion": "요골 외측면 중간",
+   "action": "전완 회내, 팔꿈치 굴곡 보조",
+   "nerve": "정중신경 (C6–C7)",
+   "moves": [
+    "forearm.pron",
+    "elbow.flex"
+   ],
+   "exercises": [
+    "덤벨 회내 운동",
+    "리스트 롤러"
+   ],
+   "stretch": "팔꿈치를 편 채 손바닥을 위로 최대한 돌리기",
+   "syn": [
+    "fcr"
+   ],
+   "ant": [
+    "supinator",
+    "biceps"
+   ],
+   "tip": "두 갈래 사이로 정중신경이 지나감(회내근 증후군).",
+   "etym": "원(둥근) + 회내근",
+   "why": "내측상과에서 요골 바깥으로 감는다 → 손바닥이 아래로."
+  },
+  {
+   "id": "supinator",
+   "ko": "회외근",
+   "en": "Supinator",
+   "la": "M. supinator",
+   "region": "forearm",
+   "layer": 3,
+   "meshes": [
+    "Supinator"
+   ],
+   "origin": "상완골 외측상과, 요측측부인대, 척골 회외근릉",
+   "insertion": "요골 근위 1/3 외측면",
+   "action": "전완 회외",
+   "nerve": "심요골신경(후골간신경) (C5–C6)",
+   "moves": [
+    "forearm.sup"
+   ],
+   "exercises": [
+    "덤벨 회외 운동"
+   ],
+   "stretch": "팔꿈치를 편 채 손바닥을 아래로 최대한 돌리기",
+   "syn": [
+    "biceps"
+   ],
+   "ant": [
+    "pronator_teres"
+   ],
+   "tip": "후골간신경이 관통(Arcade of Frohse) → 신경 포착 시 손가락 신전 약화.",
+   "etym": "회외근",
+   "why": "요골 뒤를 감싸 풀어주는 방향으로 → 손바닥이 위로."
+  },
+  {
+   "id": "fcr",
+   "ko": "요측수근굴근",
+   "en": "Flexor carpi radialis",
+   "abbr": "FCR",
+   "la": "M. flexor carpi radialis",
+   "region": "forearm",
+   "layer": 1,
+   "meshes": [
+    "Flexor_carpi_radialis"
+   ],
+   "origin": "상완골 내측상과(공통 굴근건)",
+   "insertion": "제2·3 중수골 기저부",
+   "action": "손목 굴곡·요측 편위",
+   "nerve": "정중신경 (C6–C7)",
+   "moves": [
+    "wrist.flex",
+    "wrist.rd"
+   ],
+   "exercises": [
+    "리스트 컬",
+    "그립 운동"
+   ],
+   "stretch": "팔을 펴고 손바닥을 앞으로 한 채 손가락을 뒤로 당기기",
+   "syn": [
+    "palmaris",
+    "fcu",
+    "ecrl"
+   ],
+   "ant": [
+    "ecrl",
+    "ecrb",
+    "ecu"
+   ],
+   "tip": "내측상과염(골프 엘보) 관련 근육군.",
+   "etym": "요측(엄지 쪽) + 수근(손목) + 굴근",
+   "why": "이름 그대로: 손목을 굽히고 엄지 쪽으로 기울인다."
+  },
+  {
+   "id": "palmaris",
+   "ko": "장장근",
+   "en": "Palmaris longus",
+   "la": "M. palmaris longus",
+   "region": "forearm",
+   "layer": 1,
+   "meshes": [
+    "Palmaris_longus_muscle"
+   ],
+   "origin": "상완골 내측상과",
+   "insertion": "굴근지대, 수장건막",
+   "action": "손목 굴곡, 수장건막 긴장",
+   "nerve": "정중신경 (C7–C8)",
+   "moves": [
+    "wrist.flex"
+   ],
+   "exercises": [
+    "리스트 컬"
+   ],
+   "stretch": "요측수근굴근과 동일",
+   "syn": [
+    "fcr",
+    "fcu"
+   ],
+   "ant": [
+    "ecrb"
+   ],
+   "tip": "약 10–15%는 한쪽 또는 양쪽에 없음. 엄지-새끼손가락을 맞대고 손목을 굽히면 확인 가능.",
+   "etym": "장(긴) + 장(손바닥)",
+   "why": "손바닥 건막을 당긴다. 없는 사람도 10–15%."
+  },
+  {
+   "id": "fcu",
+   "ko": "척측수근굴근",
+   "en": "Flexor carpi ulnaris",
+   "abbr": "FCU",
+   "la": "M. flexor carpi ulnaris",
+   "region": "forearm",
+   "layer": 1,
+   "meshes": [
+    "Humeral_head_of_flexor_carpi_ulnaris",
+    "Ulnar_head_of_flexor_carpi_ulnaris"
+   ],
+   "origin": "상완두: 내측상과 / 척골두: 주두, 척골 후연",
+   "insertion": "두상골, 유구골 갈고리, 제5중수골",
+   "action": "손목 굴곡·척측 편위",
+   "nerve": "척골신경 (C7–T1)",
+   "moves": [
+    "wrist.flex",
+    "wrist.ud"
+   ],
+   "exercises": [
+    "리스트 컬",
+    "그립 운동"
+   ],
+   "stretch": "손바닥을 앞으로 한 채 손목을 뒤로 젖히고 엄지 쪽으로 기울이기",
+   "syn": [
+    "fcr",
+    "ecu"
+   ],
+   "ant": [
+    "ecrl",
+    "ecrb"
+   ],
+   "tip": "두 갈래 사이 주관(cubital tunnel)으로 척골신경 통과.",
+   "etym": "척측(새끼 쪽) + 수근 + 굴근",
+   "why": "손목을 굽히고 새끼 쪽으로 기울인다."
+  },
+  {
+   "id": "fds",
+   "ko": "천지굴근",
+   "en": "Flexor digitorum superficialis",
+   "abbr": "FDS",
+   "la": "M. flexor digitorum superficialis",
+   "region": "forearm",
+   "layer": 2,
+   "meshes": [
+    "Humero-ulnar_head_of_flexor_digitorum_superficialis",
+    "Radial_head_of_flexor_digitorum_superficialis"
+   ],
+   "origin": "내측상과, 구상돌기, 요골 앞면",
+   "insertion": "2–5지 중절골 측면",
+   "action": "2–5지 근위지절(PIP) 굴곡, 손목 굴곡 보조",
+   "nerve": "정중신경 (C7–T1)",
+   "moves": [
+    "wrist.flex",
+    "finger.flex"
+   ],
+   "exercises": [
+    "그립 강화(데드행, 파머스 워크)",
+    "핑거 컬"
+   ],
+   "stretch": "손바닥을 앞으로 한 채 손가락 전체를 뒤로 당기기",
+   "syn": [
+    "fcr",
+    "fcu"
+   ],
+   "ant": [
+    "ext_digitorum"
+   ],
+   "tip": "악력 운동에서 주로 쓰이는 손가락 굴곡근.",
+   "etym": "천(얕은) + 지(손가락) + 굴근",
+   "why": "중절골에 붙어 손가락 가운데 마디(PIP)를 굽힌다."
+  },
+  {
+   "id": "ecrl",
+   "ko": "장요측수근신근",
+   "en": "Extensor carpi radialis longus",
+   "abbr": "ECRL",
+   "la": "M. extensor carpi radialis longus",
+   "region": "forearm",
+   "layer": 1,
+   "meshes": [
+    "Extensor_carpi_radialis_longus"
+   ],
+   "origin": "상완골 외측 과상릉 하부 1/3",
+   "insertion": "제2중수골 기저부 후면",
+   "action": "손목 신전·요측 편위",
+   "nerve": "요골신경 (C6–C7)",
+   "moves": [
+    "wrist.ext",
+    "wrist.rd"
+   ],
+   "exercises": [
+    "리버스 리스트 컬",
+    "리버스 컬"
+   ],
+   "stretch": "팔을 펴고 손등을 앞으로 한 채 손목을 아래로 굽히기",
+   "syn": [
+    "ecrb",
+    "fcr"
+   ],
+   "ant": [
+    "fcu",
+    "fcr"
+   ],
+   "tip": "그립 시 손목을 약간 신전 위치로 고정해 악력을 높여줌.",
+   "etym": "장(긴) + 요측 + 수근 + 신근",
+   "why": "손목을 펴고 엄지 쪽으로 기울인다."
+  },
+  {
+   "id": "ecrb",
+   "ko": "단요측수근신근",
+   "en": "Extensor carpi radialis brevis",
+   "abbr": "ECRB",
+   "la": "M. extensor carpi radialis brevis",
+   "region": "forearm",
+   "layer": 1,
+   "meshes": [
+    "Extensor_carpi_radialis_brevis"
+   ],
+   "origin": "상완골 외측상과(공통 신근건)",
+   "insertion": "제3중수골 기저부 후면",
+   "action": "손목 신전·요측 편위 보조",
+   "nerve": "요골신경 심지 (C7–C8)",
+   "moves": [
+    "wrist.ext"
+   ],
+   "exercises": [
+    "리버스 리스트 컬"
+   ],
+   "stretch": "장요측수근신근과 동일",
+   "syn": [
+    "ecrl",
+    "ext_digitorum"
+   ],
+   "ant": [
+    "fcr",
+    "palmaris"
+   ],
+   "tip": "외측상과염(테니스 엘보)에서 가장 흔히 문제가 되는 건.",
+   "etym": "단(짧은) + 요측 + 수근 + 신근",
+   "why": "장요측수근신근 아래, 같은 작용 → 테니스 엘보 단골."
+  },
+  {
+   "id": "ext_digitorum",
+   "ko": "지신근",
+   "en": "Extensor digitorum",
+   "la": "M. extensor digitorum",
+   "region": "forearm",
+   "layer": 1,
+   "meshes": [
+    "Extensor_digitorum"
+   ],
+   "origin": "상완골 외측상과",
+   "insertion": "2–5지 신전건막(중·원위지골)",
+   "action": "2–5지 신전, 손목 신전 보조",
+   "nerve": "후골간신경 (C7–C8)",
+   "moves": [
+    "wrist.ext",
+    "finger.ext"
+   ],
+   "exercises": [
+    "밴드 손가락 벌리기·펴기"
+   ],
+   "stretch": "주먹을 쥐고 손목을 아래로 굽히기",
+   "syn": [
+    "ecrb",
+    "ecu"
+   ],
+   "ant": [
+    "fds"
+   ],
+   "tip": "그립 운동만 하면 굴곡근 편중 → 신근 운동으로 균형.",
+   "etym": "지(손가락) + 신근",
+   "why": "손등 쪽을 지나 손가락을 편다."
+  },
+  {
+   "id": "ecu",
+   "ko": "척측수근신근",
+   "en": "Extensor carpi ulnaris",
+   "abbr": "ECU",
+   "la": "M. extensor carpi ulnaris",
+   "region": "forearm",
+   "layer": 1,
+   "meshes": [
+    "Humeral_head_of_extensor_carpi_ulnaris",
+    "Ulnar_head_of_extensor_carpi_ulnaris"
+   ],
+   "origin": "외측상과, 척골 후연",
+   "insertion": "제5중수골 기저부",
+   "action": "손목 신전·척측 편위",
+   "nerve": "후골간신경 (C7–C8)",
+   "moves": [
+    "wrist.ext",
+    "wrist.ud"
+   ],
+   "exercises": [
+    "리버스 리스트 컬"
+   ],
+   "stretch": "손목을 굽히고 엄지 쪽으로 기울이기",
+   "syn": [
+    "fcu",
+    "ext_digitorum"
+   ],
+   "ant": [
+    "fcr",
+    "ecrl"
+   ],
+   "tip": "척측 손목 통증(TFCC 주변)과 관련.",
+   "etym": "척측(새끼 쪽) + 수근 + 신근",
+   "why": "손목을 펴고 새끼 쪽으로 기울인다."
+  },
+  {
+   "id": "glute_max",
+   "ko": "대둔근",
+   "en": "Gluteus maximus",
+   "abbr": "Glutes",
+   "la": "M. gluteus maximus",
+   "region": "hip",
+   "layer": 1,
+   "meshes": [
+    "Gluteus_maximus_muscle"
+   ],
+   "origin": "장골 후면(후둔근선 뒤), 천골·미골 후면, 천결절인대, 흉요근막",
+   "insertion": "장경인대, 대퇴골 둔근 조면",
+   "action": "고관절 신전·외회전, 상부 섬유는 외전",
+   "nerve": "하둔신경 (L5–S2)",
+   "moves": [
+    "hip.ext",
+    "hip.er",
+    "hip.abd"
+   ],
+   "exercises": [
+    "힙 쓰러스트",
+    "스쿼트",
+    "루마니안 데드리프트",
+    "런지",
+    "글루트 브릿지"
+   ],
+   "stretch": "누워서 한쪽 무릎을 반대쪽 어깨 방향으로 당기기, 피전 포즈",
+   "syn": [
+    "hamstrings_bf",
+    "semitendinosus",
+    "adductor_magnus"
+   ],
+   "ant": [
+    "psoas",
+    "iliacus",
+    "rectus_femoris"
+   ],
+   "tip": "좌식 생활에서 억제되기 쉬움('둔근 기억상실'). 장요근 단축과 함께 하부교차증후군 형성.",
+   "etym": "둔(엉덩이) + 대(큰)",
+   "why": "골반 뒤에서 대퇴골 뒤로 → 다리를 뒤로 민다."
+  },
+  {
+   "id": "glute_med",
+   "ko": "중둔근",
+   "en": "Gluteus medius",
+   "la": "M. gluteus medius",
+   "region": "hip",
+   "layer": 2,
+   "meshes": [
+    "Gluteus_medius_muscle"
+   ],
+   "origin": "장골 외면(전·후둔근선 사이)",
+   "insertion": "대전자 외측면",
+   "action": "고관절 외전, 전방섬유 내회전·후방섬유 외회전, 한 발 서기 시 골반 안정화",
+   "nerve": "상둔신경 (L4–S1)",
+   "moves": [
+    "hip.abd",
+    "hip.ir",
+    "hip.er"
+   ],
+   "exercises": [
+    "사이드라잉 힙 어브덕션",
+    "클램쉘",
+    "몬스터 워크",
+    "싱글레그 데드리프트"
+   ],
+   "stretch": "서서 다리를 반대쪽 뒤로 꼬고 골반을 바깥으로 밀기",
+   "syn": [
+    "glute_min",
+    "tfl"
+   ],
+   "ant": [
+    "adductor_longus",
+    "adductor_magnus"
+   ],
+   "tip": "약화 시 트렌델렌버그 징후, 스쿼트·런지에서 무릎이 안으로 모임(knee valgus).",
+   "etym": "둔 + 중(중간)",
+   "why": "골반 옆에서 대전자 위로 → 다리를 옆으로, 골반 수평 유지."
+  },
+  {
+   "id": "glute_min",
+   "ko": "소둔근",
+   "en": "Gluteus minimus",
+   "la": "M. gluteus minimus",
+   "region": "hip",
+   "layer": 3,
+   "meshes": [
+    "Gluteus_minimus_muscle"
+   ],
+   "origin": "장골 외면(전·하둔근선 사이)",
+   "insertion": "대전자 앞면",
+   "action": "고관절 외전·내회전, 골반 안정화",
+   "nerve": "상둔신경 (L4–S1)",
+   "moves": [
+    "hip.abd",
+    "hip.ir"
+   ],
+   "exercises": [
+    "사이드라잉 힙 어브덕션(약간 내회전)",
+    "사이드 플랭크 힙 어브덕션"
+   ],
+   "stretch": "중둔근과 동일",
+   "syn": [
+    "glute_med",
+    "tfl"
+   ],
+   "ant": [
+    "adductor_longus"
+   ],
+   "tip": "중둔근 아래 깊은 층. 트리거포인트 시 좌골신경통과 비슷한 다리 바깥 방사통.",
+   "etym": "둔 + 소(작은) — 가장 깊고 앞쪽",
+   "why": "대전자 앞면에 붙어 외전 + 내회전."
+  },
+  {
+   "id": "tfl",
+   "ko": "대퇴근막장근",
+   "en": "Tensor fasciae latae",
+   "abbr": "TFL",
+   "la": "M. tensor fasciae latae",
+   "region": "hip",
+   "layer": 1,
+   "meshes": [
+    "Tensor_fasciae_latae",
+    "Iliotibial_tract"
+   ],
+   "origin": "전상장골극(ASIS), 장골능 앞쪽",
+   "insertion": "장경인대(→ 경골 Gerdy 결절)",
+   "action": "고관절 굴곡·외전·내회전, 장경인대 긴장",
+   "nerve": "상둔신경 (L4–S1)",
+   "moves": [
+    "hip.flex",
+    "hip.abd",
+    "hip.ir"
+   ],
+   "exercises": [
+    "별도 강화보다 둔근과의 균형 관리"
+   ],
+   "stretch": "서서 다리를 뒤로 꼬아 골반을 옆으로 밀기, 폼롤러(근복 부위)",
+   "syn": [
+    "glute_med",
+    "rectus_femoris"
+   ],
+   "ant": [
+    "adductor_longus",
+    "glute_max"
+   ],
+   "tip": "중둔근 약화 시 대신 과활성. 3D에는 장경인대(ITB)도 함께 표시됨.",
+   "etym": "대퇴(허벅지) 근막을 장(긴장)시키는 근육",
+   "why": "골반 앞옆에서 장경인대로 → 굴곡·외전·내회전."
+  },
+  {
+   "id": "piriformis",
+   "ko": "이상근",
+   "en": "Piriformis",
+   "la": "M. piriformis",
+   "region": "hip",
+   "layer": 3,
+   "meshes": [
+    "Piriformis_muscle"
+   ],
+   "origin": "천골 앞면(S2–S4)",
+   "insertion": "대전자 상연",
+   "action": "고관절 외회전(신전 시), 굴곡 60–90° 이상에서 외전·내회전 경향",
+   "nerve": "이상근 신경 (S1–S2)",
+   "moves": [
+    "hip.er",
+    "hip.abd"
+   ],
+   "exercises": [
+    "클램쉘",
+    "힙 외회전 밴드"
+   ],
+   "stretch": "누워서 다리를 4자로 꼬아 무릎을 반대쪽 어깨로 당기기",
+   "syn": [
+    "gemelli",
+    "obturator_int",
+    "quadratus_fem"
+   ],
+   "ant": [
+    "glute_min",
+    "tfl"
+   ],
+   "tip": "아래로 좌골신경이 지나감(일부는 관통) → 이상근 증후군.",
+   "etym": "이상(배 梨 모양)",
+   "why": "천골 앞면에서 대전자로 고관절 뒤를 가로지른다 → 외회전. 좌골신경 바로 옆."
+  },
+  {
+   "id": "gemelli",
+   "ko": "상·하쌍자근",
+   "en": "Gemelli (superior & inferior)",
+   "la": "Mm. gemelli superior et inferior",
+   "region": "hip",
+   "layer": 3,
+   "meshes": [
+    "Superior_gemellus_muscle",
+    "Inferior_gemellus_muscle"
+   ],
+   "origin": "상: 좌골극 / 하: 좌골결절 상부",
+   "insertion": "내폐쇄근 건과 함께 대전자 내측면",
+   "action": "고관절 외회전, 대퇴골두 안정화",
+   "nerve": "상: 내폐쇄근 신경(L5–S2) / 하: 대퇴방형근 신경(L4–S1)",
+   "moves": [
+    "hip.er"
+   ],
+   "exercises": [
+    "클램쉘",
+    "시티드 힙 외회전"
+   ],
+   "stretch": "이상근 스트레칭과 동일",
+   "syn": [
+    "obturator_int",
+    "piriformis"
+   ],
+   "ant": [
+    "glute_min"
+   ],
+   "tip": "심부 외회전근 6개(이상근·상쌍자근·내폐쇄근·하쌍자근·외폐쇄근·대퇴방형근) 중 2개.",
+   "etym": "쌍자(쌍둥이) — 위·아래 2개",
+   "why": "내폐쇄근 위아래에 붙어 함께 외회전."
+  },
+  {
+   "id": "obturator_int",
+   "ko": "내폐쇄근",
+   "en": "Obturator internus",
+   "la": "M. obturator internus",
+   "region": "hip",
+   "layer": 3,
+   "meshes": [
+    "Obturator_internus"
+   ],
+   "origin": "폐쇄막 내면, 폐쇄공 주변 골반 내면",
+   "insertion": "대전자 내측면",
+   "action": "고관절 외회전, 굴곡 시 외전",
+   "nerve": "내폐쇄근 신경 (L5–S2)",
+   "moves": [
+    "hip.er"
+   ],
+   "exercises": [
+    "클램쉘"
+   ],
+   "stretch": "이상근 스트레칭과 동일",
+   "syn": [
+    "gemelli",
+    "piriformis"
+   ],
+   "ant": [
+    "glute_min"
+   ],
+   "tip": "골반 안쪽에서 시작해 소좌골공으로 나와 90° 꺾임. 골반저와 근막으로 연결.",
+   "etym": "폐쇄(폐쇄공을 막는) + 내(안쪽 면)",
+   "why": "골반 안에서 나와 좌골 뒤로 꺾여 대전자로 → 외회전."
+  },
+  {
+   "id": "obturator_ext",
+   "ko": "외폐쇄근",
+   "en": "Obturator externus",
+   "la": "M. obturator externus",
+   "region": "hip",
+   "layer": 3,
+   "meshes": [
+    "Obturator_externus"
+   ],
+   "origin": "폐쇄막 외면, 폐쇄공 주변",
+   "insertion": "대퇴골 전자와",
+   "action": "고관절 외회전, 대퇴골두 안정화",
+   "nerve": "폐쇄신경 (L3–L4)",
+   "moves": [
+    "hip.er"
+   ],
+   "exercises": [
+    "힙 외회전 운동"
+   ],
+   "stretch": "고관절 내회전 스트레칭",
+   "syn": [
+    "quadratus_fem"
+   ],
+   "ant": [
+    "glute_min"
+   ],
+   "tip": "심부 외회전근 중 유일하게 폐쇄신경 지배.",
+   "etym": "폐쇄 + 외(바깥 면)",
+   "why": "대퇴골 목 아래를 감아 돈다 → 외회전. 이름처럼 폐쇄신경."
+  },
+  {
+   "id": "quadratus_fem",
+   "ko": "대퇴방형근",
+   "en": "Quadratus femoris",
+   "la": "M. quadratus femoris",
+   "region": "hip",
+   "layer": 3,
+   "meshes": [
+    "Quadratus_femoris_muscle"
+   ],
+   "origin": "좌골결절 외측연",
+   "insertion": "대퇴골 전자간릉(방형결절)",
+   "action": "고관절 외회전",
+   "nerve": "대퇴방형근 신경 (L4–S1)",
+   "moves": [
+    "hip.er"
+   ],
+   "exercises": [
+    "클램쉘",
+    "힙 외회전 밴드"
+   ],
+   "stretch": "고관절 내회전 스트레칭",
+   "syn": [
+    "gemelli",
+    "obturator_ext"
+   ],
+   "ant": [
+    "glute_min",
+    "tfl"
+   ],
+   "tip": "심부 외회전근 중 가장 아래쪽의 사각형 근육.",
+   "etym": "대퇴 + 방형(네모)",
+   "why": "좌골결절에서 대퇴골로 가로 → 외회전."
+  },
+  {
+   "id": "psoas",
+   "ko": "대요근",
+   "en": "Psoas major",
+   "la": "M. psoas major",
+   "region": "hip",
+   "layer": 3,
+   "meshes": [
+    "Psoas_major"
+   ],
+   "origin": "T12–L5 추체 측면, 추간판, 요추 횡돌기",
+   "insertion": "대퇴골 소전자(장골근과 합쳐 장요근)",
+   "action": "고관절 굴곡, 요추 안정화·같은 쪽 측굴",
+   "nerve": "요신경총 (L1–L3)",
+   "moves": [
+    "hip.flex",
+    "trunk.flex",
+    "trunk.stab"
+   ],
+   "exercises": [
+    "행잉 니 레이즈",
+    "시티드 레그 레이즈",
+    "마칭"
+   ],
+   "stretch": "런지 자세(하프 닐링)에서 골반 후방경사 후 앞으로 체중 이동",
+   "syn": [
+    "iliacus",
+    "rectus_femoris"
+   ],
+   "ant": [
+    "glute_max",
+    "hamstrings_bf"
+   ],
+   "tip": "단축 시 골반 전방경사·요추 과전만. 토마스 테스트로 평가.",
+   "etym": "요(허리) + 대(큰)",
+   "why": "요추에서 골반 앞을 지나 소전자로 → 다리를 들어올린다."
+  },
+  {
+   "id": "iliacus",
+   "ko": "장골근",
+   "en": "Iliacus",
+   "la": "M. iliacus",
+   "region": "hip",
+   "layer": 3,
+   "meshes": [
+    "Iliacus_muscle"
+   ],
+   "origin": "장골와, 장골능 내측 상부, 천골 익",
+   "insertion": "대퇴골 소전자",
+   "action": "고관절 굴곡, 골반 전방경사",
+   "nerve": "대퇴신경 (L2–L3)",
+   "moves": [
+    "hip.flex"
+   ],
+   "exercises": [
+    "행잉 니 레이즈",
+    "마칭"
+   ],
+   "stretch": "대요근과 동일(하프 닐링 힙 플렉서 스트레칭)",
+   "syn": [
+    "psoas",
+    "rectus_femoris",
+    "tfl"
+   ],
+   "ant": [
+    "glute_max"
+   ],
+   "tip": "대요근과 함께 '장요근'. 고관절 굴곡 90° 이상에서 주로 작용.",
+   "etym": "장골의 근육",
+   "why": "골반 안쪽(장골와)에서 소전자로 → 굴곡, 골반 전방경사."
+  },
+  {
+   "id": "rectus_femoris",
+   "ko": "대퇴직근",
+   "en": "Rectus femoris",
+   "la": "M. rectus femoris",
+   "region": "thigh",
+   "layer": 1,
+   "meshes": [
+    "Rectus_femoris_muscle"
+   ],
+   "origin": "직두: 하전장골극(AIIS) / 반사두: 관골구 상연",
+   "insertion": "슬개골 → 슬개인대 → 경골 조면",
+   "action": "무릎 신전, 고관절 굴곡",
+   "nerve": "대퇴신경 (L2–L4)",
+   "moves": [
+    "knee.ext",
+    "hip.flex"
+   ],
+   "exercises": [
+    "스쿼트",
+    "레그 익스텐션",
+    "런지",
+    "시시 스쿼트"
+   ],
+   "stretch": "서서 발을 엉덩이로 당기며 골반을 앞으로 밀기",
+   "syn": [
+    "vastus_lat",
+    "vastus_med",
+    "psoas"
+   ],
+   "ant": [
+    "hamstrings_bf",
+    "semitendinosus",
+    "glute_max"
+   ],
+   "tip": "대퇴사두근 중 유일한 2관절근. 단축 시 골반 전방경사(엘리 테스트).",
+   "etym": "대퇴 + 직(곧은) — 골반에서 곧게 내려옴",
+   "why": "골반에서 시작해 고관절도 지난다 → 무릎 신전 + 고관절 굴곡(2관절근)."
+  },
+  {
+   "id": "vastus_lat",
+   "ko": "외측광근",
+   "en": "Vastus lateralis",
+   "la": "M. vastus lateralis",
+   "region": "thigh",
+   "layer": 1,
+   "meshes": [
+    "Vastus_lateralis_muscle"
+   ],
+   "origin": "대전자, 조선 외측순",
+   "insertion": "슬개골 외측 → 슬개인대 → 경골 조면",
+   "action": "무릎 신전",
+   "nerve": "대퇴신경 (L2–L4)",
+   "moves": [
+    "knee.ext"
+   ],
+   "exercises": [
+    "스쿼트",
+    "레그 프레스",
+    "레그 익스텐션"
+   ],
+   "stretch": "대퇴직근 스트레칭과 동일(무릎 최대 굴곡)",
+   "syn": [
+    "vastus_med",
+    "vastus_int",
+    "rectus_femoris"
+   ],
+   "ant": [
+    "hamstrings_bf"
+   ],
+   "tip": "대퇴사두근 중 가장 큼. 내측광근 대비 과우세하면 슬개골이 외측으로 끌림.",
+   "etym": "외측(바깥) + 광(넓은)",
+   "why": "대퇴골 바깥에서 슬개골로 → 무릎 신전. 사두근 중 가장 크다."
+  },
+  {
+   "id": "vastus_med",
+   "ko": "내측광근",
+   "en": "Vastus medialis",
+   "abbr": "VMO",
+   "la": "M. vastus medialis",
+   "region": "thigh",
+   "layer": 1,
+   "meshes": [
+    "Vastus_medialis_muscle"
+   ],
+   "origin": "전자간선, 조선 내측순",
+   "insertion": "슬개골 내측 → 슬개인대 → 경골 조면",
+   "action": "무릎 신전, 사선 섬유(VMO)는 슬개골 내측 안정화",
+   "nerve": "대퇴신경 (L2–L4)",
+   "moves": [
+    "knee.ext"
+   ],
+   "exercises": [
+    "스쿼트(깊게)",
+    "스텝다운",
+    "터미널 니 익스텐션"
+   ],
+   "stretch": "무릎 최대 굴곡",
+   "syn": [
+    "vastus_lat",
+    "vastus_int"
+   ],
+   "ant": [
+    "hamstrings_bf",
+    "semitendinosus"
+   ],
+   "tip": "슬개대퇴 통증 재활에서 자주 언급되는 '눈물방울' 근육.",
+   "etym": "내측(안쪽) + 광(넓은) — 무릎 위 물방울(VMO)",
+   "why": "슬개골 안쪽을 당겨 바깥으로 빠지지 않게 잡는다."
+  },
+  {
+   "id": "vastus_int",
+   "ko": "중간광근",
+   "en": "Vastus intermedius",
+   "la": "M. vastus intermedius",
+   "region": "thigh",
+   "layer": 3,
+   "meshes": [
+    "Vastus_intermedius_muscle"
+   ],
+   "origin": "대퇴골 몸통 앞·외측면 상부 2/3",
+   "insertion": "슬개골 상연 → 슬개인대 → 경골 조면",
+   "action": "무릎 신전",
+   "nerve": "대퇴신경 (L2–L4)",
+   "moves": [
+    "knee.ext"
+   ],
+   "exercises": [
+    "스쿼트",
+    "레그 프레스"
+   ],
+   "stretch": "무릎 최대 굴곡",
+   "syn": [
+    "vastus_lat",
+    "vastus_med"
+   ],
+   "ant": [
+    "hamstrings_bf"
+   ],
+   "tip": "대퇴직근 바로 아래에 숨어 있음(층 벗기기로 확인).",
+   "etym": "중간 + 광(넓은) — 대퇴직근 바로 밑",
+   "why": "대퇴골 앞면에서 슬개골로 → 무릎 신전."
+  },
+  {
+   "id": "sartorius",
+   "ko": "봉공근",
+   "en": "Sartorius",
+   "la": "M. sartorius",
+   "region": "thigh",
+   "layer": 1,
+   "meshes": [
+    "Sartorius_muscle"
+   ],
+   "origin": "전상장골극(ASIS)",
+   "insertion": "경골 근위부 내측면(거위발)",
+   "action": "고관절 굴곡·외전·외회전, 무릎 굴곡·내회전",
+   "nerve": "대퇴신경 (L2–L3)",
+   "moves": [
+    "hip.flex",
+    "hip.abd",
+    "hip.er",
+    "knee.flex"
+   ],
+   "exercises": [
+    "별도 운동보다 복합 동작에서 활성"
+   ],
+   "stretch": "하프 닐링 힙 플렉서 스트레칭 + 고관절 내회전",
+   "syn": [
+    "psoas",
+    "gracilis",
+    "semitendinosus"
+   ],
+   "ant": [
+    "adductor_longus",
+    "tfl"
+   ],
+   "tip": "인체에서 가장 긴 근육. 양반다리 자세를 만드는 근육. 거위발(Pes anserinus) 구성.",
+   "etym": "봉공(재봉사) — 재봉사 자세(양반다리)를 만듦",
+   "why": "골반 앞에서 무릎 안쪽으로 대각선 → 굴곡·외전·외회전 + 무릎 굴곡 = 양반다리. 몸에서 가장 긴 근육."
+  },
+  {
+   "id": "hamstrings_bf",
+   "ko": "대퇴이두근",
+   "en": "Biceps femoris",
+   "la": "M. biceps femoris",
+   "region": "thigh",
+   "layer": 1,
+   "meshes": [
+    "Long_head_of_biceps_femoris",
+    "Short_head_of_biceps_femoris"
+   ],
+   "origin": "장두: 좌골결절 / 단두: 조선 외측순",
+   "insertion": "비골두",
+   "action": "무릎 굴곡·외회전, 장두는 고관절 신전",
+   "nerve": "장두: 경골신경 / 단두: 총비골신경 (L5–S2)",
+   "moves": [
+    "knee.flex",
+    "hip.ext"
+   ],
+   "exercises": [
+    "루마니안 데드리프트",
+    "라잉 레그 컬",
+    "노르딕 햄스트링 컬",
+    "굿모닝"
+   ],
+   "stretch": "누워서 다리를 편 채 들어올리기, 서서 발을 받침대에 올리고 상체 숙이기",
+   "syn": [
+    "semitendinosus",
+    "semimembranosus",
+    "glute_max"
+   ],
+   "ant": [
+    "rectus_femoris",
+    "vastus_lat"
+   ],
+   "tip": "햄스트링 중 바깥쪽. 스프린트 중 장두 손상이 가장 흔함(노르딕 컬로 예방).",
+   "etym": "대퇴 + 이두(머리 2개)",
+   "why": "바깥쪽 비골두에 붙어 무릎을 굽히고 바깥으로 돌린다."
+  },
+  {
+   "id": "semitendinosus",
+   "ko": "반건양근",
+   "en": "Semitendinosus",
+   "la": "M. semitendinosus",
+   "region": "thigh",
+   "layer": 1,
+   "meshes": [
+    "Semitendinosus_muscle"
+   ],
+   "origin": "좌골결절",
+   "insertion": "경골 근위부 내측면(거위발)",
+   "action": "무릎 굴곡·내회전, 고관절 신전",
+   "nerve": "경골신경 (L5–S2)",
+   "moves": [
+    "knee.flex",
+    "hip.ext",
+    "hip.ir"
+   ],
+   "exercises": [
+    "노르딕 햄스트링 컬",
+    "레그 컬",
+    "루마니안 데드리프트"
+   ],
+   "stretch": "다리 편 채 상체 숙이기 + 발끝 바깥으로",
+   "syn": [
+    "semimembranosus",
+    "hamstrings_bf"
+   ],
+   "ant": [
+    "rectus_femoris",
+    "vastus_med"
+   ],
+   "tip": "긴 건(tendon)이 특징이며 ACL 재건술 이식건으로 많이 사용.",
+   "etym": "반(절반) + 건(힘줄) + 양 — 아래 절반이 힘줄",
+   "why": "좌골결절에서 거위발로 → 무릎 굽히고 안으로 돌림."
+  },
+  {
+   "id": "semimembranosus",
+   "ko": "반막양근",
+   "en": "Semimembranosus",
+   "la": "M. semimembranosus",
+   "region": "thigh",
+   "layer": 2,
+   "meshes": [
+    "Semimembranosus_muscle"
+   ],
+   "origin": "좌골결절",
+   "insertion": "경골 내측과 후면",
+   "action": "무릎 굴곡·내회전, 고관절 신전",
+   "nerve": "경골신경 (L5–S2)",
+   "moves": [
+    "knee.flex",
+    "hip.ext",
+    "hip.ir"
+   ],
+   "exercises": [
+    "레그 컬",
+    "루마니안 데드리프트"
+   ],
+   "stretch": "반건양근과 동일",
+   "syn": [
+    "semitendinosus",
+    "adductor_magnus"
+   ],
+   "ant": [
+    "rectus_femoris"
+   ],
+   "tip": "반건양근 아래 깊이 위치한 넓은 근육. 반월판(내측)과 연결.",
+   "etym": "반(절반) + 막(막 모양 힘줄) + 양",
+   "why": "반건양근보다 깊고, 경골 내측과 뒤에 붙는다."
+  },
+  {
+   "id": "adductor_longus",
+   "ko": "장내전근",
+   "en": "Adductor longus",
+   "la": "M. adductor longus",
+   "region": "thigh",
+   "layer": 1,
+   "meshes": [
+    "Adductor_longus"
+   ],
+   "origin": "치골체 앞면(치골결절 아래)",
+   "insertion": "조선 중간 1/3",
+   "action": "고관절 내전, 굴곡 보조",
+   "nerve": "폐쇄신경 (L2–L4)",
+   "moves": [
+    "hip.add",
+    "hip.flex"
+   ],
+   "exercises": [
+    "코펜하겐 플랭크",
+    "케이블 힙 어덕션",
+    "와이드 스쿼트"
+   ],
+   "stretch": "버터플라이 스트레칭, 측면 런지",
+   "syn": [
+    "adductor_brevis",
+    "pectineus",
+    "gracilis"
+   ],
+   "ant": [
+    "glute_med",
+    "tfl"
+   ],
+   "tip": "서혜부 염좌(사타구니 부상)에서 가장 흔히 손상되는 근육.",
+   "etym": "장(긴) + 내전근",
+   "why": "치골에서 조선 가운데로 → 다리를 모은다."
+  },
+  {
+   "id": "adductor_brevis",
+   "ko": "단내전근",
+   "en": "Adductor brevis",
+   "la": "M. adductor brevis",
+   "region": "thigh",
+   "layer": 2,
+   "meshes": [
+    "Adductor_brevis"
+   ],
+   "origin": "치골체·치골 하지",
+   "insertion": "조선 상부, 치골근선",
+   "action": "고관절 내전, 굴곡 보조",
+   "nerve": "폐쇄신경 (L2–L4)",
+   "moves": [
+    "hip.add",
+    "hip.flex"
+   ],
+   "exercises": [
+    "코펜하겐 플랭크",
+    "힙 어덕션"
+   ],
+   "stretch": "버터플라이 스트레칭",
+   "syn": [
+    "adductor_longus",
+    "pectineus"
+   ],
+   "ant": [
+    "glute_med"
+   ],
+   "tip": "장내전근 뒤에 있으며 폐쇄신경 전지·후지 사이에 위치.",
+   "etym": "단(짧은) + 내전근",
+   "why": "장내전근 뒤에 숨은 짧은 내전근."
+  },
+  {
+   "id": "adductor_magnus",
+   "ko": "대내전근",
+   "en": "Adductor magnus",
+   "la": "M. adductor magnus",
+   "region": "thigh",
+   "layer": 2,
+   "meshes": [
+    "Adductor_magnus",
+    "(Adductor_minimus)"
+   ],
+   "origin": "내전근부: 치골 하지·좌골지 / 햄스트링부: 좌골결절",
+   "insertion": "조선 전체, 대퇴골 내전근 결절",
+   "action": "고관절 내전, 내전근부는 굴곡 보조, 햄스트링부는 신전",
+   "nerve": "폐쇄신경(내전근부), 경골신경(햄스트링부) (L2–L4)",
+   "moves": [
+    "hip.add",
+    "hip.ext"
+   ],
+   "exercises": [
+    "와이드 스쿼트",
+    "스모 데드리프트",
+    "코펜하겐 플랭크"
+   ],
+   "stretch": "넓게 앉아 상체 앞으로 숙이기(스트래들)",
+   "syn": [
+    "glute_max",
+    "hamstrings_bf",
+    "adductor_longus"
+   ],
+   "ant": [
+    "glute_med",
+    "psoas"
+   ],
+   "tip": "내전근 중 가장 크며 깊은 스쿼트 바닥에서 강력한 고관절 신전근으로 작용.",
+   "etym": "대(큰) + 내전근 — 가장 크다",
+   "why": "앞부분은 내전, 좌골결절에서 오는 뒷부분은 햄스트링처럼 신전."
+  },
+  {
+   "id": "gracilis",
+   "ko": "박근",
+   "en": "Gracilis",
+   "la": "M. gracilis",
+   "region": "thigh",
+   "layer": 1,
+   "meshes": [
+    "Gracilis_muscle"
+   ],
+   "origin": "치골체 하부, 치골 하지",
+   "insertion": "경골 근위부 내측면(거위발)",
+   "action": "고관절 내전, 무릎 굴곡·내회전",
+   "nerve": "폐쇄신경 (L2–L3)",
+   "moves": [
+    "hip.add",
+    "knee.flex"
+   ],
+   "exercises": [
+    "힙 어덕션",
+    "코펜하겐 플랭크"
+   ],
+   "stretch": "다리를 넓게 벌리고 무릎 편 채 옆으로 런지",
+   "syn": [
+    "sartorius",
+    "semitendinosus",
+    "adductor_longus"
+   ],
+   "ant": [
+    "glute_med"
+   ],
+   "tip": "내전근 중 유일하게 무릎을 지나는 2관절근. 거위발 구성(봉공근·박근·반건양근 = 'SGT').",
+   "etym": "박(얇은·가느다란)",
+   "why": "내전근 중 유일하게 무릎 아래(거위발)까지 → 무릎 굴곡도."
+  },
+  {
+   "id": "pectineus",
+   "ko": "치골근",
+   "en": "Pectineus",
+   "la": "M. pectineus",
+   "region": "thigh",
+   "layer": 2,
+   "meshes": [
+    "Pectineus_muscle"
+   ],
+   "origin": "치골 상지의 치골빗(pecten)",
+   "insertion": "대퇴골 치골근선",
+   "action": "고관절 굴곡·내전",
+   "nerve": "대퇴신경 (± 폐쇄신경) (L2–L3)",
+   "moves": [
+    "hip.flex",
+    "hip.add"
+   ],
+   "exercises": [
+    "힙 어덕션",
+    "레그 레이즈(보조)"
+   ],
+   "stretch": "버터플라이 스트레칭 + 하프 닐링 힙 플렉서",
+   "syn": [
+    "adductor_longus",
+    "psoas",
+    "iliacus"
+   ],
+   "ant": [
+    "glute_max",
+    "glute_med"
+   ],
+   "tip": "대퇴삼각의 바닥을 이루는 근육.",
+   "etym": "치골(빗 = pecten)의 근육",
+   "why": "치골 앞에서 대퇴골로 → 굴곡 + 내전. 앞쪽이라 대퇴신경."
+  },
+  {
+   "id": "tibialis_ant",
+   "ko": "전경골근",
+   "en": "Tibialis anterior",
+   "la": "M. tibialis anterior",
+   "region": "leg",
+   "layer": 1,
+   "meshes": [
+    "Tibialis_anterior_muscle"
+   ],
+   "origin": "경골 외측과·외측면 상부 2/3, 골간막",
+   "insertion": "내측 설상골, 제1중족골 기저부",
+   "action": "발목 배측굴곡, 발 내번, 내측 종아치 지지",
+   "nerve": "심비골신경 (L4–L5)",
+   "moves": [
+    "ankle.df",
+    "foot.inv"
+   ],
+   "exercises": [
+    "토 레이즈(티비알리스 레이즈)",
+    "힐 워크"
+   ],
+   "stretch": "무릎을 꿇고 발등을 바닥에 대고 뒤로 앉기",
+   "syn": [
+    "edl",
+    "ehl"
+   ],
+   "ant": [
+    "gastrocnemius",
+    "soleus"
+   ],
+   "tip": "약화 시 족하수(drop foot). 신스플린트(전방) 관련.",
+   "etym": "전(앞) + 경골 — 정강이 앞 근육",
+   "why": "발목 앞을 지나 발 안쪽에 붙는다 → 발등 들기 + 내번."
+  },
+  {
+   "id": "edl",
+   "ko": "장지신근",
+   "en": "Extensor digitorum longus",
+   "abbr": "EDL",
+   "la": "M. extensor digitorum longus",
+   "region": "leg",
+   "layer": 1,
+   "meshes": [
+    "Extensor_digitorum_longus",
+    "Tendon_of_extensor_digitorum_longus"
+   ],
+   "origin": "경골 외측과, 비골 앞면 상부 3/4, 골간막",
+   "insertion": "2–5지 중·원위지골",
+   "action": "2–5지 신전, 발목 배측굴곡, 외번",
+   "nerve": "심비골신경 (L5–S1)",
+   "moves": [
+    "toe.ext",
+    "ankle.df",
+    "foot.ev"
+   ],
+   "exercises": [
+    "토 레이즈",
+    "발가락 들기"
+   ],
+   "stretch": "발등 펴고 발가락을 아래로 굽히기",
+   "syn": [
+    "tibialis_ant",
+    "ehl"
+   ],
+   "ant": [
+    "gastrocnemius"
+   ],
+   "tip": "건이 발등에서 4갈래로 나뉨.",
+   "etym": "장(긴) + 지(발가락) + 신근",
+   "why": "발등을 지나 발가락 2–5를 편다."
+  },
+  {
+   "id": "ehl",
+   "ko": "장무지신근",
+   "en": "Extensor hallucis longus",
+   "abbr": "EHL",
+   "la": "M. extensor hallucis longus",
+   "region": "leg",
+   "layer": 2,
+   "meshes": [
+    "Extensor_hallucis_longus"
+   ],
+   "origin": "비골 앞면 중간, 골간막",
+   "insertion": "엄지발가락 원위지골 기저부",
+   "action": "엄지발가락 신전, 발목 배측굴곡",
+   "nerve": "심비골신경 (L5–S1)",
+   "moves": [
+    "toe.ext",
+    "ankle.df"
+   ],
+   "exercises": [
+    "엄지발가락 들기"
+   ],
+   "stretch": "엄지발가락을 아래로 굽히기",
+   "syn": [
+    "tibialis_ant",
+    "edl"
+   ],
+   "ant": [
+    "fhl"
+   ],
+   "tip": "L5 신경근 근력 검사에 사용(엄지발가락 신전).",
+   "etym": "장(긴) + 무지(엄지) + 신근",
+   "why": "엄지발가락을 편다."
+  },
+  {
+   "id": "fib_longus",
+   "ko": "장비골근",
+   "en": "Fibularis (peroneus) longus",
+   "la": "M. fibularis longus",
+   "region": "leg",
+   "layer": 1,
+   "meshes": [
+    "Fibularis_longus_muscle"
+   ],
+   "origin": "비골두, 비골 외측면 상부 2/3",
+   "insertion": "내측 설상골, 제1중족골 기저부(발바닥을 가로질러)",
+   "action": "발 외번, 발목 저측굴곡 보조, 가로아치 지지",
+   "nerve": "천비골신경 (L5–S2)",
+   "moves": [
+    "foot.ev",
+    "ankle.pf"
+   ],
+   "exercises": [
+    "밴드 외번",
+    "한 발 균형 훈련"
+   ],
+   "stretch": "발바닥을 안쪽으로 돌리며(내번) 발끝 당기기",
+   "syn": [
+    "fib_brevis"
+   ],
+   "ant": [
+    "tibialis_ant",
+    "tibialis_post"
+   ],
+   "tip": "발목 내번 염좌(가장 흔한 발목 염좌) 후 재활의 핵심 근육. 전경골근과 '등자(stirrup)' 형성.",
+   "etym": "비골(종아리뼈) + 장(긴)",
+   "why": "외과 뒤로 돌아 발바닥을 가로질러 엄지 쪽 → 외번 + 가로아치 지지."
+  },
+  {
+   "id": "fib_brevis",
+   "ko": "단비골근",
+   "en": "Fibularis (peroneus) brevis",
+   "la": "M. fibularis brevis",
+   "region": "leg",
+   "layer": 2,
+   "meshes": [
+    "Fibularis_brevis_muscle"
+   ],
+   "origin": "비골 외측면 하부 2/3",
+   "insertion": "제5중족골 조면",
+   "action": "발 외번, 발목 저측굴곡 보조",
+   "nerve": "천비골신경 (L5–S2)",
+   "moves": [
+    "foot.ev",
+    "ankle.pf"
+   ],
+   "exercises": [
+    "밴드 외번",
+    "불안정 지면 균형 훈련"
+   ],
+   "stretch": "장비골근과 동일",
+   "syn": [
+    "fib_longus"
+   ],
+   "ant": [
+    "tibialis_ant",
+    "tibialis_post"
+   ],
+   "tip": "내번 염좌 시 견인 골절(제5중족골 기저부)이 생길 수 있음.",
+   "etym": "비골 + 단(짧은)",
+   "why": "제5중족골에 붙어 외번. 발목 염좌 때 견열골절 자리."
+  },
+  {
+   "id": "gastrocnemius",
+   "ko": "비복근",
+   "en": "Gastrocnemius",
+   "la": "M. gastrocnemius",
+   "region": "leg",
+   "layer": 1,
+   "meshes": [
+    "Medial_head_of_gastrocnemius",
+    "Lateral_head_of_gastrocnemius",
+    "Calcaneal_tendon"
+   ],
+   "origin": "내측두: 대퇴골 내측과 후면 / 외측두: 대퇴골 외측과 후면",
+   "insertion": "아킬레스건 → 종골 융기",
+   "action": "발목 저측굴곡, 무릎 굴곡 보조",
+   "nerve": "경골신경 (S1–S2)",
+   "moves": [
+    "ankle.pf",
+    "knee.flex"
+   ],
+   "exercises": [
+    "스탠딩 카프 레이즈",
+    "줄넘기",
+    "점프"
+   ],
+   "stretch": "벽 밀기 자세에서 뒷다리 무릎을 펴고 뒤꿈치 누르기",
+   "syn": [
+    "soleus",
+    "plantaris"
+   ],
+   "ant": [
+    "tibialis_ant"
+   ],
+   "tip": "2관절근 → 무릎을 편 상태에서 더 많이 쓰임. 3D에는 아킬레스건도 함께 표시.",
+   "etym": "비복(장딴지 배 모양)",
+   "why": "대퇴골에서 시작해 무릎도 지난다 → 무릎 펴고 까치발 때 강함."
+  },
+  {
+   "id": "soleus",
+   "ko": "가자미근",
+   "en": "Soleus",
+   "la": "M. soleus",
+   "region": "leg",
+   "layer": 2,
+   "meshes": [
+    "Soleus_muscle"
+   ],
+   "origin": "비골두·비골 후면 상부, 경골 가자미근선",
+   "insertion": "아킬레스건 → 종골 융기",
+   "action": "발목 저측굴곡(무릎 굴곡 시 주동), 서 있을 때 자세 유지",
+   "nerve": "경골신경 (S1–S2)",
+   "moves": [
+    "ankle.pf"
+   ],
+   "exercises": [
+    "시티드 카프 레이즈",
+    "벤트니 카프 레이즈"
+   ],
+   "stretch": "벽 밀기 자세에서 뒷다리 무릎을 굽히고 뒤꿈치 누르기",
+   "syn": [
+    "gastrocnemius"
+   ],
+   "ant": [
+    "tibialis_ant"
+   ],
+   "tip": "'제2의 심장'(정맥 펌프). 발목 배측굴곡 제한 시 스쿼트 깊이에 영향.",
+   "etym": "가자미(납작한 생선 모양)",
+   "why": "경골·비골에서 시작해 무릎을 안 지난다 → 앉아서 하는 카프레이즈."
+  },
+  {
+   "id": "plantaris",
+   "ko": "족척근",
+   "en": "Plantaris",
+   "la": "M. plantaris",
+   "region": "leg",
+   "layer": 2,
+   "meshes": [
+    "Plantaris_muscle"
+   ],
+   "origin": "대퇴골 외측 과상선 하단",
+   "insertion": "종골(아킬레스건 내측)",
+   "action": "발목 저측굴곡·무릎 굴곡 보조(약함)",
+   "nerve": "경골신경 (S1–S2)",
+   "moves": [
+    "ankle.pf",
+    "knee.flex"
+   ],
+   "exercises": [
+    "카프 레이즈(보조)"
+   ],
+   "stretch": "비복근 스트레칭과 동일",
+   "syn": [
+    "gastrocnemius"
+   ],
+   "ant": [
+    "tibialis_ant"
+   ],
+   "tip": "약 7–20%에서 없음. 건이 길어 이식건으로 쓰이기도 함.",
+   "etym": "족척(발바닥) — 이름과 달리 발바닥까지 안 감",
+   "why": "작고 약한 보조근."
+  },
+  {
+   "id": "popliteus",
+   "ko": "슬와근",
+   "en": "Popliteus",
+   "la": "M. popliteus",
+   "region": "leg",
+   "layer": 3,
+   "meshes": [
+    "Popliteus_muscle"
+   ],
+   "origin": "대퇴골 외측과 외측면, 외측 반월판",
+   "insertion": "경골 후면(가자미근선 위)",
+   "action": "무릎 잠금 해제(경골 내회전), 무릎 굴곡 보조",
+   "nerve": "경골신경 (L4–S1)",
+   "moves": [
+    "knee.flex"
+   ],
+   "exercises": [
+    "레그 컬 초기 구간"
+   ],
+   "stretch": "무릎을 편 상태에서 경골 외회전",
+   "syn": [
+    "semitendinosus",
+    "semimembranosus"
+   ],
+   "ant": [],
+   "tip": "'무릎의 열쇠'. 완전 신전에서 굴곡을 시작할 때 잠금을 풀어줌.",
+   "etym": "슬와(오금)의 근육",
+   "why": "오금 바닥에서 경골을 안으로 돌려 잠긴 무릎을 푼다."
+  },
+  {
+   "id": "tibialis_post",
+   "ko": "후경골근",
+   "en": "Tibialis posterior",
+   "la": "M. tibialis posterior",
+   "region": "leg",
+   "layer": 3,
+   "meshes": [
+    "Tibialis_posterior_muscle"
+   ],
+   "origin": "골간막, 경골·비골 후면",
+   "insertion": "주상골 조면, 설상골, 제2–4중족골 기저부",
+   "action": "발 내번, 발목 저측굴곡, 내측 종아치 지지",
+   "nerve": "경골신경 (L4–L5)",
+   "moves": [
+    "foot.inv",
+    "ankle.pf"
+   ],
+   "exercises": [
+    "밴드 내번",
+    "숏 풋 훈련",
+    "한 발 카프 레이즈"
+   ],
+   "stretch": "발바닥을 바깥으로 돌리며(외번) 발끝 당기기",
+   "syn": [
+    "fdl",
+    "fhl",
+    "tibialis_ant"
+   ],
+   "ant": [
+    "fib_longus",
+    "fib_brevis"
+   ],
+   "tip": "기능 부전 시 후천성 평발. 내측 신스플린트와 관련.",
+   "etym": "후(뒤) + 경골",
+   "why": "내과 뒤로 돌아 발바닥 안쪽으로 → 내번 + 아치를 위로 받친다(평발과 관련)."
+  },
+  {
+   "id": "fdl",
+   "ko": "장지굴근",
+   "en": "Flexor digitorum longus",
+   "abbr": "FDL",
+   "la": "M. flexor digitorum longus",
+   "region": "leg",
+   "layer": 3,
+   "meshes": [
+    "Flexor_digitorum_longus"
+   ],
+   "origin": "경골 후면 중간 1/3",
+   "insertion": "2–5지 원위지골 기저부",
+   "action": "2–5지 굴곡, 발목 저측굴곡·내번 보조",
+   "nerve": "경골신경 (S2–S3)",
+   "moves": [
+    "toe.flex",
+    "ankle.pf",
+    "foot.inv"
+   ],
+   "exercises": [
+    "타월 컬(발가락으로 수건 당기기)"
+   ],
+   "stretch": "발가락을 위로 젖히고 발목 배측굴곡",
+   "syn": [
+    "fhl",
+    "tibialis_post"
+   ],
+   "ant": [
+    "edl"
+   ],
+   "tip": "발가락으로 지면을 움켜쥐어 추진·균형에 기여.",
+   "etym": "장(긴) + 지(발가락) + 굴근",
+   "why": "발가락 2–5를 굽힌다."
+  },
+  {
+   "id": "fhl",
+   "ko": "장무지굴근",
+   "en": "Flexor hallucis longus",
+   "abbr": "FHL",
+   "la": "M. flexor hallucis longus",
+   "region": "leg",
+   "layer": 3,
+   "meshes": [
+    "Flexor_hallucis_longus"
+   ],
+   "origin": "비골 후면 하부 2/3",
+   "insertion": "엄지발가락 원위지골 기저부",
+   "action": "엄지발가락 굴곡, 발목 저측굴곡·내번 보조, 내측 종아치 지지",
+   "nerve": "경골신경 (S2–S3)",
+   "moves": [
+    "toe.flex",
+    "ankle.pf",
+    "foot.inv"
+   ],
+   "exercises": [
+    "엄지발가락 누르기",
+    "카프 레이즈(엄지 쪽으로 밀기)"
+   ],
+   "stretch": "엄지발가락을 위로 젖히고 발목 배측굴곡",
+   "syn": [
+    "fdl",
+    "tibialis_post"
+   ],
+   "ant": [
+    "ehl"
+   ],
+   "tip": "보행 시 마지막 '푸시오프'를 담당. 발레·점프 선수에서 건염 흔함.",
+   "etym": "장(긴) + 무지(엄지) + 굴근",
+   "why": "엄지발가락을 굽혀 발을 밀어낸다(보행 마지막)."
+  }
+ ]
+}

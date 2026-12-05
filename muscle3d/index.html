@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>머슬맵 3D</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="PT 트레이너를 위한 3D 근육·뼈 해부학 공부와 퀴즈">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE everyday study tool, calm and precise like an anatomy atlas plate under a lamp
+   IDEA a dissection table with a study notebook beside it: the 3D body on a dark stage, the notebook (explore card, lesson, quiz) below or beside it
+   PICTURE the live 3D body itself; lessons and quizzes light up the part being learned
+   COLOUR stage near-black #0f1113, ink ivory #f1ece2, muscle crimson #b8453d, highlight yellow #ffd23f, bone #e7dfca, origin cyan, insertion green
+   TYPE IBM Plex Sans KR for everything, weight contrast for headings
+   LAYOUT phone: header (mode tabs + search, region chips), 3D on top, notebook panel below, never overlapping (peek/half/full); laptop: 3D left, 400–480px notebook right */
+:root{color-scheme:dark;--bg:#0f1113;--stage:#16191c;--panel:#1b1f23;--card:#22272c;--line:#2c3237;--ink:#f1ece2;--mute:#a7a299;--red:#b8453d;--hi:#ffd23f;--move:#ff8a3d;--chip:#262b30;--ok:#5be38a;--bad:#ff6b6b;--ori:#39c6ff;--ins:#5be38a}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 "IBM Plex Sans KR",system-ui,sans-serif;overflow:hidden;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit}
+.app{position:fixed;inset:0;display:grid;grid-template-rows:auto 1fr}
+header{padding:calc(env(safe-area-inset-top,0px) + 8px) max(12px,env(safe-area-inset-right,0px)) 8px max(12px,env(safe-area-inset-left,0px));background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+.top{display:flex;align-items:center;gap:10px}
+.brand{font-weight:700;font-size:18px;letter-spacing:-.02em;white-space:nowrap}
+.brand b{color:var(--red)}
+.tabs{display:flex;flex:none;background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:3px;gap:2px}
+.tabs button{border:0;background:none;height:34px;padding:0 12px;border-radius:8px;cursor:pointer;font-size:14px;font-weight:500;color:var(--mute);white-space:nowrap}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg);font-weight:700}
+.search{position:relative;flex:1}
+.search input{width:100%;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:0 12px;font:16px "IBM Plex Sans KR",sans-serif}
+.search input:focus{outline:2px solid var(--hi);outline-offset:-1px}
+.results{position:absolute;left:0;right:0;top:44px;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:0 10px 30px #0008;z-index:20;min-width:240px}
+.results button{display:flex;justify-content:space-between;gap:10px;width:100%;text-align:left;padding:10px 12px;background:none;border:0;border-bottom:1px solid var(--line);cursor:pointer}
+.results button:hover,.results button.on{background:var(--chip)}
+.results small{color:var(--mute)}
+.chips{display:flex;gap:6px;overflow-x:auto;margin-top:8px;scrollbar-width:none;padding-bottom:2px}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;height:32px;padding:0 12px;border-radius:16px;border:1px solid var(--line);background:var(--chip);cursor:pointer;font-size:14px;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}
+main{position:relative;min-height:0;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) var(--sh,124px)}
+.stage{position:relative;background:radial-gradient(ellipse at 50% 40%,#22272c 0%,var(--stage) 55%,var(--bg) 100%);touch-action:none}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.tools{position:absolute;right:max(8px,env(safe-area-inset-right,0px));top:8px;display:flex;flex-direction:column;gap:6px;z-index:3}
+.tool{width:52px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:#1b1f23e6;cursor:pointer;font-size:12px;line-height:1.2;padding:6px 2px;backdrop-filter:blur(6px)}
+.tool[aria-pressed=true]{border-color:var(--hi);color:var(--hi)}
+.tool b{display:block;font-size:14px}
+.legend{position:absolute;left:max(12px,env(safe-area-inset-left,0px));top:10px;font-size:13px;color:var(--mute);z-index:3;pointer-events:none;max-width:62%}
+.legend strong{color:var(--ink);font-weight:600}
+.legend .o{color:var(--ori)}.legend .i{color:var(--ins)}
+.loading{position:absolute;inset:0;display:grid;place-content:center;text-align:center;gap:10px;z-index:4;background:var(--stage)}
+.bar{width:220px;height:6px;border-radius:3px;background:var(--chip);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--red);transition:width .2s}
+.sheet{position:relative;min-height:0;z-index:6;height:100%;overflow:hidden;background:var(--panel);border-top:1px solid var(--line);border-radius:16px 16px 0 0;display:flex;flex-direction:column;padding-bottom:env(safe-area-inset-bottom,0px)}
+.grab{flex:none;background:none;border:0;padding:10px 0 8px;cursor:grab;width:100%;touch-action:none}
+.grab::before{content:"";display:block;width:40px;height:4px;border-radius:2px;background:#4a5056;margin:0 auto}
+.body{min-height:0;overflow-y:auto;padding:4px max(18px,env(safe-area-inset-left,0px)) 24px;overscroll-behavior:contain;flex:1}
+.head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+h1{font-size:26px;line-height:1.15;letter-spacing:-.02em;margin:2px 0 2px;font-weight:700}
+h2{font-size:13px;color:var(--mute);font-weight:500;margin:18px 0 8px}
+h3{font-size:19px;line-height:1.2;margin:0;letter-spacing:-.01em}
+.sec{font-size:18px;font-weight:700;color:var(--ink);margin:28px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.sub{color:var(--mute);font-size:14px}
+.sub i{font-style:italic}
+.badges{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 4px}
+.badge{font-size:12px;padding:3px 8px;border-radius:6px;background:var(--chip);color:var(--mute);white-space:nowrap}
+.badge.l1{color:#f0b3ad}.badge.l2{color:#f5cf8a}.badge.l3{color:#9fd0f5}
+.badge.ok{color:var(--ok)}.badge.bad{color:var(--bad)}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:-2px 0 10px;position:sticky;top:-1px;z-index:2;background:var(--panel);padding:4px 0}
+.navbar .back{font:inherit;font-size:14px;font-weight:700;color:var(--ink);background:var(--chip);border:1px solid var(--line);border-radius:18px;min-height:36px;padding:0 14px;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.navbar .pn{display:flex;align-items:center;gap:6px;flex:none;font-size:13px;color:var(--mute)}
+.navbar .pn button{width:36px;height:36px;border-radius:18px;border:1px solid var(--line);background:var(--chip);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.navbar .pn button:disabled{opacity:.35;cursor:default}
+.list button.seen{outline:2px solid var(--hi);outline-offset:-2px}
+.x{flex:none;width:36px;height:36px;border-radius:18px;border:1px solid var(--line);background:var(--chip);cursor:pointer;font-size:18px;line-height:1}
+dl{margin:12px 0 0;display:grid;grid-template-columns:4.8em minmax(0,1fr);gap:8px 12px}
+dt{color:var(--mute);font-size:13px;padding-top:2px}
+dd{margin:0}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{min-height:32px;padding:4px 11px;border-radius:8px;border:1px solid var(--line);background:var(--chip);font-size:14px;cursor:pointer}
+.tag.move{border-color:#5a3b28;color:#ffc59c}
+.tag.syn{border-color:#2f4a36;color:#a8e0b4}
+.tag.ant{border-color:#4d2f33;color:#f3aab1}
+.tag.plain{cursor:default}
+.tag.on{border-color:var(--hi);color:var(--hi)}
+.tip{margin-top:14px;padding:12px 14px;border-radius:10px;background:#2a2617;border:1px solid #4a4220;color:#f3e6b8;font-size:14px}
+.tip b{color:var(--hi)}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(9.5em,1fr));gap:6px;margin-top:10px}
+.list button{text-align:left;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--chip);cursor:pointer;font-size:14px}
+.list button small{display:block;color:var(--mute);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hint{color:var(--mute);font-size:14px;margin:2px 0 0}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.btn{min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--chip);cursor:pointer;font-weight:600;font-size:15px}
+.btn.primary{background:var(--hi);color:#1a1400;border-color:var(--hi)}
+.btn.small{min-height:36px;padding:0 12px;font-size:14px;font-weight:500}
+.btn:disabled{opacity:.4;cursor:default}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-top:10px;scroll-margin-top:52px}
+.card.focus{border-color:var(--hi)}
+.card.team{border-left:3px solid var(--move)}
+.card details{margin-top:10px;font-size:14px}
+.card summary{cursor:pointer;color:var(--hi);padding:4px 0;display:flex;gap:8px;align-items:center}
+.card h3{font-size:17px}
+.card ol.pts{margin-top:8px}
+.card .card-h{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.card dl{margin-top:10px;font-size:14px}
+.card .memo{margin:10px 0 0;font-size:14px;color:#e9dcae}
+.lm{margin:8px 0 0;padding:0;list-style:none;font-size:14px}
+.lm li{padding:5px 0;border-bottom:1px solid var(--line)}
+.lm li:last-child{border:0}
+.lm b{color:var(--ink)}
+.lm span{color:var(--mute)}
+.pts{margin:8px 0 0;padding-left:20px}
+.pts li{margin:5px 0}
+.prog{height:8px;border-radius:4px;background:var(--chip);overflow:hidden;margin-top:8px}
+.prog i{display:block;height:100%;background:var(--ok)}
+.regions{display:grid;grid-template-columns:repeat(auto-fill,minmax(14em,1fr));gap:8px;margin-top:12px}
+.rcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.rcard h3{font-size:17px}
+.rcard .btns{margin-top:10px}
+.mv{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:10px;padding:8px 0;border-bottom:1px solid var(--line);align-items:center;font-size:14px}
+.mv .tag{justify-self:start}
+.mv small{color:var(--mute)}
+.back{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:8px;background:var(--panel);padding:4px 0 8px;margin-bottom:4px}
+.linkbtn{background:none;border:0;color:var(--hi);cursor:pointer;padding:6px 0;font-size:14px}
+.qbar{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--mute)}
+.qprompt{font-size:20px;font-weight:700;line-height:1.35;margin:6px 0 4px;letter-spacing:-.01em}
+.choices{display:grid;gap:8px;margin-top:12px}
+.choice{text-align:left;min-height:48px;padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:15px;line-height:1.4}
+.choice:hover:not(:disabled){border-color:#4a5056}
+.choice.ok{border-color:var(--ok);background:#173222}
+.choice.bad{border-color:var(--bad);background:#3a1c1e}
+.choice:disabled{cursor:default}
+.fb{margin-top:12px;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-size:14px}
+.fb.ok{border-color:#2f6b45}.fb.bad{border-color:#7a3236}
+.fb strong{font-size:16px}
+.opt{margin-top:14px}
+.opt .tags{margin-top:6px}
+.res li{display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px solid var(--line)}
+.res{list-style:none;padding:0;margin:10px 0 0}
+.score{font-size:52px;font-weight:700;letter-spacing:-.03em;line-height:1}
+.foot{margin-top:24px;font-size:12px;color:var(--mute)}
+.foot button{background:none;border:0;color:var(--ink);text-decoration:underline;cursor:pointer;padding:0;font-size:12px}
+dialog{max-width:min(560px,92vw);background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:20px}
+dialog::backdrop{background:#000a}
+dialog h3{margin:0 0 10px;font-size:18px}
+dialog p{font-size:14px;margin:8px 0}
+dialog a{color:var(--hi)}
+@media(min-width:900px){
+  main{grid-template-columns:minmax(0,1fr) 420px;grid-template-rows:minmax(0,1fr)}
+  main.wide{grid-template-columns:minmax(0,1fr) 500px}
+  .sheet{border-radius:0;border-top:0;border-left:1px solid var(--line)}
+  .grab{display:none}
+  .body{padding:18px 22px 28px}
+  h1{font-size:32px}
+}
+@media(max-width:899px){.tool{width:46px;min-height:40px;padding:4px 2px;font-size:11px}.tool b{font-size:13px}.legend{top:8px}}
+@media(max-width:640px){.brand{display:none}.tabs button{padding:0 10px}}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+
+<div class="app">
+  <header>
+    <div class="top">
+      <div class="brand">머슬맵 <b>3D</b></div>
+      <div class="tabs" role="tablist" aria-label="모드">
+        <button role="tab" id="tab-explore" data-mode="explore" aria-selected="true">탐색</button>
+        <button role="tab" id="tab-study" data-mode="study" aria-selected="false">공부</button>
+        <button role="tab" id="tab-quiz" data-mode="quiz" aria-selected="false">퀴즈</button>
+      </div>
+      <div class="search">
+        <input id="q" type="search" placeholder="근육·뼈 검색" autocomplete="off" aria-label="근육·뼈 검색">
+        <div class="results" id="results" hidden></div>
+      </div>
+    </div>
+    <nav class="chips" id="regions" aria-label="부위"></nav>
+  </header>
+  <main id="main">
+    <section class="stage" id="stage">
+      <div class="legend" id="legend"></div>
+      <div class="tools">
+        <button class="tool" id="vFront" title="앞에서 보기"><b>앞</b>정면</button>
+        <button class="tool" id="vBack" title="뒤에서 보기"><b>뒤</b>후면</button>
+        <button class="tool" id="vSide" title="옆에서 보기"><b>옆</b>측면</button>
+        <button class="tool" id="layer" title="층 벗기기"><b>표층</b>층</button>
+        <button class="tool" id="bone" aria-pressed="true" title="뼈 보이기"><b>뼈</b>표시</button>
+      </div>
+      <div class="loading" id="loading">
+        <div>3D 인체 모델을 불러오는 중</div>
+        <div class="bar"><i id="barFill"></i></div>
+        <div class="sub" id="loadTxt">0 MB</div>
+      </div>
+    </section>
+    <aside class="sheet" id="sheet">
+      <button class="grab" id="grab" aria-label="패널 크기 바꾸기"></button>
+      <div class="body" id="panel"></div>
+    </aside>
+  </main>
+</div>
+
+<dialog id="credits">
+  <h3>출처와 라이선스</h3>
+  <p>3D 모델: <b>Z-Anatomy</b> (Gauthier Kervyn, Lluís Vinent 외) — <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ko">CC BY-SA 4.0</a>. Z-Anatomy는 <b>BodyParts3D</b>(© 생명과학통합데이터베이스센터 DBCLS, CC BY-SA 2.1 JP)를 바탕으로 만들어졌습니다. 웹용으로 근육·뼈를 골라 단순화·압축했으며, 이 변형 모델도 CC BY-SA 4.0을 따릅니다.</p>
+  <p>근육·뼈 정보(기시·정지·작용·신경지배·랜드마크·운동)는 일반적인 해부학·운동학 교재 내용을 학습용으로 요약한 것입니다. 교재마다 표기가 조금씩 다를 수 있으니 시험·임상 전에는 교재로 확인하세요.</p>
+  <p>3D 엔진: three.js (MIT)</p>
+  <form method="dialog"><button class="tag">닫기</button></form>
+</dialog>
+
+<script type="importmap">
+{"imports":{"three":"./vendor/three.module.min.js"}}
+</script>
+<script type="module" src="./js/app.js"></script>
+
+</html>
