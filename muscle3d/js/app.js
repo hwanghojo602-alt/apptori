@@ -264,7 +264,7 @@ function navBar(k){
   const back = S.from ? MOVES[S.from] : S.region === 'all' ? '전신' : REG[S.region];
   const nm = x => x ? (x[0] === 'm' ? byId[x.slice(2)].ko : boneById[x.slice(2)].ko) : '';
   const prev = i > 0 ? L[i - 1] : null, next = i >= 0 && i < L.length - 1 ? L[i + 1] : null;
-  return `<div class="navbar"><button class="back" data-back>‹ ${esc(back)} 목록</button>
+  return `<div class="navbar"><button class="bk" data-back>‹ ${esc(back)} 목록</button>
     ${i >= 0 ? `<div class="pn"><button data-go="${prev || ''}" ${prev ? '' : 'disabled'} aria-label="이전: ${esc(nm(prev))}">‹</button><span>${i + 1} / ${L.length}</span><button data-go="${next || ''}" ${next ? '' : 'disabled'} aria-label="다음: ${esc(nm(next))}">›</button></div>` : ''}</div>`;
 }
 function renderMuscle(m){
