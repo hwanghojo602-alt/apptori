@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>수영 프로그램 기획 툴</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/print.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">🏊 수영 프로그램 기획</div>
+  <nav class="tabs">
+    <button data-act="tab" data-view="program">프로그램</button>
+    <button data-act="tab" data-view="timetable">시간표·인쇄</button>
+    <button data-act="tab" data-view="library">자료실</button>
+    <button data-act="tab" data-view="settings">설정·백업</button>
+  </nav>
+  <div class="status" id="status"></div>
+</header>
+<main>
+  <section class="view" id="v-program">
+    <div class="pg">
+      <aside class="card plist" id="plist"></aside>
+      <div id="editor"></div>
+      <aside class="fb" id="feedback"></aside>
+    </div>
+  </section>
+  <section class="view" id="v-timetable"></section>
+  <section class="view" id="v-library"></section>
+  <section class="view" id="v-settings"></section>
+</main>
+<aside class="drawer" id="drawer"></aside>
+<div class="modal-bg" id="modal"></div>
+<div class="toast" id="toast"></div>
+<div id="print-root"></div>
+<script src="js/library.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>

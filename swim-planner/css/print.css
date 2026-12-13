@@ -1,0 +1,59 @@
+/* 인쇄 전용 스타일 — ① 타임 전체 레인(A4 가로), ② 레인 상세(A4 세로) */
+@page { size: A4 portrait; margin: 10mm; }
+@page land { size: A4 landscape; margin: 8mm; }
+@page port { size: A4 portrait; margin: 10mm; }
+
+@media print {
+  body { background: #fff; }
+  body.printing > *:not(#print-root) { display: none !important; }
+  body.printing #print-root { display: block !important; }
+}
+/* 미리보기(화면)에서도 같은 모양 */
+#print-root.preview { display: block; background: #8A9AA5; padding: 20px; }
+#print-root.preview .sheet { background: #fff; margin: 0 auto 20px; box-shadow: 0 4px 20px rgba(0,0,0,.25); }
+#print-root.preview .sheet.land { width: 297mm; min-height: 210mm; padding: 8mm; }
+#print-root.preview .sheet.port { width: 210mm; min-height: 297mm; padding: 10mm; }
+
+.sheet { font-family: 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; color: #111; font-size: 9.5pt; line-height: 1.35; break-after: page; page-break-after: always; box-sizing: border-box; }
+.sheet:last-child { break-after: auto; page-break-after: auto; }
+.sheet.land { page: land; }
+.sheet.port { page: port; }
+.sheet * { box-sizing: border-box; }
+.sh-head { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2pt solid #111; padding-bottom: 3pt; margin-bottom: 5pt; }
+.sh-head h1 { font-size: 14pt; margin: 0; }
+.sh-head .r { font-size: 10pt; }
+.lanes-p { display: grid; gap: 5pt; }
+.lane-p { border: 1pt solid #555; padding: 5pt; display: flex; flex-direction: column; gap: 2pt; min-height: 150mm; }
+.lane-p .lh { font-weight: 800; font-size: 10.5pt; border-bottom: 1pt solid #999; padding-bottom: 2pt; }
+.lane-p .cue { font-weight: 700; }
+.lane-p .bk { margin-top: 3pt; }
+.lane-p .bk .bt { font-weight: 700; }
+.lane-p .bk .sl { padding-left: 11pt; font-size: 8.5pt; }
+.lane-p .tot { margin-top: auto; font-weight: 800; border-top: 1pt solid #999; padding-top: 2pt; }
+.lane-p .sp { font-size: 8.5pt; }
+.box { display: inline-block; width: 9pt; height: 9pt; border: 1pt solid #111; vertical-align: -1pt; margin-right: 3pt; }
+.sh-foot { border-top: 1.5pt solid #111; margin-top: 5pt; padding-top: 3pt; display: flex; gap: 12pt; flex-wrap: wrap; }
+.pd-meta { display: grid; grid-template-columns: 1fr 1fr; gap: 2pt 10pt; margin-bottom: 4pt; }
+.pd-goal { font-weight: 800; font-size: 11pt; margin: 2pt 0 4pt; }
+table.tl { width: 100%; border-collapse: collapse; }
+table.tl th, table.tl td { border-bottom: 0.75pt solid #999; padding: 3pt 3pt; text-align: left; vertical-align: top; font-size: 9pt; }
+table.tl th { border-bottom: 1.5pt solid #111; font-size: 8.5pt; }
+table.tl td.c { width: 14pt; text-align: center; }
+table.tl tr.main td { background: #EEF4F5; font-weight: 700; }
+table.tl .sub { font-weight: 400; color: #333; font-size: 8.5pt; }
+.pd-box { border: 1pt dashed #111; padding: 4pt 6pt; margin-top: 5pt; }
+.pd-box b { display: block; }
+.pd-check { font-size: 8.5pt; color: #333; }
+.pd-after { margin-top: 6pt; border-top: 1.5pt solid #111; padding-top: 4pt; }
+.pd-line { border-bottom: 0.75pt solid #777; height: 14pt; }
+.zp { display: inline-block; border: 0.75pt solid #111; border-radius: 2pt; padding: 0 2pt; font-size: 7.5pt; font-weight: 700; }
+
+/* 화면 미리보기: 앱을 가리고 종이만 보여줌 */
+@media screen {
+  body.printing > *:not(#print-root) { display: none !important; }
+  #print-root.preview { min-height: 100vh; }
+  .ptoolbar { position: sticky; top: 0; z-index: 5; display: flex; gap: 8px; align-items: center; background: #14232E; color: #fff; padding: 10px 14px; margin: -20px -20px 20px; }
+  .ptoolbar .small { color: #C9D6DD; }
+}
+@media print { .ptoolbar { display: none !important; } #print-root.preview { background: none; padding: 0; } #print-root.preview .sheet, #print-root.preview .sheet.land, #print-root.preview .sheet.port { box-shadow: none; margin: 0; width: auto; min-height: 0; padding: 0; } }
+@media screen { .ptoolbar .btn:not(.primary) { color: #14232E; } }
