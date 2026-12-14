@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>수영 수업 설계 교과서</title>
+<meta name="claude:search" content="수영 강사가 수업 프로그램을 짜고 운영하는 데 필요한 지식을 그림과 함께 공부하는 교재 페이지. 세트 표기 읽는 법, 강도 Z0~Z6, 50분 수업 흐름, 반별 기준, 레벨 사다리, 연간·월간 계획, 큐와 피드백, 레인 운영, 도구, 안전을 장별로 보고 확인 문제를 푼다. 수영장 파란색 화면에 레인 그림과 막대 그래프가 있는 학습서.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#08141d);--ink:light-dark(#0c1b26,#e8f1f6);--mute:light-dark(#4d6272,#9fb4c2);--line:light-dark(#d5e2ea,#22394a);--soft:light-dark(#eef6fa,#0f2230);
+--pool:#0067a8;--pool2:light-dark(#d9eef8,#0c2c42);--deep:#004a7c;--rope:#e4002b;--sun:#ffc531;
+--z0:#a9b7c1;--z1:#5cc3d3;--z2:#f08fae;--z3:#e5484d;--z4:#3e63dd;--z5:#8e4ec6;--z6:#30a46c;
+--ok:light-dark(#067647,#4ad39a);--bad:light-dark(#b42318,#ff8a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+.band{padding-block:clamp(28px,4.5vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.08;margin:0 0 12px;font-weight:900;letter-spacing:-.02em}
+h2{font-size:clamp(26px,3.6vw,38px);line-height:1.12;margin:0 0 8px;font-weight:900;letter-spacing:-.01em}
+h3{font-size:19px;margin:28px 0 8px;font-weight:700}
+p{margin:0 0 12px;max-width:70ch}
+.lead{font-size:18px;color:var(--mute);max-width:62ch}
+.mute{color:var(--mute)}.sm{font-size:14px}
+.scroll{overflow-x:auto}
+nav.toc{position:sticky;top:0;z-index:10;background:var(--deep);color:#fff;display:flex;gap:4px;overflow-x:auto;padding:8px max(5vw,16px);scrollbar-width:thin}
+nav.toc a{flex:none;color:#cfe6f4;text-decoration:none;font-size:14px;font-weight:500;padding:8px 12px;border-radius:999px;white-space:nowrap}
+nav.toc a:hover,nav.toc a:focus-visible{background:#ffffff22;color:#fff}
+nav.toc a.done::after{content:" ✓";color:var(--sun)}
+.hero{background:var(--pool);color:#fff}
+.hero .lead{color:#d6ecf8}
+.hero .grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,48px);align-items:start}
+@media(max-width:900px){.hero .grid{grid-template-columns:1fr}}
+.board{background:#fff;color:#0c1b26;border-radius:14px;padding:18px;box-shadow:0 18px 40px #00243d55}
+.exs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+button{font:inherit;cursor:pointer}
+.exs button{min-height:44px;border:2px solid #cfe1ec;background:#f3f9fc;color:#0c1b26;border-radius:10px;padding:6px 12px;font-size:14px;font-weight:700}
+.exs button[aria-pressed=true]{border-color:var(--pool);background:var(--pool);color:#fff}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.line{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:clamp(19px,2.6vw,26px);font-weight:900;padding:12px;border:3px solid #0c1b26;border-radius:10px;background:#fbfdfe}
+.tok{border-radius:8px;padding:2px 10px;border:2px solid transparent}
+.dec{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:8px}
+.dec li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:start;font-size:15px;line-height:1.5}
+.dec b.k{font-size:14px;border-radius:6px;padding:1px 8px;white-space:nowrap}
+.tl{margin-top:14px;font-size:13px;color:#4d6272}
+.tl .r{display:flex;align-items:center;gap:8px;margin:3px 0}
+.tl .r span.n{width:56px;flex:none;text-align:right}
+.tl .bar{flex:1;display:flex;height:18px;border-radius:4px;overflow:hidden;background:#edf3f6}
+.tl .sw{background:var(--pool)}.tl .rs{background:repeating-linear-gradient(45deg,#c8d6df 0 4px,#e3ecf1 4px 8px)}
+.key{display:flex;gap:14px;flex-wrap:wrap;margin-top:6px}.key i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:4px}
+section.ch{border-top:1px solid var(--line)}
+section.ch:nth-of-type(even){background:var(--soft)}
+.no{font-size:15px;font-weight:900;color:var(--pool);margin-bottom:6px}
+:root[data-theme=dark] .no{color:#6ec3f2}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .no{color:#6ec3f2}}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:16px}
+section.ch:nth-of-type(even) .card{background:var(--bg)}
+.card h4{margin:0 0 6px;font-size:17px}
+.card p,.card li{font-size:15px}
+ul.t{padding-left:20px;margin:6px 0}ul.t li{margin:4px 0}
+figure{margin:18px 0}figcaption{font-size:14px;color:var(--mute);margin-top:6px}
+svg{max-width:100%;height:auto;display:block}
+.z{display:inline-block;min-width:34px;text-align:center;border-radius:6px;padding:0 6px;color:#fff;font-weight:900;font-size:14px}
+.zrow{display:grid;grid-template-columns:44px minmax(110px,1.2fr) minmax(0,2fr) minmax(0,1.6fr) minmax(0,1.6fr);gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.zrow.h{font-size:13px;color:var(--mute);padding:4px 0}
+.rpe{height:14px;border-radius:7px;background:var(--line);overflow:hidden}.rpe i{display:block;height:100%}
+@media(max-width:700px){.zrow{grid-template-columns:44px minmax(0,1fr)}.zrow>*:nth-child(n+3){grid-column:2}.zrow.h{display:none}}
+.big{font-size:clamp(36px,6vw,60px);font-weight:900;line-height:1;color:var(--pool)}
+.flow{display:flex;height:64px;border-radius:10px;overflow:hidden;border:2px solid var(--ink)}
+.flow div{display:flex;align-items:center;justify-content:center;text-align:center;font-size:13px;font-weight:700;line-height:1.2;padding:2px;border-right:2px solid var(--ink);color:#0c1b26}
+.flow div:last-child{border-right:0}
+.ticks{display:flex;font-size:12px;color:var(--mute)}.ticks span{flex:none}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;counter-reset:s;margin:14px 0}
+.steps div{border-left:4px solid var(--pool);padding:4px 0 4px 12px;font-size:15px}
+.steps b{display:block}
+.stack{display:flex;height:26px;border-radius:6px;overflow:hidden;flex:1}
+.stack i{display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px;font-weight:700;color:#0c1b26;white-space:nowrap;overflow:hidden}
+.srow{display:flex;gap:10px;align-items:center;margin:6px 0;font-size:15px}.srow b{width:56px;flex:none}
+.range{position:relative;height:28px;flex:1;background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 20%);border-radius:4px}
+.range i{position:absolute;top:4px;bottom:4px;background:var(--pool);border-radius:4px;color:#fff;font-style:normal;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;white-space:nowrap}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:500}
+td.c,th.c{text-align:center}
+.cell{display:inline-block;width:28px;height:22px;border-radius:5px;line-height:22px;text-align:center;font-size:12px;font-weight:900;color:#fff}
+.cell.no2{background:transparent;color:var(--mute);border:1px dashed var(--line)}
+.cell.lim{opacity:.45}
+.weeks{display:flex;align-items:flex-end;gap:10px;height:170px;padding-top:10px}
+.weeks div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:4px;height:100%;font-size:13px;text-align:center}
+.weeks i{display:block;width:100%;background:var(--pool);border-radius:6px 6px 0 0}
+.months{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px}
+.months div{border-radius:6px;padding:6px 3px;font-size:12px;text-align:center;line-height:1.25;color:#0c1b26;min-height:112px;display:flex;flex-direction:column;gap:3px}
+.months b{font-size:14px}
+@media(max-width:760px){.months{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:600px){.vs{grid-template-columns:1fr}}
+.bad{border-color:var(--bad)}.good{border-color:var(--ok);border-width:2px}
+.tag{display:inline-block;font-size:12px;font-weight:700;border-radius:5px;padding:1px 7px;margin-bottom:6px}
+.tag.b{background:#fde3e1;color:#9b1c13}.tag.g{background:#d9f6e6;color:#05603a}
+.sq{display:flex;gap:3px;flex-wrap:wrap;margin:6px 0}.sq i{width:26px;height:26px;border-radius:5px;display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:900;font-size:13px;color:#fff}
+.quiz{margin-top:26px;border:2px solid var(--pool);border-radius:14px;padding:16px;background:var(--bg)}
+.quiz h4{margin:0 0 10px;font-size:16px}
+.q{margin:0 0 16px}.q p{font-weight:700;margin-bottom:8px}
+.q label{display:flex;gap:10px;align-items:center;min-height:44px;padding:6px 10px;border:1px solid var(--line);border-radius:10px;margin:6px 0;cursor:pointer;font-size:15px}
+.q input{width:20px;height:20px;flex:none;accent-color:var(--pool)}
+.q label.right{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 12%,transparent)}
+.q label.wrong{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 10%,transparent)}
+.q .why{font-size:14px;color:var(--mute);margin-top:4px;min-height:1em}
+.done-btn{min-height:44px;border:0;background:var(--pool);color:#fff;border-radius:10px;padding:8px 16px;font-weight:700}
+.done-btn[aria-pressed=true]{background:var(--ok)}
+.check label{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);font-size:16px;cursor:pointer}
+.check input{width:22px;height:22px;flex:none;margin-top:3px;accent-color:var(--pool)}
+.check small{display:block;color:var(--mute);font-size:14px}
+.gl{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 20px;margin-top:10px}
+.gl div{border-bottom:1px solid var(--line);padding:8px 0;font-size:15px}.gl b{display:block;font-size:16px}
+.note{font-size:14px;color:var(--mute);border-left:3px solid var(--sun);padding:4px 10px;margin:12px 0;max-width:80ch}
+.eq{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.eq .card svg{height:70px;width:auto;margin-bottom:6px}
+footer{background:var(--deep);color:#cfe6f4;font-size:14px}
+@media(max-width:600px){table{font-size:13px}.stk thead{display:none}.stk tr{display:grid;padding-block:10px}.stk td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stk td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mute);font-size:12px}.stk td:empty{display:none}}
+</style>
+</head>
+<body>
+<nav class="toc" id="toc" aria-label="장 목록"></nav>
+
+<header class="band hero" id="read">
+ <div class="in grid">
+  <div>
+   <div class="no" style="color:#ffe48a">1장 · 구성표 읽기</div>
+   <h1>세트 한 줄에는 네 가지 정보가 들어 있다</h1>
+   <p class="lead">영법, 거리×반복, 쉬는 방식, 강도. 이 넷만 읽을 수 있으면 어떤 수업안도 읽힙니다. 오른쪽 예시를 눌러 한 줄씩 풀어 보세요.</p>
+   <p style="color:#d6ecf8;font-size:15px">이 교재는 지금까지 함께 만든 가이드와 기획 툴의 기준을 그대로 정리한 것입니다. 끝까지 읽고 장마다 확인 문제를 풀면, 툴이 주는 피드백이 왜 나오는지 모두 이해할 수 있습니다.</p>
+  </div>
+  <div class="board" aria-live="polite">
+   <div class="exs" id="exs" role="group" aria-label="예시 세트"></div>
+   <div class="line" id="line"></div>
+   <ul class="dec" id="dec"></ul>
+   <div class="tl" id="tl"></div>
+  </div>
+ </div>
+</header>
+
+<section class="band ch" id="words"><div class="in">
+ <h2>자주 나오는 말 15개</h2>
+ <p class="lead">수업안과 툴 피드백에 계속 나오는 단어입니다. 표기 순서 하나만 주의하세요.</p>
+ <p class="note">현장에서는 <b>4×25</b>(반복×거리)로 많이 쓰지만, 기획 툴과 인쇄물은 <b>25×4</b>(거리×반복)로 씁니다. 둘 다 "25m를 4번"이고 총 100m입니다.</p>
+ <div class="gl" id="gloss"></div>
+ <div class="quiz" data-q="read"></div>
+</div></section>
+
+<section class="band ch" id="zone"><div class="in">
+ <div class="no">2장 · 강도</div>
+ <h2>강도는 심박계가 아니라 대화와 휴식으로 잰다</h2>
+ <p class="lead">물속에서는 심박이 지상보다 약 7~15회/분 낮게 나오고, 혈압약(베타차단제)은 심박 상승을 막습니다. 그래서 수업에서는 Z0~Z6 일곱 칸을 RPE(힘든 정도 0~10), 대화 테스트, 휴식 방식 세 신호로 맞춥니다.</p>
+ <div class="zrow h"><span></span><span>구간</span><span>힘든 정도(RPE)</span><span>벽에서 말하기</span><span>쉬는 방식 · 예시</span></div>
+ <div id="zones"></div>
+ <h3>일주일 전체로 보면 대부분은 편해야 한다</h3>
+ <div class="cols" style="align-items:center">
+  <figure style="margin:0">
+   <div class="stack" style="height:44px;border-radius:10px" role="img" aria-label="주간 수영량의 약 80%는 Z0~Z2, 약 20%만 Z3 이상"><i style="width:80%;background:var(--z1)">Z0~Z2 약 80%</i><i style="width:20%;background:var(--z3);color:#fff">Z3+ 20%</i></div>
+   <figcaption>80/20 원칙(Seiler): 수영량의 대부분은 저강도, 힘든 핵심 세트는 주 1~2회.</figcaption>
+  </figure>
+  <ul class="t">
+   <li>고강도(Z4 이상) 세트는 <b>한 수업에 하나</b>, 주 1~2회까지.</li>
+   <li>고강도 날 사이에는 저강도 날을 하루 넣습니다.</li>
+   <li>초급·시니어는 Z4~Z5를 쓰지 않습니다. 초급은 Z3도 쓰지 않습니다.</li>
+   <li>Z4는 쉬는 시간이 운동 시간의 1/2~1배, Z5는 2배 이상이어야 합니다.</li>
+  </ul>
+ </div>
+ <h3>CSS: 고급반 이상의 페이스 기준</h3>
+ <div class="cols">
+  <div class="card"><div class="big">1:50</div><p class="sm mute">/100m · 예시 계산</p>
+   <p>400m 7:00(420초), 200m 3:20(200초)<br>CSS = (420 − 200) ÷ 2 = <b>110초 = 1:50</b></p></div>
+  <div class="card"><h4>이렇게 씁니다</h4><p>200m와 400m를 전력으로 재고, 차이를 2로 나눈 값이 100m당 "오래 버틸 수 있는 가장 빠른 속도"입니다(Z3). Z1은 CSS보다 100m당 10초 이상 느리게, Z2는 5~8초 느리게 잡습니다. 3·6·9월에 재면 1년 변화가 보입니다.</p></div>
+ </div>
+ <div class="quiz" data-q="zone"></div>
+</div></section>
+
+<section class="band ch" id="flow"><div class="in">
+ <div class="no">3장 · 50분 흐름</div>
+ <h2>새 기술은 지치기 전에, 힘든 세트는 그 뒤에</h2>
+ <p class="lead">한 수업은 8단계로 흐릅니다. 기술을 배우는 시간이 메인 세트보다 먼저 오는 것이 핵심입니다. 피곤하면 새 동작이 몸에 들어가지 않기 때문입니다.</p>
+ <figure><div class="scroll"><div style="min-width:640px"><div class="flow" id="flowbar" role="img" aria-label="50분 수업 8단계 시간표"></div><div class="ticks" id="ticks"></div></div></div>
+ <figcaption>중급반 기준 표준 흐름. 숫자는 시작 분입니다.</figcaption></figure>
+ <div class="steps" id="steps"></div>
+ <h3>반마다 시간 배분이 다르다</h3>
+ <p>아래 반일수록 기술 시간이 줄고 메인 세트가 길어집니다. 시니어반만 균형·근력 블록 10분이 따로 있습니다.</p>
+ <div id="alloc"></div>
+ <div class="key sm mute"><span><i style="background:var(--z0)"></i>워밍업</span><span><i style="background:var(--z1)"></i>제시+드릴</span><span><i style="background:#ffd66b"></i>균형·근력</span><span><i style="background:var(--z2)"></i>메인</span><span><i style="background:#c9d5dc"></i>확인+정리</span></div>
+ <h3>현장 규칙 5가지</h3>
+ <div class="cols">
+  <div class="card"><h4>새 드릴은 최대 2개, 큐는 한 번에 1개</h4><p>머리에 동시에 담을 수 있는 건 하나입니다.</p></div>
+  <div class="card"><h4>같은 기술은 두 번 나눠 배치</h4><p>앞에서 배우고, 메인 뒤 확인 단계에서 한 번 더.</p></div>
+  <div class="card"><h4>같은 드릴을 3~4주 이어 쓴다</h4><p>매주 새 드릴을 바꾸면 익숙해질 틈이 없습니다.</p></div>
+  <div class="card"><h4>힘든 세트엔 스트로크 수 상한</h4><p>25m당 평소 스트로크 수 +2까지. 넘으면 자세가 무너진 것.</p></div>
+  <div class="card"><h4>부정적 말 금지</h4><p>"그게 아니고"보다 "다음엔 벽 쪽으로". 재등록을 가르는 건 즐거움입니다.</p></div>
+ </div>
+ <div class="quiz" data-q="flow"></div>
+</div></section>
+
+<section class="band ch" id="class"><div class="in">
+ <div class="no">4장 · 반별 기준</div>
+ <h2>반마다 총거리와 쓸 수 있는 강도가 정해져 있다</h2>
+ <p class="lead">기획 툴이 "총거리 초과", "금지 구간"이라고 알려 주는 기준이 이 표입니다. 50분 수업 한 번의 기준입니다.</p>
+ <figure><div class="scroll"><div style="min-width:560px">
+  <div class="srow sm mute"><b></b><div style="flex:1;display:flex;justify-content:space-between"><span>0</span><span>500</span><span>1,000</span><span>1,500</span><span>2,000</span><span>2,500m</span></div></div>
+  <div id="vol"></div></div></div>
+ <figcaption>막대는 50분 총거리 범위. 레인이 붐비면 아래쪽 값부터 시작합니다(예: 연수반 약 1,200m).</figcaption></figure>
+ <h3>반별로 쓰는 강도 칸</h3>
+ <div class="scroll"><table id="ztab" style="min-width:560px"></table></div>
+ <p class="sm mute">진한 칸 = 주로 쓰는 구간, 흐린 칸 = 조금만, 점선 = 쓰지 않음.</p>
+ <h3>가르치는 방식도 반마다 다르다</h3>
+ <div class="scroll"><table class="stk" id="ptab"></table></div>
+ <div class="quiz" data-q="class"></div>
+</div></section>
+
+<section class="band ch" id="level"><div class="in">
+ <div class="no">5장 · 레벨 사다리</div>
+ <h2>진급은 "몇 m 갔나"가 아니라 "무엇을 할 수 있나"</h2>
+ <p class="lead">L0부터 L9까지 한 칸씩 올라갑니다. 각 반은 사다리의 몇 칸을 맡습니다. 배영·누워 뜨기는 초급부터 따로 평가합니다. 앞으로 25m 가는 사람의 49%가 뒤로 12.5m를 못 갔습니다.</p>
+ <figure><div class="scroll"><svg id="ladder" viewBox="0 0 1000 420" role="img" aria-label="레벨 사다리 L0에서 L9까지 계단과 반 구분" style="min-width:680px"></svg></div>
+ <figcaption>계단 아래 색 띠가 반입니다. 반 경계 레벨(L3, L5, L6, L7)은 두 반이 함께 다룹니다.</figcaption></figure>
+ <h3>시니어 트랙 S1~S4</h3>
+ <div class="steps" id="senior"></div>
+ <p class="note">어깨 가동성이 낮은 시니어는 접영과 플립턴을 사다리에서 뺍니다.</p>
+ <div class="quiz" data-q="level"></div>
+</div></section>
+
+<section class="band ch" id="period"><div class="in">
+ <div class="no">6장 · 1년 · 한 달 · 한 주</div>
+ <h2>오늘 수업은 1년 계획의 한 칸이다</h2>
+ <p class="lead">방향성은 세 겹으로 정해집니다. 몇 월인지(주제), 몇 주차인지(양), 무슨 요일인지(역할). 툴의 "방향성" 피드백은 이 세 겹과 오늘 수업이 맞는지를 봅니다.</p>
+ <h3>1년: 달마다 주제와 강조 구간</h3>
+ <div class="months" id="months"></div>
+ <p class="sm mute" style="margin-top:6px">칸 색은 그 달에 가장 높이 쓰는 강도 구간입니다. 초급·중급은 강조 구간만 따르고 진도는 레벨 사다리를 따릅니다.</p>
+ <h3>한 달: 3주 올리고 1주 내린다</h3>
+ <div class="cols" style="align-items:end">
+  <div class="weeks" id="weeks" role="img" aria-label="월간 4주 수영량: 1주 기준, 2주와 3주 10%씩 증가, 4주 30~40% 감소"></div>
+  <div><p>1월 신규 등록, 명절·휴관·휴가에서 돌아온 주는 양을 30~40% 낮춥니다. 갑자기 올린 양이 부상을 부릅니다.</p><p class="note">3주 올리고 1주 쉬는 3:1 비율은 1차 연구로 검증된 것이 아니라 현장 관행입니다.</p></div>
+ </div>
+ <h3>한 주: 요일마다 역할</h3>
+ <div class="cols" id="days"></div>
+ <h3>같은 세트를 4주 쓰고, 매주 변수 하나만 바꾼다</h3>
+ <div class="steps">
+  <div><b>1주 · 6×100 :20</b>세트를 처음 소개</div>
+  <div><b>2주 · 6×100 :15</b>휴식만 5초 줄임</div>
+  <div><b>3주 · 6×100 @출발간격</b>휴식 방식만 바꿈</div>
+  <div><b>4주 · 같은 세트 기록</b>1주차와 비교해 진전 확인</div>
+ </div>
+ <p class="sm mute">예시입니다. 간격·도구·영법 중 하나만 바꿔야 무엇이 효과였는지 보입니다.</p>
+ <div class="quiz" data-q="period"></div>
+</div></section>
+
+<section class="band ch" id="teach"><div class="in">
+ <div class="no">7장 · 가르치는 기술</div>
+ <h2>큐는 몸이 아니라 물과 벽을 가리킨다</h2>
+ <p class="lead">"손을 당겨"(내 몸에 주목)보다 "물을 발 쪽으로 밀어"(물에 주목)가 동작을 더 잘 바꿉니다. 효과 크기는 작지만 해가 없어서 기본 원칙으로 씁니다.</p>
+ <figure><div class="vs">
+  <div class="card bad"><span class="tag b">내적 큐 · 몸</span>
+   <svg viewBox="0 0 320 130" role="img" aria-label="내적 큐: 강사가 팔꿈치와 손을 가리킴"><rect x="0" y="40" width="320" height="90" fill="var(--pool2)"/><path d="M0 40 Q40 34 80 40 T160 40 T240 40 T320 40" fill="none" stroke="var(--pool)" stroke-width="2"/>
+   <ellipse cx="170" cy="62" rx="70" ry="13" fill="#f2c9a5"/><circle cx="252" cy="56" r="14" fill="#f2c9a5"/><path d="M262 50 q10 -4 10 8" fill="none" stroke="#0c1b26" stroke-width="3"/><path d="M230 62 L268 88 L300 86" fill="none" stroke="#f2c9a5" stroke-width="10" stroke-linecap="round"/><path d="M100 62 L60 70 L30 62" fill="none" stroke="#f2c9a5" stroke-width="10" stroke-linecap="round"/>
+   <circle cx="268" cy="88" r="14" fill="none" stroke="var(--rope)" stroke-width="3"/><circle cx="300" cy="86" r="12" fill="none" stroke="var(--rope)" stroke-width="3"/><text x="160" y="20" text-anchor="middle" font-size="17" font-weight="700" fill="currentColor">"팔꿈치 세우고 손으로 당겨"</text></svg>
+   <p class="sm">주의가 몸 여러 곳으로 흩어집니다.</p></div>
+  <div class="card good"><span class="tag g">외적 큐 · 물·벽</span>
+   <svg viewBox="0 0 320 130" role="img" aria-label="외적 큐: 물을 발 쪽으로 미는 화살표"><rect x="0" y="40" width="320" height="90" fill="var(--pool2)"/><path d="M0 40 Q40 34 80 40 T160 40 T240 40 T320 40" fill="none" stroke="var(--pool)" stroke-width="2"/>
+   <ellipse cx="170" cy="62" rx="70" ry="13" fill="#f2c9a5"/><circle cx="252" cy="56" r="14" fill="#f2c9a5"/><path d="M262 50 q10 -4 10 8" fill="none" stroke="#0c1b26" stroke-width="3"/><path d="M230 62 L268 88 L300 86" fill="none" stroke="#f2c9a5" stroke-width="10" stroke-linecap="round"/><path d="M100 62 L60 70 L30 62" fill="none" stroke="#f2c9a5" stroke-width="10" stroke-linecap="round"/>
+   <path d="M260 108 L70 108" stroke="var(--rope)" stroke-width="5"/><path d="M70 108 l16 -9 v18z" fill="var(--rope)"/><path d="M230 120 L120 120" stroke="var(--rope)" stroke-width="3" opacity=".6"/><text x="160" y="20" text-anchor="middle" font-size="17" font-weight="700" fill="currentColor">"물을 발 쪽으로 밀어"</text></svg>
+   <p class="sm">주의가 물이라는 한 곳에 모입니다.</p></div>
+ </div><figcaption>같은 동작, 다른 말. 오른쪽처럼 물·벽·바닥·레인을 주어로 씁니다.</figcaption></figure>
+ <h3>외적 큐 쓰는 4가지 규칙</h3>
+ <div class="steps">
+  <div><b>주어는 물·벽·레인·도구</b>"팔뚝으로 벽을 잡아"</div>
+  <div><b>한 번에 하나, 5단어 안팎</b>"한쪽 눈은 물에 남겨"</div>
+  <div><b>조금 먼 곳을 가리킨다</b>"손바닥으로"보다 "벽 쪽으로"</div>
+  <div><b>비유도 외적 큐</b>"큰 통을 안아", "눈앞의 작은 하트"</div>
+ </div>
+ <p class="sm mute">설명할 때는 몸 이야기를 해도 됩니다. 수영하는 순간 건네는 한마디만 외적 큐로.</p>
+ <h3>오류 → 원인 → 드릴 → 큐</h3>
+ <div class="scroll"><table class="stk" id="etab"></table></div>
+ <p class="sm mute">20개 중 영법별 대표 8개. 전체 목록은 기획 툴 자료실 "오류→드릴→큐"에 있습니다.</p>
+
+ <h3>드릴만 하면 영법은 안 바뀐다: 드릴 1 : 전체 2</h3>
+ <figure><div class="stack" style="height:48px;border-radius:10px;max-width:640px" role="img" aria-label="드릴 25m 다음 같은 큐로 전체 영법 50m"><i style="width:33.3%;background:var(--z0)">드릴 25m</i><i style="width:66.7%;background:var(--z1)">같은 큐로 전체 영법 50m</i></div>
+ <figcaption>드릴 단독으로 전체 영법이 좋아진다는 근거는 없습니다. 드릴에서 쓴 큐를 그대로 들고 바로 전체 영법으로 가져갑니다.</figcaption></figure>
+
+ <h3>새 동작은 묶어서, 익숙해지면 섞어서</h3>
+ <div class="vs">
+  <div class="card"><h4>구획 연습 · 도입 2~3주</h4><div class="sq" aria-label="AAAA BBBB 순서"><i style="background:var(--z4)">A</i><i style="background:var(--z4)">A</i><i style="background:var(--z4)">A</i><i style="background:var(--z4)">A</i><i style="background:var(--z2)">B</i><i style="background:var(--z2)">B</i><i style="background:var(--z2)">B</i><i style="background:var(--z2)">B</i></div><p>한 동작만 연달아 반복. 그 자리에서는 빨리 좋아 보입니다.</p></div>
+  <div class="card"><h4>혼합 연습 · 그 다음</h4><div class="sq" aria-label="ABBA BAAB 순서"><i style="background:var(--z4)">A</i><i style="background:var(--z2)">B</i><i style="background:var(--z6)">C</i><i style="background:var(--z4)">A</i><i style="background:var(--z6)">C</i><i style="background:var(--z2)">B</i><i style="background:var(--z4)">A</i><i style="background:var(--z2)">B</i></div><p>영법·속도·템포를 섞습니다. 당장은 서툴러 보여도 다음 주까지 남는 실력이 큽니다(전이 효과 SMD 0.55).</p></div>
+ </div>
+
+ <h3>피드백 4단 공식</h3>
+ <figure><svg viewBox="0 0 1000 120" role="img" aria-label="관찰, 칭찬 1개, 교정 1개, 바로 다시 하기 순서"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+  <g font-size="20" font-weight="700" text-anchor="middle" fill="currentColor">
+  <rect x="10" y="20" width="210" height="80" rx="12" fill="var(--pool2)" stroke="var(--pool)" stroke-width="2"/><text x="115" y="56">관찰</text><text x="115" y="82" font-size="15" font-weight="400">한 랩 끝까지 본다</text>
+  <rect x="270" y="20" width="210" height="80" rx="12" fill="var(--pool2)" stroke="var(--pool)" stroke-width="2"/><text x="375" y="56">칭찬 1개</text><text x="375" y="82" font-size="15" font-weight="400">구체적으로</text>
+  <rect x="530" y="20" width="210" height="80" rx="12" fill="var(--pool2)" stroke="var(--pool)" stroke-width="2"/><text x="635" y="56">교정 1개</text><text x="635" y="82" font-size="15" font-weight="400">외적 큐로</text>
+  <rect x="790" y="20" width="200" height="80" rx="12" fill="var(--pool)"/><text x="890" y="56" fill="#fff">바로 다시</text><text x="890" y="82" font-size="15" font-weight="400" fill="#fff">25m 한 번 더</text></g>
+  <g stroke="currentColor" stroke-width="3" marker-end="url(#ar)"><line x1="224" y1="60" x2="264" y2="60"/><line x1="484" y1="60" x2="524" y2="60"/><line x1="744" y1="60" x2="784" y2="60"/></g></svg>
+ <figcaption>자주 말하는 것보다 "관찰한 뒤 하나, 구체적으로, 외적으로, 긍정적으로"가 중요합니다.</figcaption></figure>
+
+ <h3>교정할 것과 그냥 둘 것</h3>
+ <p>정답 자세 하나로 모두를 맞추지 않습니다. 안전, 부상 위험, 누가 봐도 큰 비효율만 고칩니다. 나머지는 결과(속도, 스트로크 수, 편안함)로 봅니다. 사람마다 체형과 유연성이 달라 좋은 영법의 모양도 조금씩 다릅니다.</p>
+ <div class="quiz" data-q="teach"></div>
+</div></section>
+
+<section class="band ch" id="lane"><div class="in">
+ <div class="no">8장 · 레인 운영</div>
+ <h2>한 레인 8명이면 마지막 사람은 35초 늦게 출발한다</h2>
+ <p class="lead">5초 간격으로 출발하면 8번째 사람은 첫 사람보다 35초 늦습니다. 이때 "도착 후 20초 휴식"으로 짜면 뒷사람은 쉬지도 못하고 다음 출발에 밀립니다. 그래서 붐비는 레인은 출발간격(@)으로 짭니다.</p>
+ <figure><div class="scroll"><svg id="lanesvg" viewBox="0 0 1000 250" role="img" aria-label="25m 레인 위에서 8명이 5초 간격으로 원형 통행하는 모습" style="min-width:620px"></svg></div>
+ <figcaption>오른쪽 통행(원형 통행). 번호는 출발 순서, 아래 숫자는 첫 사람 기준 출발 시각입니다.</figcaption></figure>
+ <h3>고정휴식 vs 출발간격: 같은 6×50, 다른 결과</h3>
+ <div id="ivs"></div>
+ <div class="key sm mute"><span><i style="background:var(--pool)"></i>수영</span><span><i style="background:#c8d6df"></i>휴식</span></div>
+ <p class="sm">출발간격 @1:10은 "출발에서 다음 출발까지 70초"라는 뜻입니다. 빠른 사람은 더 쉬고, 느린 사람은 덜 쉬면서 레인 전체가 같은 박자로 움직입니다.</p>
+ <h3>실력 차가 큰 레인에서</h3>
+ <div class="cols">
+  <div class="card"><h4>거리는 같게, 강도는 다르게</h4><p>빠른 사람은 100 대신 125, 느린 사람은 마지막 25 생략. 휴식·도구로 강도를 맞춥니다.</p></div>
+  <div class="card"><h4>속도 순으로 줄 세우기</h4><p>빠른 사람이 앞. 따라잡히면 벽에서 비켜 줍니다.</p></div>
+  <div class="card"><h4>반 레인 나누기</h4><p>앞 12.5m는 드릴, 뒤 12.5m는 전체 영법으로 연결.</p></div>
+  <div class="card"><h4>강사 위치를 돈다</h4><p>출발 벽, 레인 중간, 도착 벽. 한 랩씩 다른 사람을 봅니다.</p></div>
+  <div class="card"><h4>이름은 첫 2주 안에</h4><p>고정 짝을 정해 짝 관찰도 함께. 레인 끝 방수 카드에 메모.</p></div>
+  <div class="card"><h4>시각 신호</h4><p>손가락으로 남은 반복 수, 주먹은 멈춤. 물속에서는 말이 안 들립니다.</p></div>
+ </div>
+ <div class="quiz" data-q="lane"></div>
+</div></section>
+
+<section class="band ch" id="equip"><div class="in">
+ <div class="no">9장 · 도구</div>
+ <h2>도구 25m 뒤에는 반드시 맨몸 25m</h2>
+ <p class="lead">도구는 느낌을 알려 주는 보조 바퀴입니다. 도구를 뺀 직후 같은 큐로 맨몸 수영을 해야 그 느낌이 영법으로 옮겨 갑니다.</p>
+ <div class="eq" id="eqs"></div>
+ <h3>도구 사용 원칙</h3>
+ <div class="cols">
+  <div class="card"><div class="big">⅓</div><p>한 수업 도구 거리는 전체의 1/3 이하. 툴은 반별 상한(중급 40%, 고급 이상 30%)으로 검사합니다.</p></div>
+  <div class="card"><div class="big">+5~10초</div><p>도구를 쓰면 출발간격을 5~10초 늘립니다. 오리발을 신으면 레인이 빨라지기 때문입니다.</p></div>
+  <div class="card"><div class="big">주 2회</div><p>패들은 주 2회 이하, 고급반 이상, 세트 200~400m 이하. 어깨 통증자는 금지, 통증이 오면 바로 중단.</p></div>
+ </div>
+ <p class="note">"쓸 사람은 써도 된다" 식으로 선택권을 주면 실력 차가 큰 레인을 맞추기 쉽습니다.</p>
+ <div class="quiz" data-q="equip"></div>
+</div></section>
+
+<section class="band ch" id="safe"><div class="in">
+ <div class="no">10장 · 안전</div>
+ <h2>다이빙 스타트는 수심 1.35m부터</h2>
+ <p class="lead">수업안에 다이빙이 들어가면 센터 수심부터 확인합니다. 툴 설정에 수심을 넣어 두면 자동으로 검사합니다.</p>
+ <figure><div class="scroll"><svg viewBox="0 0 1000 330" role="img" aria-label="수영장 단면도: 다이빙 스타트 수심 기준 1.22m, 1.35m, 1.83m" style="min-width:620px">
+  <rect x="40" y="60" width="920" height="250" fill="var(--pool2)"/>
+  <path d="M40 60 H960" stroke="var(--pool)" stroke-width="3"/>
+  <rect x="20" y="40" width="40" height="20" fill="currentColor" opacity=".8"/><text x="40" y="30" font-size="15" text-anchor="middle" fill="currentColor">출발대</text>
+  <g font-size="15" fill="currentColor">
+   <line x1="80" y1="182" x2="960" y2="182" stroke="var(--z6)" stroke-width="2" stroke-dasharray="8 6"/><text x="955" y="174" text-anchor="end" font-weight="700" fill="var(--z6)">1.22m · 숙달 후 연습 스타트 최소</text>
+   <line x1="80" y1="195" x2="960" y2="195" stroke="var(--rope)" stroke-width="3"/><text x="955" y="215" text-anchor="end" font-weight="700" fill="var(--rope)">1.35m · 이보다 얕으면 다이빙 금지 (벽에서 1~6m 구간)</text>
+   <line x1="80" y1="243" x2="960" y2="243" stroke="var(--z4)" stroke-width="2" stroke-dasharray="8 6"/><text x="955" y="263" text-anchor="end" font-weight="700" fill="var(--z4)">1.83m · 처음 가르칠 때</text>
+   <path d="M60 50 Q120 30 160 80 L240 120" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="4 5"/><text x="250" y="110">입수 궤적</text>
+   <line x1="100" y1="300" x2="300" y2="300" stroke="currentColor"/><text x="200" y="295" text-anchor="middle">벽에서 1~6m</text>
+  </g></svg></div>
+ <figcaption>World Aquatics, USA Swimming 규칙 103.2.2 기준. 센터 규정이 우선이고, 허용되지 않으면 물속 출발·앉아서 입수까지만 합니다.</figcaption></figure>
+ <div class="cols">
+  <div class="card"><h4>숨 참기 사고 예방</h4><ul class="t"><li>입수 전 과호흡 금지, 심호흡은 1회만</li><li>가만히 숨 참기 훈련 금지</li><li>잠영 시합 금지</li><li>잠영은 한 번에 25야드(약 23m) 이하, 수업 초반에, 2분 이상 회복</li><li>시니어: 숨 참기·잠영·과호흡·전력 질주 금지</li></ul></div>
+  <div class="card"><h4>시니어·질환자 즉시 중단</h4><ul class="t"><li><b>가슴 압박·통증, 팔·등·턱 통증, 식은땀, 메스꺼움, 불규칙 맥박, 어지럼</b> → 즉시 퇴수, 119, AED</li><li>저혈당 증상 → 당 15~30g</li><li>수업 전 혈압 200/115 초과 → 입수 금지</li><li>오한·입술이 파래짐 → 퇴수, 보온</li><li>혈압약(베타차단제) 복용자는 "약간 힘든"까지만</li></ul></div>
+  <div class="card"><h4>시설 법규</h4><ul class="t"><li>수상안전요원 2명 이상 (교습 전용·자격자 있으면 1명)</li><li>강습 중인 강사는 안전요원 수에 넣지 않음</li><li>수심 0.9~2.7m, 벽면에 수심 표시</li><li>참고 비율: 성인 초보 강사 1명당 12명 (Swim England)</li></ul><p class="sm mute">체육시설법 시행규칙 별표4·6</p></div>
+ </div>
+ <h3>안전 줄기는 모든 레벨에 넣는다</h3>
+ <div class="steps">
+  <div><b>뜨기</b>엎드려·누워 뜨기</div>
+  <div><b>입영</b>제자리에서 머리 내놓고 버티기</div>
+  <div><b>서기 복귀</b>수영하다 멈추고 바닥에 서기</div>
+  <div><b>롤</b>엎드림↔누움 뒤집기</div>
+ </div>
+ <p>25m를 통과한 아이의 94%가 멈춰서 뜨지 못했다는 조사가 있습니다. 거리 기록은 안전의 증거가 아닙니다. 그래서 툴은 수업마다 뜨기·입영·서기 복귀 같은 안전 세트가 있는지 확인합니다.</p>
+ <div class="quiz" data-q="safe"></div>
+</div></section>
+
+<section class="band ch" id="case"><div class="in">
+ <div class="no">11장 · 실전 해부</div>
+ <h2>중급 화요일 "평영 팔 먼저" 수업을 뜯어보면</h2>
+ <p class="lead">기획 툴의 가이드 예시 1입니다. 블록마다 왜 그렇게 짰는지 이유를 달았습니다. 지금까지 배운 원칙이 전부 들어 있습니다.</p>
+ <div class="note">12월 · 2주차(반복·교정) · 화목반 화요일(새 기술 + Z0~Z2) · 목표: 기술 정교화 · 오늘의 큐 "당기고, 숨, 차고, 쭉" · 12명</div>
+ <figure><div class="scroll"><div style="min-width:640px"><div class="flow" id="caseflow" role="img" aria-label="예시 수업 블록별 시간 배분"></div></div></div></figure>
+ <div class="scroll"><table class="stk" id="ctab"></table></div>
+ <div class="cols" style="margin-top:16px">
+  <div class="card"><div class="big">900m</div><p>중급 기준 600~1,200m 안</p></div>
+  <div class="card"><div class="big">0%</div><p>고강도 Z4 이상 없음. 화요일 역할(Z0~Z2)과 맞음</p></div>
+  <div class="card"><div class="big">50분</div><p>블록 합계 3+7+15+15+7+3분</p></div>
+ </div>
+ <div class="quiz" data-q="case"></div>
+</div></section>
+
+<section class="band ch" id="list"><div class="in">
+ <div class="no">12장 · 짜기 전 체크</div>
+ <h2>수업안을 내기 전 이 12개만 확인한다</h2>
+ <p class="lead">기획 툴이 자동으로 보는 항목을 사람의 말로 바꾼 목록입니다. 체크는 이 기기에만 저장됩니다.</p>
+ <div class="check" id="check"></div>
+ <p style="margin-top:14px"><button class="done-btn" id="reset" type="button">체크 모두 지우기</button></p>
+</div></section>
+
+<footer class="band"><div class="in">
+ <p>근거 등급: [연구] 논문 근거, [합의] 여러 기관 공통, [실무] 현장 관행. 숫자는 함께 만든 "수영 강사 프로그램 설계 가이드"와 기획 툴 자료실 기준을 따릅니다. 의료 판단을 대신하지 않으며, 센터 규정이 있으면 그것이 먼저입니다.</p>
+ <p id="prog"></p>
+</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const zc=z=>`var(--z${z})`;
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+
+/* 장 목록 */
+const chapters=[['read','1 구성표 읽기'],['zone','2 강도'],['flow','3 50분 흐름'],['class','4 반별 기준'],['level','5 레벨'],['period','6 1년·한 달·한 주'],['teach','7 가르치는 기술'],['lane','8 레인 운영'],['equip','9 도구'],['safe','10 안전'],['case','11 실전 해부'],['list','12 체크리스트']];
+let done=store.get('swimStudy.done',{});
+function toc(){$('#toc').innerHTML=chapters.map(([id,t])=>`<a href="#${id}" class="${done[id]?'done':''}">${t}</a>`).join('');
+ const n=Object.values(done).filter(Boolean).length;$('#prog').textContent=`확인 문제를 다 맞힌 장: ${n} / 11`;}
+
+/* 1장 해독기 */
+const K={stroke:['영법','#dff1f8','#004a7c'],dist:['거리×반복','#fff1c2','#6b4a00'],rest:['쉬는 방식','#e6e9ec','#25343f'],zone:['강도','#fde3e1','#9b1c13'],desc:['내용','#e7f8ee','#05603a'],cue:['큐','#efe6fb','#4b2a86'],eq:['도구','#ffe8d6','#8a3b00']};
+const ex=[
+ {n:'기초',t:[['자유형','stroke','자유형으로 헤엄칩니다. "킥", "드릴"이 붙으면 그 방식으로 합니다.'],['25×4','dist','25m를 4번. 총 100m입니다. 현장 표기 4×25와 같습니다.'],['(20초)','rest','괄호 안 초 = 도착한 뒤 20초 쉬고 출발(고정휴식).'],['Z1','zone','기초지구력. 힘든 정도 2~4, 벽에서 문장으로 대화할 수 있는 속도.']],sw:30,reps:4,rest:20},
+ {n:'출발간격',t:[['자유형','stroke','자유형.'],['50×6','dist','50m를 6번, 총 300m.'],['@1:10','rest','@ = 출발간격. 출발에서 다음 출발까지 1분 10초. 빨리 오면 더 쉽니다.'],['Z3','zone','역치. 힘든 정도 5~6, 단어 몇 개만 말할 수 있는 속도. 주 1회 핵심 세트.']],sw:52,reps:6,iv:70},
+ {n:'드릴',t:[['평영 드릴','stroke','평영을 쪼갠 연습 동작(드릴).'],['25×4','dist','25m를 4번.'],['(15초)','rest','도착 후 15초 휴식.'],['Z1','zone','편한 강도. 드릴은 동작에 집중하려고 천천히.'],['2킥 1풀','desc','설명: 킥 두 번에 팔 한 번. 글라이드와 타이밍을 익힙니다.'],['"팔 먼저, 다리는 나중에"','cue','큐: 수영하면서 떠올릴 한마디. 한 수업에 하나.']],sw:40,reps:4,rest:15},
+ {n:'도구',t:[['킥','stroke','팔 없이 다리만.'],['100m','dist','반복이 1번이면 거리만 씁니다.'],['(15초)','rest','도착 후 15초 휴식.'],['Z1','zone','편한 강도.'],['[킥판]','eq','대괄호 = 도구. 도구 25m 뒤에는 맨몸 25m로 같은 느낌을 확인합니다.']],sw:170,reps:1,rest:15}];
+let cur=0;
+function drawEx(){const e=ex[cur];
+ $('#exs').innerHTML=ex.map((x,i)=>`<button type="button" aria-pressed="${i===cur}" data-i="${i}">${esc(x.n)}</button>`).join('');
+ $('#line').innerHTML=e.t.map(([w,k])=>`<span class="tok" style="background:${K[k][1]};color:${K[k][2]};border-color:${K[k][2]}33">${esc(w)}</span>`).join('');
+ $('#dec').innerHTML=e.t.map(([w,k,d])=>`<li><b class="k" style="background:${K[k][1]};color:${K[k][2]}">${K[k][0]}</b><span><b>${esc(w)}</b> · ${esc(d)}</span></li>`).join('');
+ let rows=[],total;
+ if(e.iv){total=e.iv*e.reps;const sp=[['빠른 사람',Math.round(e.sw*.85)],['느린 사람',Math.round(e.sw*1.15)]];
+  rows=sp.map(([n,s])=>`<div class="r"><span class="n">${n}</span><div class="bar">${Array.from({length:e.reps},()=>`<i class="sw" style="width:${s/total*100}%"></i><i class="rs" style="width:${(e.iv-s)/total*100}%"></i>`).join('')}</div></div><div class="r"><span class="n"></span><span>매번 ${s}초 수영 + ${e.iv-s}초 휴식 → 총 ${Math.round(total/60)}분 ${total%60?total%60+'초':''}</span></div>`);}
+ else{total=(e.sw+e.rest)*e.reps;rows=[`<div class="r"><span class="n">예상</span><div class="bar">${Array.from({length:e.reps},()=>`<i class="sw" style="width:${e.sw/total*100}%"></i><i class="rs" style="width:${e.rest/total*100}%"></i>`).join('')}</div></div><div class="r"><span class="n"></span><span>${e.sw}초 수영 + ${e.rest}초 휴식 × ${e.reps} → 약 ${Math.floor(total/60)}분 ${total%60}초</span></div>`];}
+ $('#tl').innerHTML=`<b style="color:#0c1b26">시간으로 보면</b> <span class="sm">(중급반 평균 속도 가정)</span>${rows.join('')}<div class="key"><span><i style="background:var(--pool)"></i>수영</span><span><i style="background:#c8d6df"></i>휴식</span></div>`;}
+$('#exs').addEventListener('click',ev=>{const b=ev.target.closest('button');if(b){cur=+b.dataset.i;drawEx();}});
+
+const gloss=[['RPE','힘든 정도를 0~10으로 말하게 하는 척도. "지금 몇 점?"'],['대화 테스트','벽에서 말할 수 있는 길이로 강도를 확인. 문장→짧은 문장→단어→불가'],['고정휴식 (20초)','도착한 뒤 정해진 시간만큼 쉬고 출발'],['출발간격 @1:10','출발에서 다음 출발까지의 시간. 붐비는 레인의 기본'],['CSS','오래 버틸 수 있는 가장 빠른 100m 속도. (400m − 200m 기록) ÷ 2'],['SPL','25m 동안 팔을 젓는 횟수. 효율의 지표. 힘든 세트는 기준 +2까지'],['드릴','영법을 쪼개 한 부분만 연습하는 동작. 예: 캐치업, 2킥 1풀'],['킥 · 풀','킥 = 다리만, 풀 = 팔만(풀부이를 끼고)'],['빌드','한 번 안에서 점점 빠르게. 워밍업 끝에 2~4개'],['이지','편하게. Z0~Z1'],['IM (개인혼영)','접영→배영→평영→자유형 순서로 한 번에'],['스트림라인','벽을 차고 두 팔을 머리 위로 모아 뻗은 가장 매끈한 자세'],['구획 · 혼합 연습','같은 동작 연달아(구획) vs 여러 동작 섞어서(혼합)'],['외적 큐','몸이 아니라 물·벽·결과를 가리키는 한마디'],['테이퍼','대회 전 1~2주 양을 줄여 몸을 회복시키는 기간']];
+$('#gloss').innerHTML=gloss.map(([a,b])=>`<div><b>${esc(a)}</b>${esc(b)}</div>`).join('');
+
+/* 2장 강도 */
+const Z=[[0,'회복·기술',1.5,'편하게 문장','자유 · 드릴 8×25 :20'],[1,'기초지구력',3,'문장 가능','고정휴식 10~20초 · 6×100 :15'],[2,'템포',4.5,'짧은 문장','10~20초 · 4×200 :20'],[3,'역치',5.5,'단어 몇 개','짧은 휴식·출발간격 · 8×100 @CSS'],[4,'VO2',7.5,'한두 단어','휴식 = 운동의 ½~1배 · 6×75'],[5,'젖산·레이스',9.5,'불가','휴식 = 운동의 2배 이상 · 4×50 전력'],[6,'스피드',10,'불가','완전 휴식 · 6×12.5 대시']];
+const rpeT=['1~2','2~4','4~5','5~6','7~8','9~10','최대 기술'];
+$('#zones').innerHTML=Z.map(([z,n,r,t,x],i)=>`<div class="zrow"><span class="z" style="background:${zc(z)}">Z${z}</span><b>${n}</b><div><div class="rpe"><i style="width:${r*10}%;background:${zc(z)}"></i></div><span class="sm mute">RPE ${rpeT[i]}</span></div><span>${t}</span><span class="sm">${x}</span></div>`).join('');
+
+/* 3장 흐름 */
+const F=[[0,3,'입수·체크','이름 부르기, 컨디션, 오늘의 목표 한 줄',0],[3,9,'워밍업','Z0~Z1, 마지막에 빌드 2~4개',0],[12,3,'제시','큐 1개 + 시범 2회, 설명 30초 이내',1],[15,12,'드릴→전체','드릴 25 + 같은 큐로 전체 영법',1],[27,3,'묶음 피드백','모아서 한 번, 관찰→칭찬→교정',1],[30,15,'메인 세트','오늘의 운동량과 강도',2],[45,2,'확인','측정·놀이로 오늘 기술 다시',3],[47,3,'쿨다운·정리','이지 100m + 느낀 점 1개 + 다음 예고',3]];
+const fc=['var(--z0)','var(--z1)','var(--z2)','#c9d5dc'];
+$('#flowbar').innerHTML=F.map(([s,m,n,,g])=>`<div style="width:${m/50*100}%;background:${fc[g]}">${n}<br>${m}분</div>`).join('');
+$('#ticks').innerHTML=F.map(([s,m])=>`<span style="width:${m/50*100}%">${s}′</span>`).join('');
+$('#steps').innerHTML=F.map(([s,m,n,d])=>`<div><b>${s}~${s+m}분 ${n}</b>${d}</div>`).join('');
+const A=[['초급',[8],[25,28],null,[5,8],[6]],['중급',[8],[18,20],null,[12,15],[6]],['고급',[9],[14,15],null,[16,18],[6]],['상급',[10],[10,12],null,[20,22],[5]],['연수',[10],[8,10],null,[22,25],[4]],['시니어',[10,12],[10,12],[10],[12,15],[7,8]]];
+const mid=a=>a?(a[0]+(a[1]??a[0]))/2:0,rg=a=>a.length>1?a[0]+'~'+a[1]:a[0];
+const ac=['var(--z0)','var(--z1)','#ffd66b','var(--z2)','#c9d5dc'];
+$('#alloc').innerHTML=A.map(([c,...p])=>{const tot=p.reduce((s,a)=>s+mid(a),0);return `<div class="srow"><b>${c}</b><div class="stack">${p.map((a,i)=>a?`<i style="width:${mid(a)/tot*100}%;background:${ac[i]}">${rg(a)}</i>`:'').join('')}</div></div>`}).join('');
+
+/* 4장 반별 */
+const C=[['초급','L0→L3',300,600,'0%',[0,1],[6],[3,4,5],'명령형 → 연습형','구획 연습, 단순화 드릴, 짧은 반복','긍정 피드백 자주, 큐 1개, 몸짓 칭찬'],['중급','L3→L5',600,1200,'5% 이하',[0,1,2],[3,6],[5],'상호학습형, 포함형','영법 2개 이상 섞기, 제약 과제','요약 피드백, 짝 관찰'],['고급','L5→L6',1000,1600,'약 10%',[1,2,3],[4,6],[],'상호학습형, 유도발견형','접영 구획 → IM 섞기, 턴 도입','외적 큐 + 결과 목표'],['상급','L6→L7',1200,2000,'10~20%',[1,2,3,4],[5],[],'자기점검형','무선 혼합, 템포 변주, 출발간격','스스로 SPL·기록 점검'],['연수','L7→L9',1200,2500,'15~25%',[1,2,3,4,5,6],[],[],'자기점검형, 유도발견형','레이스 페이스, 스타트·턴 블록','큐 최소화, 내적 큐 금지'],['시니어','S1→S4',500,1000,'0%',[0,1,2],[3],[4,5,6],'명령형, 포함형','섞어서, 휴식 넓게, 균형·근력','긍정·관계 중심, 짧은 큐 + 비유']];
+$('#vol').innerHTML=C.map(([c,,a,b,h])=>`<div class="srow"><b>${c}</b><div class="range"><i style="left:${a/2500*100}%;width:${(b-a)/2500*100}%">${a.toLocaleString()}~${b.toLocaleString()}m</i></div></div>`).join('')+`<div class="srow sm"><b></b><span class="mute">고강도(Z4+) 비중: ${C.map(c=>c[0]+' '+c[4]).join(' · ')}</span></div>`;
+$('#ztab').innerHTML=`<tr><th>반</th><th>레벨</th>${[0,1,2,3,4,5,6].map(z=>`<th class="c">Z${z}</th>`).join('')}</tr>`+C.map(([c,l,,,,m,li,f])=>`<tr><td><b>${c}</b></td><td>${l}</td>${[0,1,2,3,4,5,6].map(z=>`<td class="c">${m.includes(z)?`<span class="cell" style="background:${zc(z)}">●</span>`:li.includes(z)?`<span class="cell lim" style="background:${zc(z)}">△</span>`:f.includes(z)?`<span class="cell no2">✕</span>`:`<span class="cell no2"></span>`}</td>`).join('')}</tr>`).join('');
+$('#ptab').innerHTML=`<thead><tr><th>반</th><th>교수 스타일</th><th>연습 구조</th><th>피드백</th></tr></thead><tbody>`+C.map(c=>`<tr><td><b>${c[0]}</b></td><td>${c[8]}</td><td>${c[9]}</td><td>${c[10]}</td></tr>`).join('')+'</tbody>';
+
+/* 5장 레벨 */
+const LV=[['L0','물 적응'],['L1','뜨기·글라이드'],['L2','킥·초기 추진'],['L3','자유형 25m'],['L4','배영 25m·입영 1분'],['L5','평영 25m·3영법 100m'],['L6','접영·오픈턴'],['L7','IM 100·자유형 200·플립턴'],['L8','400m 연속'],['L9','800~1,500m·IM 200']];
+{const w=96,h=26,x0=20,yb=340;let s='';
+ LV.forEach(([l,d],i)=>{const x=x0+i*w,y=yb-(i+1)*h;s+=`<rect x="${x}" y="${y}" width="${w-4}" height="${yb-y}" rx="4" fill="var(--pool)" opacity="${.35+i*.065}"/><text x="${x+(w-4)/2}" y="${y+20}" text-anchor="middle" font-size="17" font-weight="900" fill="#fff">${l}</text><text x="${x+(w-4)/2}" y="${y-28}" text-anchor="middle" font-size="13" fill="currentColor">${d.split('·')[0]}</text>${d.includes('·')?`<text x="${x+(w-4)/2}" y="${y-12}" text-anchor="middle" font-size="13" fill="currentColor">${d.split('·').slice(1).join('·')}</text>`:''}`;});
+ const B=[['초급',0,3,0],['중급',3,5,1],['고급',5,6,2],['상급',6,7,3],['연수',7,9,4]],col=['var(--z1)','var(--z2)','var(--z3)','var(--z4)','var(--z5)'];
+ B.forEach(([c,a,b,k])=>{const xa=x0+a*w+(k%2?8:0),xb=x0+(b+1)*w-4-(k%2?0:8),y=yb+14+(k%2)*30;s+=`<rect x="${xa}" y="${y}" width="${xb-xa}" height="22" rx="11" fill="${col[k]}"/><text x="${(xa+xb)/2}" y="${y+16}" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">${c}</text>`;});
+ $('#ladder').innerHTML=s;}
+$('#senior').innerHTML=[['S1','안전한 입·퇴수, 누워 뜨기 1분, 수중 걷기 10분'],['S2','기초 배영 또는 고개 든 평영 25m, 10분 저강도'],['S3','영법 2개 50m, 15분 연속'],['S4','영법 2개 100m, 20분 연속']].map(([a,b])=>`<div><b>${a}</b>${b}</div>`).join('');
+
+/* 6장 주기 */
+const M=[['적응·기술 재정립',[0,1],'신규 많음'],['유산소 기초 I',[1,2],'턴 기초'],['유산소 기초 II + 역치 도입',[1,2,3],'CSS 1차'],['역치 발달',[1,2,3],'레이스 페이스 25m'],['VO2·페이스',[3,4],''],['상반기 정점·테스트',[4,5,6],'CSS 2차'],['전환·하계',[0,1,2],'영법 다양화'],['하계 유지',[1,2,6],'스타트·턴, 복귀자 부하↓'],['하반기 기초 재구축',[1,2,3],'CSS 3차'],['역치·VO2',[3,4],'브로큰 스윔'],['레이스',[4,5,6],'기록 측정'],['회복·평가·이벤트',[0,1,2],'연간 비교']];
+$('#months').innerHTML=M.map(([t,z,x],i)=>{const top=Math.max(...z);const dark=[3,4,5].includes(top);return `<div style="background:${zc(top)};color:${dark?'#fff':'#0c1b26'}"><b>${i+1}월</b><span>${t}</span><span style="opacity:.85">Z${z.join('·')}</span>${x?`<span style="opacity:.85">${x}</span>`:''}</div>`}).join('');
+$('#weeks').innerHTML=[['1주',100,'도입','기준'],['2주',110,'반복·교정','+10%'],['3주',121,'핵심 세트','+10%'],['4주',65,'평가·회복','−30~40%'],['5주',80,'자유 세트','게임·릴레이']].map(([w,v,d,a],i)=>`<div><b>${a}</b><i style="height:${v/121*70}%;${i===2?'background:var(--rope)':i>2?'background:var(--z1)':''}"></i><span><b>${w}</b><br>${d}</span></div>`).join('');
+$('#days').innerHTML=[['월수금',[['월','새 기술 + Z0~Z1'],['수','핵심 세트 Z3(~Z4)'],['금','스피드·다양화·재미']]],['화목',[['화','새 기술 + Z0~Z2 + 짧은 스피드'],['목','복습 5분 + 핵심 세트 Z3~Z4']]],['매일',[['월','기술·Z1'],['화','역치'],['수','회복·드릴'],['목','VO2·레이스'],['금','스피드 + 스타트·턴']]]].map(([n,d])=>`<div class="card"><h4>${n}반</h4>${d.map(([a,b])=>`<div class="srow"><b style="width:28px">${a}</b><span>${b}</span></div>`).join('')}${n==='화목'?'<p class="sm mute">진도는 월수금반의 약 70% 속도로.</p>':''}</div>`).join('');
+
+/* 7장 오류 */
+const ER=[['자유형','다리가 가라앉음','머리 들림, 숨 참음','스트림라인 킥, 숨 내쉬며 엎드려 뜨기','바닥의 라인을 봐'],['자유형','호흡 때 머리를 듦','몸 회전 부족, 물속에서 숨을 안 내쉼','사이드 킥(6킥 후 호흡)','한쪽 눈은 물에 남겨'],['자유형','무릎으로 차는 킥','엉덩이를 안 씀','수직 킥, 짧은 오리발 킥','발등으로 물을 밀어 올려'],['배영','엉덩이가 앉은 자세','턱을 당겨 머리가 듦','머리에 킥판·컵 올리고 킥','귀를 물에 담가'],['배영','입수가 머리 뒤 중앙','어깨 회전 부족','한팔 배영, 3스트로크 사이드 정지','시계 11시, 1시'],['평영','팔과 다리를 동시에','타이밍','당기기-숨-차기-뻗기 구호','팔 먼저, 다리는 나중에'],['평영','가위차기','발목을 못 꺾음, 한쪽 무릎이 돎','벽 잡고 킥, 누워서 평영 킥','발바닥 안쪽으로 물을 차'],['접영','웨이브 없이 팔로만','몸통 웨이브 미숙','물속 바디 돌핀, 오리발 돌핀킥','가슴으로 물을 눌러']];
+$('#etab').innerHTML=`<thead><tr><th>영법</th><th>오류</th><th>원인</th><th>드릴</th><th>외적 큐</th></tr></thead><tbody>`+ER.map(r=>`<tr>${r.map((c,i)=>`<td>${i===4?`<b>"${c}"</b>`:i===0?`<b>${c}</b>`:c}</td>`).join('')}</tr>`).join('')+'</tbody>';
+
+/* 8장 레인 */
+{let s='<rect x="40" y="40" width="920" height="170" fill="var(--pool2)" rx="6"/>';
+ s+='<line x1="40" y1="40" x2="960" y2="40" stroke="var(--rope)" stroke-width="6" stroke-dasharray="14 10"/><line x1="40" y1="210" x2="960" y2="210" stroke="var(--rope)" stroke-width="6" stroke-dasharray="14 10"/>';
+ s+='<line x1="80" y1="125" x2="920" y2="125" stroke="var(--pool)" stroke-width="3" opacity=".5"/>';
+ s+='<path d="M120 90 H880" stroke="currentColor" stroke-width="2" marker-end="url(#ar2)"/><path d="M880 165 H120" stroke="currentColor" stroke-width="2" marker-end="url(#ar2)"/>';
+ s+='<defs><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>';
+ s+='<rect x="20" y="40" width="20" height="170" fill="currentColor" opacity=".7"/><text x="30" y="30" text-anchor="middle" font-size="14" fill="currentColor">출발 벽</text><text x="960" y="30" text-anchor="end" font-size="14" fill="currentColor">25m</text>';
+ for(let i=0;i<8;i++){const x=640-i*75;s+=`<g><ellipse cx="${x}" cy="90" rx="26" ry="11" fill="${i===7?'var(--rope)':'var(--pool)'}"/><circle cx="${x+28}" cy="90" r="8" fill="${i===7?'var(--rope)':'var(--pool)'}"/><text x="${x}" y="95" text-anchor="middle" font-size="13" font-weight="900" fill="#fff">${i+1}</text><text x="${x}" y="70" text-anchor="middle" font-size="13" fill="currentColor">${i*5}초</text></g>`;}
+ s+='<text x="115" y="240" font-size="15" font-weight="700" fill="var(--rope)">8번은 35초 늦게 출발</text><text x="560" y="240" font-size="15" fill="currentColor">돌아올 때는 반대편(오른쪽 통행)</text>';
+ $('#lanesvg').innerHTML=s;}
+{const rows=[['고정휴식 :20','빠른 사람',45,20,null],['','느린 사람',60,20,null],['출발간격 @1:10','빠른 사람',45,null,70],['','느린 사람',60,null,70]];
+ const T=6*80;
+ $('#ivs').innerHTML=rows.map(([h,n,sw,r,iv])=>{const seg=iv?[sw,iv-sw]:[sw,r];const tot=(seg[0]+seg[1])*6;return `${h?`<h4 style="margin:14px 0 4px">${h}</h4>`:''}<div class="srow"><b style="width:76px;font-weight:500">${n}</b><div class="stack" style="height:22px">${Array.from({length:6},()=>`<i style="width:${seg[0]/T*100}%;background:var(--pool)"></i><i style="width:${seg[1]/T*100}%;background:#c8d6df"></i>`).join('')}<i style="flex:1;background:transparent"></i></div><span class="sm" style="width:150px;flex:none;white-space:nowrap">${Math.floor(tot/60)}분 ${tot%60?tot%60+'초':''} · 휴식 ${seg[1]}초</span></div>`}).join('')+'<p class="sm mute">예시: 50m에 빠른 사람 45초, 느린 사람 60초. 고정휴식이면 끝나는 시각이 1분 30초 벌어지고, 출발간격이면 둘이 같이 끝납니다.</p>';}
+
+/* 9장 도구 */
+const EQ=[['킥판','다리만 따로 연습','머리가 들린 자세가 되기 쉬움','<rect x="10" y="8" width="60" height="54" rx="20" fill="var(--sun)"/><rect x="28" y="14" width="24" height="10" rx="5" fill="#fff" opacity=".6"/>'],['풀부이','팔만 따로 연습','세트의 25% 이하','<path d="M20 10 h40 a12 12 0 0 1 0 22 h-6 a6 6 0 0 0 0 6 h6 a12 12 0 0 1 0 22 h-40 a12 12 0 0 1 0 -22 h6 a6 6 0 0 0 0 -6 h-6 a12 12 0 0 1 0 -22z" fill="var(--z1)"/>'],['오리발','속도 체험, 접영 웨이브','무릎·고관절 부담, 의존 주의','<path d="M30 6 h20 l18 58 h-56z" fill="var(--z4)"/><rect x="30" y="6" width="20" height="18" rx="4" fill="#0c1b26" opacity=".3"/>'],['숏핀','중급부터, 킥 리듬','시니어는 짧게','<path d="M30 14 h20 l10 34 h-40z" fill="var(--z6)"/>'],['패들','당기는 힘','고급 이상, 어깨 통증자 금지','<path d="M20 8 q20 -6 40 0 l4 44 q-24 14 -48 0z" fill="var(--rope)"/><circle cx="40" cy="26" r="4" fill="#fff"/>'],['핑거 패들','손끝 감각','시니어도 사용 가능','<path d="M28 10 q12 -4 24 0 l2 30 q-14 8 -28 0z" fill="var(--z5)"/>'],['스노클','호흡 걱정 없이 자세','물 공포가 있는 사람 금지','<path d="M50 6 v40 q0 14 -14 14 h-14" fill="none" stroke="var(--z3)" stroke-width="8" stroke-linecap="round"/>'],['누들','L0~L1·시니어 부력 보조','빨리 줄여 나간다','<rect x="4" y="28" width="72" height="16" rx="8" fill="var(--z2)"/>']];
+$('#eqs').innerHTML=EQ.map(([n,p,c,g])=>`<div class="card"><svg viewBox="0 0 80 70" role="img" aria-label="${n}">${g}</svg><h4>${n}</h4><p>${p}</p><p class="sm" style="color:var(--bad)">${c}</p></div>`).join('');
+
+/* 11장 사례 */
+const CS=[['입수·체크',3,'출석, 오늘의 목표','이름 부르기. 오늘 배울 것 한 줄을 먼저 말한다.',0],['워밍업',7,'자유형 100 · 배영 100 · 킥 100 [킥판], Z1','배영을 따로 넣어 뒤 수영 유지. 모두 Z1.',0],['평영 타이밍',15,'누워서 평영 킥 25×2 → 2킥 1풀 드릴 25×4 → 같은 큐로 평영 25×2','새 기술은 피로 전에. 드릴 뒤 같은 큐로 전체 영법 연결(드릴 1 : 전체 2).',1],['메인 세트 #8',15,'혼합 100×3 @2:30 Z2 (자유형 50 + 배영 50)','중급은 영법 2개 이상 섞기. 화요일이라 Z2까지. 붐벼도 출발간격이라 박자가 맞음. 쉬운 변형: 마지막 25 생략.',2],['적용·놀이',7,'평영 스트로크 수 줄이기 대결 25×2 · 누워 뜨기 30초','오늘 기술을 다시, 이번엔 결과(SPL)로 확인. 안전 줄기(뜨기) 포함.',3],['정리',3,'편한 평영 50, 오늘 큐 복습','느낀 점 1개, 다음 주 예고. 즐거움이 재등록을 만든다.',3]];
+$('#caseflow').innerHTML=CS.map(([n,m,,,g])=>`<div style="width:${m/50*100}%;background:${fc[g]}">${n}<br>${m}분</div>`).join('');
+$('#ctab').innerHTML=`<thead><tr><th>블록</th><th>분</th><th>내용</th><th>왜 이렇게?</th></tr></thead><tbody>`+CS.map(([n,m,d,w])=>`<tr><td><b>${n}</b></td><td>${m}</td><td>${d}</td><td>${w}</td></tr>`).join('')+'</tbody>';
+
+/* 12장 체크 */
+const CK=[['목표가 하나인가','새 기술, 정교화, 유산소, 역치, 스피드, 평가, 회복, 안전, 시니어 건강 중 하나'],['월 주제·주차·요일 역할과 맞는가','예: 4주차인데 양을 늘리지 않았나, 화요일인데 Z3 핵심 세트를 넣지 않았나'],['블록 시간 합이 50분인가','예상 수영 시간이 배정한 시간을 크게 넘지 않는가'],['워밍업이 처음, 정리가 마지막인가',''],['새 기술 블록이 메인 세트 앞인가','피로 전에 배운다'],['드릴 뒤에 같은 큐로 전체 영법이 붙어 있는가','드릴 1 : 전체 2, 새 드릴은 2개까지'],['오늘의 큐가 하나, 외적 큐인가','물·벽·레인·도구가 주어'],['총거리가 반 기준 안인가','붐비면 아래쪽 값부터'],['금지 구간이 없고 고강도가 상한 이하인가','초급·시니어 Z4+ 금지, Z4+ 세트는 하나'],['도구가 1/3 이하이고 맨몸으로 확인하는가',''],['안전 줄기가 들어 있는가','뜨기·입영·서기 복귀·롤 중 하나'],['다이빙·잠영·특이사항을 확인했는가','수심 1.35m, 과호흡 금지, 특이 수강생 대체 동작']];
+let ck=store.get('swimStudy.check',{});
+function drawCk(){$('#check').innerHTML=CK.map(([a,b],i)=>`<label><input type="checkbox" id="ck${i}" ${ck[i]?'checked':''}><span>${a}${b?`<small>${b}</small>`:''}</span></label>`).join('');}
+$('#check').addEventListener('change',e=>{const i=+e.target.id.slice(2);ck[i]=e.target.checked;store.set('swimStudy.check',ck);});
+$('#reset').addEventListener('click',()=>{ck={};store.set('swimStudy.check',ck);drawCk();});
+
+/* 확인 문제 */
+const Q={
+ read:[['"자유형 50×6 @1:10"에서 @1:10의 뜻은?',['도착 후 1분 10초 휴식','출발에서 다음 출발까지 1분 10초','50m를 1분 10초 안에 들어오기'],1,'@는 출발간격입니다. 빨리 들어오면 그만큼 더 쉽니다.'],['"평영 25×4"의 총거리는?',['25m','100m','4m'],1,'25m를 4번, 총 100m. 현장 표기 4×25와 같습니다.']],
+ zone:[['벽에서 "단어 몇 개"만 말할 수 있다면 어느 구간?',['Z1','Z3','Z5'],1,'Z3 역치. Z1은 문장, Z5는 말이 불가능합니다.'],['베타차단제(혈압약)를 먹는 시니어의 강도는 무엇으로 관리하나?',['심박수 목표','RPE와 대화 테스트','최대 속도'],1,'베타차단제는 심박 상승을 막아 심박이 강도를 반영하지 못합니다.'],['Z4 세트는 한 수업에 몇 개까지?',['하나','셋','제한 없음'],0,'고강도는 한 수업 하나, 주 1~2회.']],
+ flow:[['새 기술(드릴)은 메인 세트의 앞과 뒤 중 어디에?',['앞','뒤','상관없음'],0,'피로 전에 배워야 동작이 들어갑니다.'],['한 수업에 새 드릴은 최대 몇 개?',['1개','2개','5개'],1,'새 드릴은 최대 2개, 큐는 한 번에 1개.']],
+ class:[['중급반 50분 총거리 기준은?',['300~600m','600~1,200m','1,200~2,500m'],1,'중급 600~1,200m, 고강도 5% 이하.'],['초급반에서 쓰지 않는 구간은?',['Z1','Z3~Z5','Z0'],1,'초급은 Z0~Z1 중심, Z6 짧게 제한, Z3~Z5는 쓰지 않습니다.']],
+ level:[['앞으로 25m 가는 학생에 대한 올바른 판단은?',['배영도 된다','배영·누워 뜨기는 따로 확인해야 한다','진급시켜도 된다'],1,'앞 수영은 뒤 수영으로 전이되지 않습니다(49%가 뒤로 12.5m 불가).'],['L6(고급) 핵심 과제는?',['접영·오픈턴','물 적응','800m 연속'],0,'L6 접영·오픈턴, L7 IM 100·플립턴.']],
+ period:[['월간 4주차의 양은?',['10% 늘린다','30~40% 줄이고 평가','그대로'],1,'4주차는 평가·회복 주간입니다.'],['화목반 목요일의 역할은?',['새 기술 + Z0~Z2','복습 5분 + 핵심 세트 Z3~Z4','스피드·놀이'],1,'화요일은 새 기술, 목요일은 핵심 세트.'],['같은 세트를 4주 쓸 때 매주 바꾸는 것은?',['변수 하나','전부','아무것도 안 바꿈'],0,'간격·도구·영법 중 하나만 바꿔야 효과가 보입니다.']],
+ teach:[['외적 큐는?',['팔꿈치를 세워','팔뚝으로 벽을 잡아','손목에 힘 빼'],1,'물·벽·레인·도구를 주어로 씁니다.'],['드릴 25m 다음에 할 것은?',['다른 드릴','같은 큐로 전체 영법 25~50m','휴식 1분'],1,'드릴 1 : 전체 2. 드릴 단독의 전이 근거는 없습니다.'],['피드백 4단 공식의 첫 단계는?',['교정','관찰','칭찬'],1,'한 랩 끝까지 관찰 → 칭찬 1 → 교정 1 → 바로 다시.']],
+ lane:[['8명이 5초 간격 출발이면 마지막 사람은 몇 초 늦나?',['40초','35초','25초'],1,'7간격 × 5초 = 35초.'],['붐비는 레인의 메인 세트는 어떻게 짜나?',['고정휴식','출발간격','휴식 없이'],1,'출발간격이면 레인 전체가 같은 박자로 움직입니다.']],
+ equip:[['도구 25m 뒤에 할 것은?',['도구 25m 더','맨몸 25m로 같은 큐 확인','휴식'],1,'도구의 느낌을 맨몸으로 옮깁니다.'],['물 공포가 있는 초급 성인에게 금지인 도구는?',['누들','스노클','킥판'],1,'스노클은 물 공포자에게 쓰지 않습니다.']],
+ safe:[['다이빙 스타트가 금지되는 수심은?',['1.35m 미만','1.83m 미만','2.7m 미만'],0,'1.35m 미만 금지, 처음 가르칠 때는 1.83m 이상.'],['잠영 전 올바른 행동은?',['과호흡 여러 번','심호흡 1회만','숨 참기 경쟁'],1,'과호흡은 저산소 실신 위험을 높입니다.'],['시니어가 수업 중 가슴 압박을 호소하면?',['쉬었다 다시','즉시 퇴수, 119, AED','물 마시게 하기'],1,'즉시 중단 기준입니다.']],
+ case:[['예시 수업 메인 세트에 출발간격을 쓴 이유는?',['기록 측정','12명 레인에서 박자를 맞추려고','강도를 최대로'],1,'과밀 레인은 출발간격으로 짭니다.'],['예시 수업에서 안전 줄기 역할을 하는 세트는?',['누워 뜨기 30초','혼합 100×3','킥 100'],0,'뜨기·입영·서기 복귀가 안전 줄기입니다.']]};
+document.querySelectorAll('.quiz').forEach(box=>{const id=box.dataset.q;const qs=Q[id];
+ box.innerHTML=`<h4>확인 문제</h4>`+qs.map(([q,o],i)=>`<div class="q" role="radiogroup" aria-label="${esc(q)}"><p>${i+1}. ${esc(q)}</p>${o.map((t,j)=>`<label><input type="radio" name="${id}-${i}" id="${id}-${i}-${j}" value="${j}"> ${esc(t)}</label>`).join('')}<div class="why" id="${id}-${i}-why"></div></div>`).join('');
+ box.addEventListener('change',e=>{const [,i,j]=e.target.id.split('-').map(Number);const [,,a,w]=qs[i];
+  e.target.closest('.q').querySelectorAll('label').forEach((l,k)=>{l.classList.toggle('right',k===a&&j===a);l.classList.toggle('wrong',k===j&&j!==a);});
+  $(`#${id}-${i}-why`).textContent=(j===a?'정답. ':'다시 생각해 보세요. ')+(j===a?w:'');
+  const all=qs.every((q,k)=>{const c=box.querySelector(`input[name="${id}-${k}"]:checked`);return c&&+c.value===q[2]});
+  if(all){done[id]=true;store.set('swimStudy.done',done);toc();}});});
+
+drawEx();drawCk();toc();
+}
+</script>
+</body>
+</html>
